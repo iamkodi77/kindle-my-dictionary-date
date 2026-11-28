@@ -1,6 +1,6 @@
 # Oxford English-to-Tagalog Dictionary + KOReader updater
 
-This repository is a copy of [mrcloudworks-glitch/oxford-english-to-tagalog](https://github.com/mrcloudworks-glitch/oxford-english-to-tagalog), with an added KOReader plugin for checking and installing the latest published dictionary directly on a Kindle running KOReader.
+This repository is the canonical home for the Oxford English-to-Tagalog dictionary and its updater plugins. Add and publish new words here; both CrossPoint and KOReader fetch the published dictionary files from this repository's `main` branch.
 
 ## Install the dictionary on KOReader
 
@@ -22,7 +22,7 @@ python3 crosspoint-plugin/dictionary-updater/update_dictionary.py build
 python3 crosspoint-plugin/dictionary-updater/validate_stardict.py oxford-en-tl
 ```
 
-Publish the resulting `oxford-en-tl/` files to the upstream repository's `main` branch. The KOReader plugin checks that repository on each tap, so no plugin reinstall is needed for dictionary-content updates.
+Commit and push the resulting `oxford-en-tl/` files to this repository's `main` branch. Both device updaters check this repository, so no plugin reinstall is needed for dictionary-content updates. If you are working from a feature branch or pull request, updates will become available to devices after they are merged into `main`.
 
 ## Upstream contents
 

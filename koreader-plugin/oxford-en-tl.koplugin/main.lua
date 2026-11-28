@@ -15,8 +15,7 @@ local OxfordUpdater = Plugin:extend{
     name = "oxford-en-tl",
 }
 
-local API = "https://api.github.com/repos/mrcloudworks-glitch/oxford-english-to-tagalog/contents/oxford-en-tl?ref=main"
-local RAW = "https://raw.githubusercontent.com/mrcloudworks-glitch/oxford-english-to-tagalog/main/oxford-en-tl/"
+local RAW = "https://raw.githubusercontent.com/iamkodi77/kindle-my-dictionary-date/main/oxford-en-tl/"
 local STEM = "oxford-en-tl"
 local REQUIRED = { STEM .. ".dict.dz", STEM .. ".idx", STEM .. ".ifo", STEM .. ".syn" }
 

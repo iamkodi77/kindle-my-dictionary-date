@@ -5,9 +5,9 @@
   "synonyms": 33813,
   "sametypesequence": "h",
   "source": {
-    "repository": "https://github.com/mrcloudworks-glitch/oxford-english-to-tagalog",
-    "browse_url": "https://api.github.com/repos/mrcloudworks-glitch/oxford-english-to-tagalog/contents/oxford-en-tl?ref=main",
-    "download_url": "https://api.github.com/repos/mrcloudworks-glitch/oxford-english-to-tagalog/contents/oxford-en-tl/{title}?ref=main"
+    "repository": "https://github.com/iamkodi77/kindle-my-dictionary-date",
+    "browse_url": "https://api.github.com/repos/iamkodi77/kindle-my-dictionary-date/contents/oxford-en-tl?ref=main",
+    "download_url": "https://api.github.com/repos/iamkodi77/kindle-my-dictionary-date/contents/oxford-en-tl/{title}?ref=main"
   },
   "files": {
     "oxford-en-tl.dict.dz": {

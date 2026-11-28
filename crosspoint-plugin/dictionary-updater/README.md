@@ -6,7 +6,7 @@ StarDict dictionary, plus the computer-side tools that publish new builds.
 The reader downloads updates straight from the GitHub folder you linked to:
 
 ```text
-https://github.com/mrcloudworks-glitch/oxford-english-to-tagalog/tree/main/oxford-en-tl
+https://github.com/iamkodi77/kindle-my-dictionary-date/tree/main/oxford-en-tl
 ```
 
 ## Layout
