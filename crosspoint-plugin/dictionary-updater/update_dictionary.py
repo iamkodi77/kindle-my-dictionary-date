@@ -75,7 +75,7 @@ def repo_from_url(url: str) -> str:
     if segments[:1] == ["repos"]:
         segments = segments[1:]
     if parts.netloc != "api.github.com" or len(segments) < 2:
-        return "https://github.com/mrcloudworks-glitch/oxford-english-to-tagalog"
+        return "https://github.com/iamkodi77/kindle-my-dictionary-date"
     return f"https://github.com/{segments[0]}/{segments[1]}"
 
 
