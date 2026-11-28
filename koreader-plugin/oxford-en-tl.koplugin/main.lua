@@ -9,9 +9,9 @@ local ConfirmBox = require("ui/widget/confirmbox")
 local _ = require("gettext")
 local DataStorage = require("datastorage")
 local lfs = require("-lfs")
-local Plugin = require("plugin")
+local WidgetContainer = require("ui/widget/container/widgetcontainer")
 
-local OxfordUpdater = Plugin:extend{
+local OxfordUpdater = WidgetContainer:extend{
     name = "oxford-en-tl",
 }
 
