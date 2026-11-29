@@ -1,5 +1,4 @@
 local json = require("json")
-local socket_url = require("socket.url")
 local http = require("socket.http")
 local https_ok, https = pcall(require, "ssl.https")
 local ltn12 = require("ltn12")
@@ -15,7 +14,7 @@ local OxfordUpdater = WidgetContainer:extend{
     name = "oxford-en-tl",
 }
 
-local RAW = "https://raw.githubusercontent.com/iamkodi77/kindle-my-dictionary-date/main/oxford-en-tl/"
+local API = "https://api.github.com/repos/iamkodi77/kindle-my-dictionary-date/contents/oxford-en-tl/"
 local STEM = "oxford-en-tl"
 local REQUIRED = { STEM .. ".dict.dz", STEM .. ".idx", STEM .. ".ifo", STEM .. ".syn" }
 
@@ -27,9 +26,8 @@ local function request(url, sink)
     local ok, code, headers, status = client.request{
         url = url,
         method = "GET",
-        headers = { ["User-Agent"] = "KOReader-Oxford-Tagalog-Updater", ["Accept"] = "application/vnd.github+json" },
+        headers = { ["User-Agent"] = "KOReader-Oxford-Tagalog-Updater", ["Accept"] = "application/vnd.github.raw" },
         sink = sink,
-        redirect = true,
     }
     if not ok or tonumber(code) ~= 200 then
         return nil, status or ("HTTP " .. tostring(code))
@@ -39,7 +37,7 @@ end
 
 local function read_remote_manifest()
     local chunks = {}
-    local ok, err = request(RAW .. "update.json", ltn12.sink.table(chunks))
+    local ok, err = request(API .. "update.json?ref=main", ltn12.sink.table(chunks))
     if not ok then return nil, err end
     local good, result = pcall(json.decode, table.concat(chunks))
     if not good or type(result) ~= "table" or type(result.files) ~= "table" then
@@ -85,7 +83,7 @@ local function download_update()
         local temp = target .. "/." .. filename .. ".download"
         local file, ferr = io.open(temp, "wb")
         if not file then return nil, ferr end
-        local ok, rerr = request(RAW .. socket_url.escape(filename), ltn12.sink.file(file))
+        local ok, rerr = request(API .. filename .. "?ref=main", ltn12.sink.file(file))
         local attr = lfs.attributes(temp)
         if not ok or not attr or attr.size ~= meta.size then
             os.remove(temp)
