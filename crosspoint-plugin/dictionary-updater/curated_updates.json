@@ -873,6 +873,16 @@
         "tagalog": ["tumili", "mapasigaw", "sumigaw nang matinis"],
         "example_tl": "Napatili siya sa gulat nang tumama ang malamig na tubig sa kaniya. (She yelped in surprise when the cold water hit her.)"
       }
+    ],
+    "infiltrator": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who secretly enters a place or organization to gather information, influence it, or cause harm.",
+        "example_en": "The guards caught the infiltrator before he could reach the control room.",
+        "tagalog": ["espiya", "palihim na nakapasok", "infiltrador"],
+        "example_tl": "Nahuli ng mga guwardiya ang espiya bago siya nakapasok sa silid-pangkontrol. (The guards caught the infiltrator before he could reach the control room.)"
+      }
     ]
   },
   "synonyms": {
@@ -923,6 +933,7 @@
     "impended": ["impend"],
     "impends": ["impend"],
     "inadequately": ["inadequate"],
+    "infiltrators": ["infiltrator"],
     "inaugurated": ["inaugurate"],
     "inaugurates": ["inaugurate"],
     "inaugurating": ["inaugurate"],
