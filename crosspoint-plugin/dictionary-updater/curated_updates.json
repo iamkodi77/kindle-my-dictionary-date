@@ -1,5 +1,15 @@
 {
   "entries": {
+    "aforementioned": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Mentioned or referred to earlier in the text or conversation.",
+        "example_en": "The aforementioned changes will take effect next month.",
+        "tagalog": ["nabanggit na", "nauna nang nabanggit", "nasabi na"],
+        "example_tl": "Magkakabisa sa susunod na buwan ang mga pagbabagong nabanggit na. (The aforementioned changes will take effect next month.)"
+      }
+    ],
     "agape": [
       {
         "pos": "adjective",
