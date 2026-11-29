@@ -8,7 +8,7 @@ local InfoMessage = require("ui/widget/infomessage")
 local ConfirmBox = require("ui/widget/confirmbox")
 local _ = require("gettext")
 local DataStorage = require("datastorage")
-local lfs = require("-lfs")
+local lfs = require("libs/libkoreader-lfs")
 local WidgetContainer = require("ui/widget/container/widgetcontainer")
 
 local OxfordUpdater = WidgetContainer:extend{
