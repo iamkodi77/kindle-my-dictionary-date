@@ -59,7 +59,9 @@ local function mkdir(path)
 end
 
 local function destination()
-    local root = DataStorage:getDataDir() .. "/dict"
+    local root = (G_defaults and G_defaults:readSetting("STARDICT_DATA_DIR"))
+        or os.getenv("STARDICT_DATA_DIR")
+        or (DataStorage:getDataDir() .. "/data/dict")
     local path = root .. "/" .. STEM
     local ok, err = mkdir(path)
     if not ok then return nil, err end
