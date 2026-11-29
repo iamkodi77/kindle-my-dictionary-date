@@ -122,7 +122,7 @@ end
 function OxfordUpdater:addToMainMenu(menu_items)
     menu_items.oxford_tagalog_update = {
         text = _("Update Oxford English-Tagalog dictionary"),
-        sorting = " tools ",
+        sorting_hint = "tools",
         callback = function()
             UIManager:show(ConfirmBox:new{
                 text = _("Check GitHub and download the latest Oxford English-Tagalog dictionary? Wi-Fi is required. The dictionary is installed in KOReader's data/dict folder."),
