@@ -146,6 +146,16 @@
         "example_tl": "Matapos repasuhin ang datos, nahinuha ng team na ligtas ang app. (After reviewing the data, the team concluded that the app was safe.)"
       }
     ],
+    "counterintuitive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Contrary to what intuition or common sense would suggest; unexpected or seeming illogical at first.",
+        "example_en": "It may seem counterintuitive, but slowing down can help you finish the task sooner.",
+        "tagalog": ["salungat sa inaasahan", "hindi agad kapani-paniwala", "tila labag sa sentido komun"],
+        "example_tl": "Maaaring salungat sa inaasahan, pero makatutulong ang pagbagal upang matapos mo agad ang gawain. (It may seem counterintuitive, but slowing down can help you finish the task sooner.)"
+      }
+    ],
     "contemplate": [
       {
         "pos": "verb",
