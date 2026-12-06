@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Oxford English-English-Tagalog Dictionary",
-  "headwords": 16523,
+  "headwords": 16524,
   "synonyms": 33814,
   "sametypesequence": "h",
   "source": {
@@ -11,20 +11,20 @@
   },
   "files": {
     "oxford-en-tl.dict.dz": {
-      "size": 2262188,
-      "sha256": "9bad64d7396c05fefb28c7e079fe0768d2dd22ff3679fb80b12097c210edffa6"
+      "size": 2262076,
+      "sha256": "832d309664ee2f2d3b5475d639c6d2c95fdad09dc6993be9e74e9b37352e27ed"
     },
     "oxford-en-tl.idx": {
-      "size": 271361,
-      "sha256": "ca06bd9073d672695053a0cff59ba33c0dd4b08f2ac26f1e002c53c8a3c27950"
+      "size": 271386,
+      "sha256": "d06acccb4f729d8177ee00064b6e4828424cf216ce3534f719ea6d8fa320a859"
     },
     "oxford-en-tl.ifo": {
       "size": 163,
-      "sha256": "be518ae05f3878c4f1084781c8ed480b36b1d005af4fc176ccb1a7cd6333148c"
+      "sha256": "21270b9fb4f3d460fdf1c6eb795e526088cbfd07a27ead00e2bc6c5306c277cd"
     },
     "oxford-en-tl.syn": {
       "size": 476528,
-      "sha256": "185666cbb8f29c318cf53cadd6dca624374eaa5ba6883a41e48a0fec73fbdc05"
+      "sha256": "4e8845b17003782f5424dd22f968ee366fd319be38047bdd049fcf85845378e4"
     }
   }
 }
