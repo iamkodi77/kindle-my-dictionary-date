@@ -5908,6 +5908,530 @@
         ],
         "example_tl": "Sinusundan ng pelikula ang pangkat na tumatakas sa lungsod na puno ng mga zombi. (The film follows a group trying to escape a city of zombies.)"
       }
+    ],
+    "abbreviation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A shortened form of a word or phrase.",
+        "example_en": "Dr. is a common abbreviation for doctor.",
+        "tagalog": [
+          "daglat",
+          "pinaikling anyo"
+        ],
+        "example_tl": "Karaniwang daglat ng doktor ang Dr."
+      }
+    ],
+    "achievable": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Possible to accomplish or attain.",
+        "example_en": "Set an achievable goal for this week.",
+        "tagalog": [
+          "maaabot",
+          "kayang makamit"
+        ],
+        "example_tl": "Magtakda ng layuning kayang makamit ngayong linggo."
+      }
+    ],
+    "actionable": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Specific and practical enough to be acted on; capable of being put into action.",
+        "example_en": "The coach gave us actionable advice for improving our focus.",
+        "tagalog": [
+          "tiyak at maisasagawa",
+          "maaaring aksiyunan"
+        ],
+        "example_tl": "Nagbigay sa amin ang tagapagsanay ng tiyak at maisasagawang payo upang mapahusay ang pokus namin."
+      }
+    ],
+    "adaptive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Able to adjust to new conditions or circumstances.",
+        "example_en": "Adaptive study habits help students respond to changing demands.",
+        "tagalog": [
+          "nababatay sa pagbabago",
+          "madaling umangkop"
+        ],
+        "example_tl": "Nakakatulong ang mga gawi sa pag-aaral na madaling umangkop sa nagbabagong pangangailangan."
+      }
+    ],
+    "addressee": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The person to whom a letter, message, or other communication is directed.",
+        "example_en": "Write the addressee's full name on the envelope.",
+        "tagalog": [
+          "pinadalhan",
+          "taong sinusulatan"
+        ],
+        "example_tl": "Isulat sa sobre ang buong pangalan ng pinadalhan."
+      }
+    ],
+    "adjunct": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Something added to another thing but not essential to it; a person who holds a supporting academic position.",
+        "example_en": "The workbook is an adjunct to the main course.",
+        "tagalog": [
+          "karagdagang bahagi",
+          "pantulong"
+        ],
+        "example_tl": "Pantulong na materyal sa pangunahing kurso ang workbook."
+      }
+    ],
+    "adolescence": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The period of development between childhood and adulthood.",
+        "example_en": "During adolescence, many people develop a stronger sense of independence.",
+        "tagalog": [
+          "pagdadalaga o pagbibinata",
+          "panahon ng pagiging nagbibinata o nagdadalaga"
+        ],
+        "example_tl": "Sa panahon ng pagdadalaga o pagbibinata, mas nagiging malaya ang maraming tao."
+      }
+    ],
+    "adulthood": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The state or period of being an adult.",
+        "example_en": "She began saving money for adulthood while still in school.",
+        "tagalog": [
+          "pagiging adulto",
+          "hustong gulang"
+        ],
+        "example_tl": "Nagsimula siyang mag-ipon para sa buhay sa hustong gulang habang nag-aaral pa."
+      }
+    ],
+    "affective": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to feelings, emotions, or moods.",
+        "example_en": "The study examined how stress affects the affective side of learning.",
+        "tagalog": [
+          "may kaugnayan sa damdamin o emosyon"
+        ],
+        "example_tl": "Sinuri ng pag-aaral kung paano naaapektuhan ng stress ang emosyonal na bahagi ng pagkatuto."
+      }
+    ],
+    "affirmation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A positive statement or declaration; the act of confirming that something is true.",
+        "example_en": "She repeated a brief affirmation before the presentation.",
+        "tagalog": [
+          "positibong pahayag",
+          "pagpapatibay"
+        ],
+        "example_tl": "Inulit niya ang isang positibong pahayag bago ang presentasyon."
+      }
+    ],
+    "alluring": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Attractive or appealing in a way that draws interest or attention.",
+        "example_en": "The quiet beach looked alluring after a long week of work.",
+        "tagalog": [
+          "kaakit-akit",
+          "nakaaakit"
+        ],
+        "example_tl": "Kaakit-akit tingnan ang tahimik na dalampasigan matapos ang mahabang linggong pagtatrabaho."
+      }
+    ],
+    "amalgam": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A mixture or combination of different things; specifically, an alloy containing mercury.",
+        "example_en": "The final design is an amalgam of several earlier ideas.",
+        "tagalog": [
+          "pinaghalong mga bagay",
+          "haluang metal na may asoge"
+        ],
+        "example_tl": "Pinaghalong ilang naunang ideya ang pinal na disenyo."
+      }
+    ],
+    "ambiguity": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The quality of having more than one possible meaning or interpretation.",
+        "example_en": "The editor removed ambiguity from the instructions.",
+        "tagalog": [
+          "kalabuan",
+          "pagkakaroon ng higit sa isang kahulugan"
+        ],
+        "example_tl": "Inalis ng patnugot ang kalabuan sa mga tagubilin."
+      }
+    ],
+    "ambivalence": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The simultaneous presence of conflicting feelings or attitudes toward something.",
+        "example_en": "He felt ambivalence about leaving a familiar job for a new opportunity.",
+        "tagalog": [
+          "magkahalong damdamin",
+          "pag-aalinlangan"
+        ],
+        "example_tl": "Magkahalo ang damdamin niya tungkol sa pag-iwan sa pamilyar na trabaho para sa bagong pagkakataon."
+      }
+    ],
+    "ambivalent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having mixed or conflicting feelings about a person, thing, or decision.",
+        "example_en": "I am ambivalent about moving so far from my family.",
+        "tagalog": [
+          "may magkahalong damdamin",
+          "nag-aalinlangan"
+        ],
+        "example_tl": "May magkahalong damdamin ako tungkol sa paglipat nang napakalayo sa pamilya ko."
+      }
+    ],
+    "amygdala": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An almond-shaped part of the brain involved in processing emotion and memory.",
+        "example_en": "The amygdala helps the brain respond to emotional information.",
+        "tagalog": [
+          "amigdala",
+          "bahagi ng utak na nagpoproseso ng emosyon"
+        ],
+        "example_tl": "Tumutulong ang amigdala sa utak na tumugon sa impormasyong may kaugnayan sa emosyon."
+      }
+    ],
+    "anterior": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Situated toward the front of the body or an object.",
+        "example_en": "The anterior part of the structure faces the entrance.",
+        "tagalog": [
+          "nasa harapan",
+          "pangharap"
+        ],
+        "example_tl": "Nakaharap sa pasukan ang pangharap na bahagi ng estruktura."
+      }
+    ],
+    "antioxidant": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A substance that can limit oxidation and help protect cells from damage caused by free radicals.",
+        "example_en": "Berries contain antioxidant compounds.",
+        "tagalog": [
+          "antioxidant",
+          "sangkap na panlaban sa oksidasyon"
+        ],
+        "example_tl": "May mga sangkap na antioxidant ang mga berry."
+      }
+    ],
+    "apnea": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Temporary cessation of breathing, especially during sleep.",
+        "example_en": "The clinic evaluated him for sleep apnea.",
+        "tagalog": [
+          "pansamantalang paghinto ng paghinga",
+          "apnea"
+        ],
+        "example_tl": "Sinuri siya ng klinika para sa apnea habang natutulog."
+      }
+    ],
+    "arousal": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The state of being awake and responsive, or a state of heightened physiological or emotional activity.",
+        "example_en": "Bright light can increase arousal and make it harder to fall asleep.",
+        "tagalog": [
+          "pagkagising at pagiging alisto",
+          "pagtaas ng sigla o reaksiyon"
+        ],
+        "example_tl": "Maaaring magpalakas ng pagiging alisto ang maliwanag na ilaw at magpahirap sa pagtulog."
+      }
+    ],
+    "assimilation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The process of taking in and incorporating new information or ideas; also, the absorption of people or groups into a wider culture.",
+        "example_en": "Repeated practice supports the assimilation of new skills.",
+        "tagalog": [
+          "pagsasama sa dati nang kaalaman",
+          "pag-aangkop"
+        ],
+        "example_tl": "Tumutulong ang paulit-ulit na pagsasanay upang maisama sa dati nang kaalaman ang mga bagong kasanayan."
+      }
+    ],
+    "associative": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to the connection or linking of ideas, experiences, or things.",
+        "example_en": "Associative learning links a new idea with something already familiar.",
+        "tagalog": [
+          "may kaugnayan sa pag-uugnay"
+        ],
+        "example_tl": "Iniuugnay ng pagkatutong asosiyatibo ang bagong ideya sa isang pamilyar nang bagay."
+      }
+    ],
+    "audiobook": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A recording of a book being read aloud.",
+        "example_en": "She listened to an audiobook during her commute.",
+        "tagalog": [
+          "audiobook",
+          "aklat na binabasa nang malakas sa rekording"
+        ],
+        "example_tl": "Nakinig siya sa audiobook habang bumibiyahe."
+      }
+    ],
+    "auditory": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to hearing or the sense of sound.",
+        "example_en": "The lesson uses auditory cues to help learners remember the sequence.",
+        "tagalog": [
+          "may kaugnayan sa pandinig"
+        ],
+        "example_tl": "Gumagamit ang aralin ng mga pahiwatig na naririnig upang matulungan ang mga mag-aaral na matandaan ang pagkakasunod-sunod."
+      }
+    ],
+    "automation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The use of machines or computer systems to perform tasks with little or no human control.",
+        "example_en": "Automation handles routine tasks so the team can focus on complex work.",
+        "tagalog": [
+          "awtomasyon",
+          "paggamit ng makina upang kusang magsagawa ng gawain"
+        ],
+        "example_tl": "Pinangangasiwaan ng awtomasyon ang mga karaniwang gawain upang makatuon ang pangkat sa mas mahihirap na trabaho."
+      }
+    ],
+    "autonomously": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Independently, without being controlled or directed by another.",
+        "example_en": "The device can operate autonomously for several hours.",
+        "tagalog": [
+          "nang nagsasarili",
+          "nang walang panlabas na pangangasiwa"
+        ],
+        "example_tl": "Kayang gumana ng aparato nang nagsasarili sa loob ng ilang oras."
+      }
+    ],
+    "autopilot": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A system that automatically controls the direction of a vehicle; informally, acting without conscious attention.",
+        "example_en": "After months of practice, the routine felt almost like autopilot.",
+        "tagalog": [
+          "awtomatikong tagakontrol ng direksiyon",
+          "kilos na halos walang malay na pag-iisip"
+        ],
+        "example_tl": "Matapos ang ilang buwang pagsasanay, halos kusa na lamang niyang ginagawa ang nakasanayan."
+      }
+    ],
+    "backseat": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A rear seat in a vehicle; used in the phrase take a backseat to mean become less important or take a less active role.",
+        "example_en": "During the emergency, personal preferences took a backseat to safety.",
+        "tagalog": [
+          "upuan sa likuran",
+          "pumangalawa sa kahalagahan"
+        ],
+        "example_tl": "Sa panahon ng emerhensiya, pumangalawa sa kahalagahan ang mga personal na kagustuhan kumpara sa kaligtasan."
+      }
+    ],
+    "baroque": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to an elaborate artistic style that developed in Europe from the late sixteenth to the eighteenth century; highly ornate.",
+        "example_en": "The hall was decorated in an elaborate baroque style.",
+        "tagalog": [
+          "baroko",
+          "marangya at masalimuot na estilo"
+        ],
+        "example_tl": "Pinalamutian ang bulwagan sa marangya at masalimuot na estilong baroko."
+      }
+    ],
+    "basal": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Forming or relating to the base or bottom of something; in biology, relating to a base level of activity.",
+        "example_en": "The report measured the body's basal metabolic rate.",
+        "tagalog": [
+          "pang-ilalim",
+          "nasa pinakapundasyon"
+        ],
+        "example_tl": "Sinukat ng ulat ang basal na bilis ng metabolismo ng katawan."
+      }
+    ],
+    "bedside": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The area beside a bed; relating to care given to a patient at the bed.",
+        "example_en": "The nurse left a glass of water at the patient's bedside.",
+        "tagalog": [
+          "tabi ng kama",
+          "pangangalaga sa tabi ng higaan"
+        ],
+        "example_tl": "Nag-iwan ang nars ng isang basong tubig sa tabi ng kama ng pasyente."
+      }
+    ],
+    "bedtime": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The time when someone normally goes to bed.",
+        "example_en": "Keeping a regular bedtime can support better sleep.",
+        "tagalog": [
+          "oras ng pagtulog"
+        ],
+        "example_tl": "Makakatulong sa mas maayos na tulog ang pagpapanatili ng regular na oras ng pagtulog."
+      }
+    ],
+    "beginner": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who is just starting to learn or do something.",
+        "example_en": "The course is designed for a beginner with no prior experience.",
+        "tagalog": [
+          "baguhan",
+          "nagsisimula pa lamang"
+        ],
+        "example_tl": "Dinisenyo ang kurso para sa baguhang wala pang karanasan."
+      }
+    ],
+    "behavior": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The way a person or animal acts, especially in response to a situation or stimulus.",
+        "example_en": "Small changes in behavior can build into lasting habits.",
+        "tagalog": [
+          "pag-uugali",
+          "asal"
+        ],
+        "example_tl": "Maaaring maging pangmatagalang gawi ang maliliit na pagbabago sa pag-uugali."
+      }
+    ],
+    "behavioral": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to behavior or the study of behavior.",
+        "example_en": "The program uses behavioral strategies to support healthy routines.",
+        "tagalog": [
+          "may kaugnayan sa pag-uugali"
+        ],
+        "example_tl": "Gumagamit ang programa ng mga estratehiyang may kaugnayan sa pag-uugali upang suportahan ang malusog na mga gawain."
+      }
+    ],
+    "bequeath": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To leave property or possessions to someone in a will; to pass something on to a future generation.",
+        "example_en": "She hoped to bequeath her love of learning to her children.",
+        "tagalog": [
+          "ipamana",
+          "ipasa sa susunod na salinlahi"
+        ],
+        "example_tl": "Umasa siyang maipamana sa mga anak ang pagmamahal niya sa pagkatuto."
+      }
+    ],
+    "bestseller": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A book or other product that sells in very large numbers.",
+        "example_en": "The author's latest book became a bestseller.",
+        "tagalog": [
+          "pinakamabentang aklat o produkto"
+        ],
+        "example_tl": "Naging pinakamabentang aklat ang pinakabagong gawa ng may-akda."
+      }
+    ],
+    "biographer": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who writes an account of another person's life.",
+        "example_en": "The biographer interviewed friends and colleagues for the book.",
+        "tagalog": [
+          "manunulat ng talambuhay"
+        ],
+        "example_tl": "Kinapanayam ng manunulat ng talambuhay ang mga kaibigan at kasamahan para sa aklat."
+      }
+    ],
+    "biologist": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A scientist who studies living organisms and life processes.",
+        "example_en": "The biologist observed how the plants responded to light.",
+        "tagalog": [
+          "biyologo",
+          "siyentistang nag-aaral ng mga buhay na organismo"
+        ],
+        "example_tl": "Inobserbahan ng biyologo kung paano tumugon sa liwanag ang mga halaman."
+      }
+    ],
+    "birthright": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A right, status, or possession that belongs to someone because of birth or inheritance.",
+        "example_en": "The family treated education as a birthright for every child.",
+        "tagalog": [
+          "karapatang minamana mula sa pagsilang"
+        ],
+        "example_tl": "Itinuring ng pamilya na karapatan ng bawat bata mula sa pagsilang ang edukasyon."
+      }
+    ],
+    "cognitive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to the mental processes of knowing, learning, remembering, and thinking.",
+        "example_en": "Sleep can affect cognitive performance the next day.",
+        "tagalog": [
+          "may kaugnayan sa pag-iisip at pagkatuto"
+        ],
+        "example_tl": "Maaaring makaapekto ang tulog sa kakayahang mag-isip kinabukasan."
+      }
     ]
   },
   "synonyms": {
