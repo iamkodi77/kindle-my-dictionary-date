@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Oxford English-English-Tagalog Dictionary",
-  "headwords": 16524,
-  "synonyms": 35429,
+  "headwords": 16838,
+  "synonyms": 35541,
   "sametypesequence": "h",
   "source": {
     "repository": "https://github.com/iamkodi77/kindle-my-dictionary-date",
@@ -11,20 +11,20 @@
   },
   "files": {
     "oxford-en-tl.dict.dz": {
-      "size": 2261731,
-      "sha256": "713781dd6330747cf881a174866379dc9f98212a51f0bdb4ba2472a74ac977e7"
+      "size": 2301170,
+      "sha256": "b0cc4951a24ec8e720ce6591b4529303f53833d9e311df1505bd524b67d83ea3"
     },
     "oxford-en-tl.idx": {
-      "size": 271386,
-      "sha256": "57a6400326f6c048c5454f935a680ceea42145271f26fa83d6928c6f16c9cad6"
+      "size": 276689,
+      "sha256": "32b7765c69986662908290744b00769471e05bb758f8ddee92bbb10c342df0a4"
     },
     "oxford-en-tl.ifo": {
       "size": 163,
-      "sha256": "e7350d664e8a76b5a23b5940fe817f3e9f765994975e263cb95d9c91cef13958"
+      "sha256": "7f3ddcc975599b493f5b5dd86e5e60789de02a2439d16564e3db3a744c661b2c"
     },
     "oxford-en-tl.syn": {
-      "size": 496775,
-      "sha256": "d8a70df801bc426e2a972a2597c965abaa7580cb39755b05bd1efd49bf2d8e34"
+      "size": 498259,
+      "sha256": "d6fd47d6215dd2ea6db847f7d35c4284cf6d812a1d41174e63b5a7a373a3559a"
     }
   }
 }
