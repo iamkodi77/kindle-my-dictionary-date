@@ -6,7 +6,11 @@
         "cefr": "",
         "meaning": "Mentioned or referred to earlier in the text or conversation.",
         "example_en": "The aforementioned changes will take effect next month.",
-        "tagalog": ["nabanggit na", "nauna nang nabanggit", "nasabi na"],
+        "tagalog": [
+          "nabanggit na",
+          "nauna nang nabanggit",
+          "nasabi na"
+        ],
         "example_tl": "Magkakabisa sa susunod na buwan ang mga pagbabagong nabanggit na. (The aforementioned changes will take effect next month.)"
       }
     ],
@@ -16,7 +20,11 @@
         "cefr": "",
         "meaning": "Gaping, open-mouthed.",
         "example_en": "The gaping audience.",
-        "tagalog": ["nakanganga", "nakatunganga", "nganga"],
+        "tagalog": [
+          "nakanganga",
+          "nakatunganga",
+          "nganga"
+        ],
         "example_tl": "Nakatunganga lamang siya habang pinapanood ang palabas. (He simply stood agape while watching the show.)"
       }
     ],
@@ -26,7 +34,12 @@
         "cefr": "",
         "meaning": "1 a person whose job is to help someone important, such as a government official, an officer, or a leader. 2 in the US, a person who assists a teacher or a nurse.",
         "example_en": "The president met with his senior aides before the announcement.",
-        "tagalog": ["katulong", "kasangga", "katuwang", "alalay"],
+        "tagalog": [
+          "katulong",
+          "kasangga",
+          "katuwang",
+          "alalay"
+        ],
         "example_tl": "Nakipagpulong ang pangulo sa kanyang mga mataas na katulong bago ang anunsyo. (The president met with his senior aides before the announcement.)"
       }
     ],
@@ -36,7 +49,11 @@
         "cefr": "",
         "meaning": "1 similar or related in nature or character (often followed by to). 2 related by blood.",
         "example_en": "What he felt was closer to pity, akin to sorrow.",
-        "tagalog": ["kahawig", "katulad", "kamag-anak"],
+        "tagalog": [
+          "kahawig",
+          "katulad",
+          "kamag-anak"
+        ],
         "example_tl": "Ang naramdaman niya ay kahawig ng malalim na kalungkutan. (What she felt was akin to deep sorrow.)"
       }
     ],
@@ -46,7 +63,11 @@
         "cefr": "C1",
         "meaning": "Although; even though (used to add a fact that slightly changes or limits what you have just said).",
         "example_en": "The flat is small, albeit comfortable.",
-        "tagalog": ["bagaman", "kahit na", "subalit"],
+        "tagalog": [
+          "bagaman",
+          "kahit na",
+          "subalit"
+        ],
         "example_tl": "Maliit ang apartment, bagaman komportable. (The flat is small, albeit comfortable.)"
       }
     ],
@@ -56,7 +77,11 @@
         "cefr": "C1",
         "meaning": "Not friendly or interested in other people; deliberately cool and distant.",
         "example_en": "She stayed aloof from the office gossip and just kept to her work.",
-        "tagalog": ["distansyado", "malamig ang pakikitungo", "ayaw makihalubilo"],
+        "tagalog": [
+          "distansyado",
+          "malamig ang pakikitungo",
+          "ayaw makihalubilo"
+        ],
         "example_tl": "Nanatiling distansyado siya sa tsismisan sa opisina at nagpokus na lang sa trabaho. (She stayed aloof from the office gossip and just focused on her work.)"
       },
       {
@@ -64,7 +89,12 @@
         "cefr": "",
         "meaning": "At a distance; apart from other people or things (especially in the phrase keep aloof).",
         "example_en": "He kept aloof during the argument, saying nothing at all.",
-        "tagalog": ["sa malayo", "hiwalay", "bukod", "nang walang pakikialam"],
+        "tagalog": [
+          "sa malayo",
+          "hiwalay",
+          "bukod",
+          "nang walang pakikialam"
+        ],
         "example_tl": "Nanatili siyang hiwalay noong pagtatalo at wala man lang siyang sinabi. (He kept aloof during the argument and said nothing at all.)"
       }
     ],
@@ -74,7 +104,11 @@
         "cefr": "",
         "meaning": "To confuse or perplex completely; make unable to think clearly.",
         "example_en": "The complicated instructions completely befuddled the newcomers.",
-        "tagalog": ["lituhin", "guluhin ang isip", "tuliruhin"],
+        "tagalog": [
+          "lituhin",
+          "guluhin ang isip",
+          "tuliruhin"
+        ],
         "example_tl": "Lubos na nilito ng magulong panuto ang mga baguhan. (The complicated instructions completely befuddled the newcomers.)"
       }
     ],
@@ -84,7 +118,11 @@
         "cefr": "",
         "meaning": "The act or process of improving something; the state of being made better, especially a person's character, condition, or standard of living.",
         "example_en": "The new program aims at the betterment of the whole community.",
-        "tagalog": ["pagpapabuti", "pagbubuti", "pag-unlad"],
+        "tagalog": [
+          "pagpapabuti",
+          "pagbubuti",
+          "pag-unlad"
+        ],
         "example_tl": "Layunin ng bagong programa ang pagpapabuti ng buong komunidad. (The new program aims at the betterment of the whole community.)"
       }
     ],
@@ -94,7 +132,11 @@
         "cefr": "",
         "meaning": "1 set of attuned bells. 2 sounds made by this.",
         "example_en": "The chimes of the old clock echoed down the hall.",
-        "tagalog": ["dupikal", "repike", "tunog ng kampana"],
+        "tagalog": [
+          "dupikal",
+          "repike",
+          "tunog ng kampana"
+        ],
         "example_tl": "Umalingawngaw ang repike ng lumang orasan sa pasilyo. (The chimes of the old clock echoed down the hall.)"
       },
       {
@@ -102,7 +144,11 @@
         "cefr": "",
         "meaning": "1 to ring melodiously as a bell or chime. 2 to interrupt or join a conversation (chimed in).",
         "example_en": "The bells and gongs chimed at midnight.",
-        "tagalog": ["tumunog", "kumalembang", "sumabat"],
+        "tagalog": [
+          "tumunog",
+          "kumalembang",
+          "sumabat"
+        ],
         "example_tl": "Tumunog ang mga kampana pagsapit ng hatinggabi. (The bells chimed at midnight.)"
       }
     ],
@@ -112,7 +158,11 @@
         "cefr": "",
         "meaning": "1 (of a bird or an insect) to make short, high, repeated sounds. 2 to say something in a cheerful, high voice.",
         "example_en": "Sparrows chirruped in the mango tree outside the window.",
-        "tagalog": ["humuni", "sumiyap", "tumili"],
+        "tagalog": [
+          "humuni",
+          "sumiyap",
+          "tumili"
+        ],
         "example_tl": "Humuni ang mga maya sa puno ng mangga sa labas ng bintana. (The sparrows chirruped in the mango tree outside the window.)"
       }
     ],
@@ -122,7 +172,11 @@
         "cefr": "",
         "meaning": "An idea, phrase, or plot that has been used so often that it no longer feels original or sincere.",
         "example_en": "The movie's ending is a cliché we have seen a hundred times.",
-        "tagalog": ["gasgas na parirala", "gasgas na ideya", "gasgas na kasabihan"],
+        "tagalog": [
+          "gasgas na parirala",
+          "gasgas na ideya",
+          "gasgas na kasabihan"
+        ],
         "example_tl": "Gasgas na parirala ang pagtatapos ng pelikula na napanood na natin nang napakaraming beses. (The movie's ending is a cliché we have seen many times.)"
       }
     ],
@@ -132,7 +186,12 @@
         "cefr": "",
         "meaning": "To force somebody to do something by using threats, pressure, or violence.",
         "example_en": "The company was accused of coercing its staff into working overtime.",
-        "tagalog": ["pilitin", "sapilitan", "ipilit", "takutan"],
+        "tagalog": [
+          "pilitin",
+          "sapilitan",
+          "ipilit",
+          "takutan"
+        ],
         "example_tl": "Inakusahan ang kompanya ng pamimilit sa mga empleyado nitong mag-overtime. (The company was accused of coercing its staff into working overtime.)"
       }
     ],
@@ -142,7 +201,12 @@
         "cefr": "B1",
         "meaning": "1 to decide or believe something after considering the facts. 2 to finish something, or bring something to an end. 3 to complete an agreement or arrangement formally.",
         "example_en": "After reviewing the data, the team concluded that the app was safe.",
-        "tagalog": ["huminuha", "magpasyang", "tapusin", "wakasan"],
+        "tagalog": [
+          "huminuha",
+          "magpasyang",
+          "tapusin",
+          "wakasan"
+        ],
         "example_tl": "Matapos repasuhin ang datos, nahinuha ng team na ligtas ang app. (After reviewing the data, the team concluded that the app was safe.)"
       }
     ],
@@ -152,7 +216,11 @@
         "cefr": "",
         "meaning": "Contrary to what intuition or common sense would suggest; unexpected or seeming illogical at first.",
         "example_en": "It may seem counterintuitive, but slowing down can help you finish the task sooner.",
-        "tagalog": ["salungat sa inaasahan", "hindi agad kapani-paniwala", "tila labag sa sentido komun"],
+        "tagalog": [
+          "salungat sa inaasahan",
+          "hindi agad kapani-paniwala",
+          "tila labag sa sentido komun"
+        ],
         "example_tl": "Maaaring salungat sa inaasahan, pero makatutulong ang pagbagal upang matapos mo agad ang gawain. (It may seem counterintuitive, but slowing down can help you finish the task sooner.)"
       }
     ],
@@ -162,7 +230,12 @@
         "cefr": "C1",
         "meaning": "To think about whether you should do something, or how you should do something.",
         "example_en": "You're too young to be contemplating retirement.",
-        "tagalog": ["balakin", "magbalak", "pag-isipan", "dili-dilihin"],
+        "tagalog": [
+          "balakin",
+          "magbalak",
+          "pag-isipan",
+          "dili-dilihin"
+        ],
         "example_tl": "Bata ka pa para pag-isipan ang pagreretiro. (You're too young to be contemplating retirement.)"
       }
     ],
@@ -172,7 +245,11 @@
         "cefr": "C1",
         "meaning": "The opposite fact, situation, or opinion (used especially in the phrase on the contrary).",
         "example_en": "The results were not disappointing; on the contrary, they were better than we had hoped.",
-        "tagalog": ["kabaligtaran", "kasaliwaan", "kasalungat"],
+        "tagalog": [
+          "kabaligtaran",
+          "kasaliwaan",
+          "kasalungat"
+        ],
         "example_tl": "Hindi nakakadismaya ang resulta; sa kabaligtaran, mas maganda pa ito kaysa inaasahan namin. (The results were not disappointing; on the contrary, they were better than we had hoped.)"
       },
       {
@@ -180,7 +257,12 @@
         "cefr": "",
         "meaning": "1 (contrary to) completely different from or opposed to something. 2 (of a person) stubbornly refusing to agree or do what others want. 3 (of wind or weather) unfavourable.",
         "example_en": "Contrary to what many people think, stress is not always bad for you.",
-        "tagalog": ["salungat", "kabaligtaran", "pasalungat", "matigas ang ulo"],
+        "tagalog": [
+          "salungat",
+          "kabaligtaran",
+          "pasalungat",
+          "matigas ang ulo"
+        ],
         "example_tl": "Salungat sa iniisip ng maraming tao, hindi laging masama ang stress para sa iyo. (Contrary to what many people think, stress is not always bad for you.)"
       }
     ],
@@ -190,7 +272,11 @@
         "cefr": "",
         "meaning": "To make somebody feel sad, discouraged, or without hope.",
         "example_en": "The long delay dejected even the most patient volunteers.",
-        "tagalog": ["palungkutin", "palumbayin", "magpahina ng loob"],
+        "tagalog": [
+          "palungkutin",
+          "palumbayin",
+          "magpahina ng loob"
+        ],
         "example_tl": "Pinanghinaan ng loob kahit ang pinakamatiisin na volunteer dahil sa mahabang pagkaantala. (The long delay dejected even the most patient volunteers.)"
       }
     ],
@@ -200,7 +286,11 @@
         "cefr": "",
         "meaning": "Showing a lack of respect for somebody or something; insulting or disparaging.",
         "example_en": "He was warned for making derogatory comments about his co-workers.",
-        "tagalog": ["mapanlait", "mapanghamak", "nakasisira ng dangal"],
+        "tagalog": [
+          "mapanlait",
+          "mapanghamak",
+          "nakasisira ng dangal"
+        ],
         "example_tl": "Binigyan siya ng babala dahil sa mga mapanlait na komento tungkol sa kaniyang mga katrabaho. (He was warned for making derogatory comments about his co-workers.)"
       }
     ],
@@ -210,7 +300,11 @@
         "cefr": "",
         "meaning": "Having or showing dignity.",
         "example_en": "Her dignified demeanor.",
-        "tagalog": ["marangal", "kagalang-galang", "may dignidad"],
+        "tagalog": [
+          "marangal",
+          "kagalang-galang",
+          "may dignidad"
+        ],
         "example_tl": "Nanatili siyang marangal at mahinahon sa harap ng pagsubok. (She remained dignified and calm in the face of hardship.)"
       }
     ],
@@ -220,7 +314,12 @@
         "cefr": "",
         "meaning": "The feeling that somebody or something does not deserve your respect; scorn or contempt.",
         "example_en": "She looked at the cheap copies with open disdain.",
-        "tagalog": ["paghamak", "panghahamak", "pagmamaliit", "pagtatakwil"],
+        "tagalog": [
+          "paghamak",
+          "panghahamak",
+          "pagmamaliit",
+          "pagtatakwil"
+        ],
         "example_tl": "Tiningnan niya ang mumurahing kopya nang may hayagang paghamak. (She looked at the cheap copies with open disdain.)"
       },
       {
@@ -228,7 +327,11 @@
         "cefr": "",
         "meaning": "To refuse or reject somebody or something because you feel they do not deserve your respect.",
         "example_en": "He disdained to ask for help, even when he was clearly struggling.",
-        "tagalog": ["hamakin", "maliitin", "tanggihan nang may paghamak"],
+        "tagalog": [
+          "hamakin",
+          "maliitin",
+          "tanggihan nang may paghamak"
+        ],
         "example_tl": "Hinamak niya ang paghingi ng tulong kahit malinaw na nahihirapan siya. (He disdained to ask for help even though he was clearly struggling.)"
       }
     ],
@@ -238,7 +341,11 @@
         "cefr": "",
         "meaning": "Showing contempt or lack of respect; scornful.",
         "example_en": "He gave a disdainful glance at the messy paperwork.",
-        "tagalog": ["mapanghamak", "mapanlait", "mapagmataas"],
+        "tagalog": [
+          "mapanghamak",
+          "mapanlait",
+          "mapagmataas"
+        ],
         "example_tl": "Tiningnan niya nang may mapanghamak na tingin ang magulong mga papel. (He gave the messy papers a disdainful look.)"
       }
     ],
@@ -248,7 +355,10 @@
         "cefr": "",
         "meaning": "Used to express mild anger or annoyance.",
         "example_en": "Drat, I left my keys inside the house!",
-        "tagalog": ["buwisit", "naku naman"],
+        "tagalog": [
+          "buwisit",
+          "naku naman"
+        ],
         "example_tl": "Naku naman, naiwan ko sa loob ng bahay ang mga susi ko! (Drat, I left my keys inside the house!)"
       },
       {
@@ -256,7 +366,10 @@
         "cefr": "",
         "meaning": "Used as dratted: annoying or troublesome.",
         "example_en": "This dratted rain won't stop falling.",
-        "tagalog": ["nakakainis", "nakakabuwisit"],
+        "tagalog": [
+          "nakakainis",
+          "nakakabuwisit"
+        ],
         "example_tl": "Ayaw tumigil ng nakakainis na ulang ito. (This dratted rain won't stop.)"
       }
     ],
@@ -266,7 +379,11 @@
         "cefr": "",
         "meaning": "Fear greatly, especially in advance.",
         "example_en": "I fear the winters in Moscow.",
-        "tagalog": ["katakutan", "pangambahan", "matakot"],
+        "tagalog": [
+          "katakutan",
+          "pangambahan",
+          "matakot"
+        ],
         "example_tl": "Nang magkagayo'y sinabi ko sa inyo, Huwag kayong mangilabot ni matakot sa kanila. (Then I said unto you, Dread not, neither be afraid of them.)"
       },
       {
@@ -274,7 +391,12 @@
         "cefr": "",
         "meaning": "Great fear or apprehension.",
         "example_en": "The student looked around the examination room with apprehension.",
-        "tagalog": ["lagim", "kalagiman", "hilakbot", "kahilakbutan"],
+        "tagalog": [
+          "lagim",
+          "kalagiman",
+          "hilakbot",
+          "kahilakbutan"
+        ],
         "example_tl": "Hindi ba kayo tatakutin ng kaniyang karilagan, at ang gulat sa kaniya ay sasa inyo? (Shall not his excellency make you afraid? and his dread fall upon you?)"
       },
       {
@@ -282,7 +404,12 @@
         "cefr": "",
         "meaning": "1 dreaded. 2 archaic awe-inspiring, dreadful.",
         "example_en": "The awful war.",
-        "tagalog": ["nakakikilabot", "kagulat-gulat", "terible", "kasindak-sindak"],
+        "tagalog": [
+          "nakakikilabot",
+          "kagulat-gulat",
+          "terible",
+          "kasindak-sindak"
+        ],
         "example_tl": "Ang Panginoon ng mga hukbo, siya ang inyong aariing banal; at sumakaniya ang inyong takot, at sumakaniya ang inyong pangingilabot. (Sanctify the Lord of hosts himself; and let him be your fear, and let him be your dread.)"
       }
     ],
@@ -292,7 +419,11 @@
         "cefr": "",
         "meaning": "A country, area, or group of people that is surrounded by, or is very different from, the country, area, or people around it.",
         "example_en": "The old town remained a quiet enclave in the middle of the busy city.",
-        "tagalog": ["enklabe", "nakapaloob na teritoryo", "hiwalay na pamayanan"],
+        "tagalog": [
+          "enklabe",
+          "nakapaloob na teritoryo",
+          "hiwalay na pamayanan"
+        ],
         "example_tl": "Ang lumang bayan ay nanatiling tahimik na enklabe sa gitna ng abalang lungsod. (The old town remained a quiet enclave in the middle of the busy city.)"
       }
     ],
@@ -302,7 +433,12 @@
         "cefr": "C1",
         "meaning": "To attract or persuade somebody to do something by offering something pleasant, exciting, or rewarding.",
         "example_en": "Low prices enticed shoppers into the mall.",
-        "tagalog": ["udyukan", "hikayatin", "akiting", "tuksuhin"],
+        "tagalog": [
+          "udyukan",
+          "hikayatin",
+          "akiting",
+          "tuksuhin"
+        ],
         "example_tl": "Naakit ng murang presyo ang mga mamimili papasok sa mall. (Low prices enticed shoppers into the mall.)"
       }
     ],
@@ -312,7 +448,11 @@
         "cefr": "",
         "meaning": "Practicable, possible.",
         "example_en": "Your plan sounds feasible enough to try.",
-        "tagalog": ["posible", "maaaring gawin", "maisasagawa"],
+        "tagalog": [
+          "posible",
+          "maaaring gawin",
+          "maisasagawa"
+        ],
         "example_tl": "Mukhang posible at maisasagawa ang iyong plano. (Your plan seems feasible and doable.)"
       }
     ],
@@ -322,7 +462,11 @@
         "cefr": "",
         "meaning": "1 an area of land controlled by a lord under the feudal system; a fief. 2 disapproving: an organization, department, or business that one person controls completely and does not allow others to influence.",
         "example_en": "Each manager guarded his own fiefdom and shared nothing with the others.",
-        "tagalog": ["pyudo", "lupang sakop", "personal na nasasakupan"],
+        "tagalog": [
+          "pyudo",
+          "lupang sakop",
+          "personal na nasasakupan"
+        ],
         "example_tl": "Iniingatan ng bawat manedyer ang sarili niyang lupang sakop at walang ibinahagi sa iba. (Each manager guarded his own fiefdom and shared nothing with the others.)"
       }
     ],
@@ -332,7 +476,10 @@
         "cefr": "A1",
         "meaning": "The flames, light and heat, and often smoke, that are produced when something burns.",
         "example_en": "Don't forget to put out the fire.",
-        "tagalog": ["apoy", "sunog"],
+        "tagalog": [
+          "apoy",
+          "sunog"
+        ],
         "example_tl": "Huwag limuting patayin ang apoy."
       },
       {
@@ -340,7 +487,12 @@
         "cefr": "B1",
         "meaning": "To shoot bullets, etc. from a gun or other weapon; to dismiss somebody from their job.",
         "example_en": "The soldiers fired into the air as a warning.",
-        "tagalog": ["magpaputok", "paputukin", "sisantehin", "tanggalin"],
+        "tagalog": [
+          "magpaputok",
+          "paputukin",
+          "sisantehin",
+          "tanggalin"
+        ],
         "example_tl": "Nagpaputok sa ere ang mga sundalo bilang babala. (The soldiers fired into the air as a warning.)"
       }
     ],
@@ -350,7 +502,12 @@
         "cefr": "B2",
         "meaning": "1 a sudden strong feeling of fear; a shock that makes you afraid. 2 an experience or situation that makes you feel afraid.",
         "example_en": "The door slammed so loudly that it gave me a terrible fright.",
-        "tagalog": ["takot", "sindak", "gulat", "hilakbot"],
+        "tagalog": [
+          "takot",
+          "sindak",
+          "gulat",
+          "hilakbot"
+        ],
         "example_tl": "Napakalakas ng pagbagsak ng pinto kaya labis akong nagulat at natakot. (The door slammed so loudly that it gave me a terrible fright.)"
       }
     ],
@@ -360,7 +517,12 @@
         "cefr": "",
         "meaning": "Shine like a wet or polished surface.",
         "example_en": "The doe's eyes glistened in the morning light.",
-        "tagalog": ["kuminang", "kumislap", "magningning", "sumikat"],
+        "tagalog": [
+          "kuminang",
+          "kumislap",
+          "magningning",
+          "sumikat"
+        ],
         "example_tl": "Ang napakalayong araw ay sumikat nang mahina sa mga mayelong larang at kabundukan ng malayong Pluto. (The very distant sun shone faintly on the ice fields and mountains of faraway Pluto.)"
       },
       {
@@ -368,7 +530,12 @@
         "cefr": "",
         "meaning": "Glitter; sparkle.",
         "example_en": "The doe's eyes glistened in the morning light.",
-        "tagalog": ["kislap", "ningning", "dabdab", "luningning"],
+        "tagalog": [
+          "kislap",
+          "ningning",
+          "dabdab",
+          "luningning"
+        ],
         "example_tl": "Nagniningning ang mga bituin sa langit. (Stars shine above in the sky.)"
       }
     ],
@@ -378,7 +545,11 @@
         "cefr": "",
         "meaning": "Chiefly British, informal: lacking intelligence, vitality, or awareness; foolish.",
         "example_en": "He stood there with a gormless expression on his face.",
-        "tagalog": ["tuliro", "tanga", "walang kamuwangan"],
+        "tagalog": [
+          "tuliro",
+          "tanga",
+          "walang kamuwangan"
+        ],
         "example_tl": "Nakatayo lamang siya roon na tila tuliro at walang ideya sa nangyayari. (He just stood there looking gormless, with no idea what was happening.)"
       }
     ],
@@ -388,7 +559,11 @@
         "cefr": "",
         "meaning": "From this time onward; from now on.",
         "example_en": "Henceforth, all library books must be returned within two weeks.",
-        "tagalog": ["mula ngayon", "magmula ngayon", "buhat ngayon"],
+        "tagalog": [
+          "mula ngayon",
+          "magmula ngayon",
+          "buhat ngayon"
+        ],
         "example_tl": "Mula ngayon, mas maingat na siyang magpapasya. (Henceforth, she will make decisions more carefully.)"
       }
     ],
@@ -398,7 +573,12 @@
         "cefr": "C1",
         "meaning": "To make it difficult for somebody to do something or for something to happen; to slow something down.",
         "example_en": "Heavy rain hindered the rescue teams.",
-        "tagalog": ["makasagabal", "pumigil", "makapigil", "magpabagal"],
+        "tagalog": [
+          "makasagabal",
+          "pumigil",
+          "makapigil",
+          "magpabagal"
+        ],
         "example_tl": "Nakasagabal ang malakas na ulan sa mga rescue team. (Heavy rain hindered the rescue teams.)"
       }
     ],
@@ -408,7 +588,11 @@
         "cefr": "",
         "meaning": "A very large crowd or group of people, often moving in a disorderly way.",
         "example_en": "Hordes of commuters rushed toward the train station.",
-        "tagalog": ["kawan", "pulutong", "malaking pangkat"],
+        "tagalog": [
+          "kawan",
+          "pulutong",
+          "malaking pangkat"
+        ],
         "example_tl": "Isang malaking pulutong ng mga pasahero ang nagmamadali patungo sa estasyon. (A horde of passengers rushed toward the station.)"
       }
     ],
@@ -418,7 +602,12 @@
         "cefr": "",
         "meaning": "Informal: easily annoyed or offended, and showing it in a sulky way.",
         "example_en": "She got huffy when nobody agreed with her plan.",
-        "tagalog": ["maramdamin", "nagtampo", "nakasimangot", "sumisinghal"],
+        "tagalog": [
+          "maramdamin",
+          "nagtampo",
+          "nakasimangot",
+          "sumisinghal"
+        ],
         "example_tl": "Nagtampo siya nang walang sumang-ayon sa plano niya. (She got huffy when nobody agreed with her plan.)"
       }
     ],
@@ -428,7 +617,11 @@
         "cefr": "",
         "meaning": "1 based on or involving an idea or a suggested situation that has not been proved or has not yet happened; supposed rather than actual. 2 of a question: asked to make people think or to discuss possibilities.",
         "example_en": "Let's consider a hypothetical case where the market crashes tomorrow.",
-        "tagalog": ["batay sa palagay", "hipotetikal", "kathang-isip"],
+        "tagalog": [
+          "batay sa palagay",
+          "hipotetikal",
+          "kathang-isip"
+        ],
         "example_tl": "Isipin natin ang isang kathang-isip na sitwasyon kung saan biglang bumagsak ang merkado bukas. (Let's consider a hypothetical case where the market crashes tomorrow.)"
       },
       {
@@ -436,7 +629,11 @@
         "cefr": "",
         "meaning": "Used as hypothetically: in a way based on an imagined situation or possibility rather than on facts.",
         "example_en": "Hypothetically, we could finish by Friday if nothing goes wrong.",
-        "tagalog": ["kung sakali", "sa palagay", "batay sa palagay"],
+        "tagalog": [
+          "kung sakali",
+          "sa palagay",
+          "batay sa palagay"
+        ],
         "example_tl": "Kung sakali, matatapos natin ito bago mag-Biyernes kung walang magiging problema. (Hypothetically, we could finish by Friday if nothing goes wrong.)"
       }
     ],
@@ -446,7 +643,11 @@
         "cefr": "",
         "meaning": "1 (of something unpleasant) to be about to happen very soon. 2 (literary) to hover or hang over somebody or something.",
         "example_en": "The dark clouds told us that a heavy storm was impending.",
-        "tagalog": ["malapit nang mangyari", "paparating na", "nagbabanta"],
+        "tagalog": [
+          "malapit nang mangyari",
+          "paparating na",
+          "nagbabanta"
+        ],
         "example_tl": "Sinabi ng maiitim na ulap na paparating na ang malakas na bagyo. (The dark clouds told us a strong storm was impending.)"
       }
     ],
@@ -456,7 +657,11 @@
         "cefr": "",
         "meaning": "About to happen soon, especially something unpleasant or threatening.",
         "example_en": "Dark clouds warned everyone of the impending storm.",
-        "tagalog": ["nalalapit", "nagbabanta", "paparating"],
+        "tagalog": [
+          "nalalapit",
+          "nagbabanta",
+          "paparating"
+        ],
         "example_tl": "Nagbabala ang maiitim na ulap tungkol sa paparating na bagyo. (Dark clouds warned of the impending storm.)"
       }
     ],
@@ -466,7 +671,12 @@
         "cefr": "C1",
         "meaning": "1 not enough in amount or quality for what is needed. 2 not good enough, or not able to deal with a situation.",
         "example_en": "The lighting in the room was inadequate for reading.",
-        "tagalog": ["kulang", "kapos", "hindi sapat", "di-angkop"],
+        "tagalog": [
+          "kulang",
+          "kapos",
+          "hindi sapat",
+          "di-angkop"
+        ],
         "example_tl": "Kulang ang ilaw sa silid para makapagbasa. (The lighting in the room was inadequate for reading.)"
       }
     ],
@@ -476,7 +686,12 @@
         "cefr": "",
         "meaning": "1 to introduce a new leader publicly with a ceremony. 2 to open a new building, service, or system officially. 3 to begin a new period or activity.",
         "example_en": "The new library was inaugurated by the mayor last Monday.",
-        "tagalog": ["pasinayaan", "magpasinaya", "inaugurahan", "magbukas nang opisyal"],
+        "tagalog": [
+          "pasinayaan",
+          "magpasinaya",
+          "inaugurahan",
+          "magbukas nang opisyal"
+        ],
         "example_tl": "Pinasinayaan ng alkalde ang bagong silid-aklatan noong Lunes. (The mayor inaugurated the new library last Monday.)"
       }
     ],
@@ -486,7 +701,11 @@
         "cefr": "",
         "meaning": "1 to act in an excessively obedient or submissive way to please someone powerful. 2 historically, to kneel and touch the ground with the forehead in respect.",
         "example_en": "She refused to kowtow to unfair demands.",
-        "tagalog": ["yumukod", "sumipsip", "magpakumbaba nang labis"],
+        "tagalog": [
+          "yumukod",
+          "sumipsip",
+          "magpakumbaba nang labis"
+        ],
         "example_tl": "Tumanggi siyang yumukod at sumunod sa mga hindi makatarungang utos. (She refused to kowtow to unfair demands.)"
       },
       {
@@ -494,7 +713,9 @@
         "cefr": "",
         "meaning": "A deep bow made by kneeling and touching the forehead to the ground.",
         "example_en": "Guests offered a respectful kowtow before the elder.",
-        "tagalog": ["malalim na pagyukod"],
+        "tagalog": [
+          "malalim na pagyukod"
+        ],
         "example_tl": "Nagbigay sila ng malalim na pagyukod bilang tanda ng paggalang. (They made a deep kowtow as a sign of respect.)"
       }
     ],
@@ -504,7 +725,11 @@
         "cefr": "",
         "meaning": "Humor or lack of seriousness, especially during a serious or formal situation.",
         "example_en": "His joke brought a brief moment of levity to the tense meeting.",
-        "tagalog": ["kagaanan ng loob", "pagbibiro", "kawalan ng kaseryosohan"],
+        "tagalog": [
+          "kagaanan ng loob",
+          "pagbibiro",
+          "kawalan ng kaseryosohan"
+        ],
         "example_tl": "Nagdala ng kaunting kagaanan ng loob ang biro niya sa seryosong pulong. (His joke brought a touch of levity to the serious meeting.)"
       }
     ],
@@ -514,7 +739,12 @@
         "cefr": "",
         "meaning": "So unreasonable, silly, or exaggerated that it makes you laugh; ridiculous.",
         "example_en": "The idea that one app could fix everything is ludicrous.",
-        "tagalog": ["katawa-tawa", "walang katuturan", "kakatwa", "kalokohan"],
+        "tagalog": [
+          "katawa-tawa",
+          "walang katuturan",
+          "kakatwa",
+          "kalokohan"
+        ],
         "example_tl": "Katawa-tawa ang ideyang kayang ayusin ng isang app ang lahat. (The idea that one app could fix everything is ludicrous.)"
       }
     ],
@@ -524,7 +754,12 @@
         "cefr": "",
         "meaning": "1 a small amount of food; a bite. 2 a very small piece or amount of something.",
         "example_en": "She ate every last morsel of the cake.",
-        "tagalog": ["subo", "kapiraso", "kapyangot", "tipak"],
+        "tagalog": [
+          "subo",
+          "kapiraso",
+          "kapyangot",
+          "tipak"
+        ],
         "example_tl": "Inubos niya ang bawat subo ng keyk. (She ate every morsel of the cake.)"
       }
     ],
@@ -534,7 +769,12 @@
         "cefr": "",
         "meaning": "1 to speak in a low, unclear voice that is hard to hear. 2 to complain quietly to yourself.",
         "example_en": "He muttered an apology and hurried out of the room.",
-        "tagalog": ["magbubulong", "ibulong", "bumulung-bulong", "mag-ungot"],
+        "tagalog": [
+          "magbubulong",
+          "ibulong",
+          "bumulung-bulong",
+          "mag-ungot"
+        ],
         "example_tl": "Nagbulong siya ng paumanhin at nagmadaling lumabas ng silid. (He muttered an apology and hurried out of the room.)"
       },
       {
@@ -542,7 +782,11 @@
         "cefr": "",
         "meaning": "A low, unclear sound of somebody speaking quietly.",
         "example_en": "A low mutter ran through the crowd.",
-        "tagalog": ["bulong", "ungol", "bulung-bulong"],
+        "tagalog": [
+          "bulong",
+          "ungol",
+          "bulung-bulong"
+        ],
         "example_tl": "Isang mahinang bulung-bulong ang narinig sa karamihan. (A low mutter ran through the crowd.)"
       }
     ],
@@ -552,7 +796,11 @@
         "cefr": "",
         "meaning": "1 giving the impression that something bad or unpleasant is going to happen. 2 (literary) marking a bad omen; inauspicious.",
         "example_en": "There was an ominous silence before the storm broke.",
-        "tagalog": ["nagbabanta", "masamang tanda", "nakakabahala"],
+        "tagalog": [
+          "nagbabanta",
+          "masamang tanda",
+          "nakakabahala"
+        ],
         "example_tl": "May nagbabantang katahimikan bago rumagasa ang bagyo. (There was an ominous silence before the storm broke.)"
       }
     ],
@@ -562,7 +810,11 @@
         "cefr": "",
         "meaning": "1 able to be touched or felt. 2 readily perceived.",
         "example_en": "The tension in the room was palpable.",
-        "tagalog": ["madaling maramdaman", "kapansin-pansin", "malinaw"],
+        "tagalog": [
+          "madaling maramdaman",
+          "kapansin-pansin",
+          "malinaw"
+        ],
         "example_tl": "Ramdam na ramdam ang tensiyon sa loob ng silid. (The tension inside the room was palpable.)"
       }
     ],
@@ -572,7 +824,10 @@
         "cefr": "",
         "meaning": "1 bar, branch, etc. used by a bird to rest on. 2 high place for a person or thing to rest on. 3 hist. measure of length, especially for land, of 51/2 yards.",
         "example_en": "The bird hopped down from its high perch.",
-        "tagalog": ["dapuan", "sangang dapuan"],
+        "tagalog": [
+          "dapuan",
+          "sangang dapuan"
+        ],
         "example_tl": "Lumapag ang ibon sa mataas na sangang dapuan nito. (The bird landed on its high perch.)"
       },
       {
@@ -580,7 +835,11 @@
         "cefr": "",
         "meaning": "Settle or rest on or as on a perch etc.",
         "example_en": "The birds perched high in the tree.",
-        "tagalog": ["dumapo", "nakadapo", "humapon"],
+        "tagalog": [
+          "dumapo",
+          "nakadapo",
+          "humapon"
+        ],
         "example_tl": "Dumapo ang mga ibon sa mataas na puno. (The birds perched high in the tree.)"
       }
     ],
@@ -590,7 +849,11 @@
         "cefr": "",
         "meaning": "Resentment; hurt pride.",
         "example_en": "His temper sparked like damp firewood.",
-        "tagalog": ["pika", "hinanakit", "sama ng loob"],
+        "tagalog": [
+          "pika",
+          "hinanakit",
+          "sama ng loob"
+        ],
         "example_tl": "Umalis siya nang may sama ng loob dahil sa nangyari. (He left in a fit of pique over what happened.)"
       },
       {
@@ -598,7 +861,11 @@
         "cefr": "",
         "meaning": "1 to arouse interest or curiosity. 2 to offend or irritate someone's pride.",
         "example_en": "The strange clue piqued her curiosity.",
-        "tagalog": ["pukawin", "inisin", "kilitiin ang interes"],
+        "tagalog": [
+          "pukawin",
+          "inisin",
+          "kilitiin ang interes"
+        ],
         "example_tl": "Pinukaw ng kakaibang palatandaan ang kanyang pagkamausisa. (The strange clue piqued her curiosity.)"
       }
     ],
@@ -608,7 +875,10 @@
         "cefr": "",
         "meaning": "To set, put, or drop something down heavily and carelessly.",
         "example_en": "He plonked the heavy suitcase down on the floor.",
-        "tagalog": ["ibagsak", "ilapag nang pabigla"],
+        "tagalog": [
+          "ibagsak",
+          "ilapag nang pabigla"
+        ],
         "example_tl": "Ibinagsak niya nang pabigla ang mabigat na maleta sa sahig. (He plonked the heavy suitcase onto the floor.)"
       },
       {
@@ -616,7 +886,10 @@
         "cefr": "",
         "meaning": "1 a heavy dull sound of something dropping. 2 informal, cheap or inferior wine.",
         "example_en": "The book landed with a loud plonk on the desk.",
-        "tagalog": ["kalabog", "bagsak"],
+        "tagalog": [
+          "kalabog",
+          "bagsak"
+        ],
         "example_tl": "Bumagsak ang libro nang may malakas na kalabog sa mesa. (The book landed on the desk with a loud plonk.)"
       }
     ],
@@ -626,7 +899,11 @@
         "cefr": "",
         "meaning": "Dealing with matters from a practical point of view.",
         "example_en": "A matter-of-fact (or pragmatic) approach to the problem.",
-        "tagalog": ["praktikal", "makatotohanan", "praktiko"],
+        "tagalog": [
+          "praktikal",
+          "makatotohanan",
+          "praktiko"
+        ],
         "example_tl": "Kailangan natin ng praktikal na solusyon sa problemang ito. (We need a pragmatic solution to this problem.)"
       }
     ],
@@ -636,7 +913,11 @@
         "cefr": "",
         "meaning": "1 to make somebody likely to suffer from a particular illness. 2 to influence somebody in advance so that they are more likely to feel or behave in a certain way.",
         "example_en": "Genes can predispose some people to heart disease.",
-        "tagalog": ["maghantad", "magpahilig nang una", "gawing madaling tablan"],
+        "tagalog": [
+          "maghantad",
+          "magpahilig nang una",
+          "gawing madaling tablan"
+        ],
         "example_tl": "Maaaring maghantad ang mga gene sa ilang tao sa sakit sa puso. (Genes can predispose some people to heart disease.)"
       }
     ],
@@ -646,7 +927,11 @@
         "cefr": "",
         "meaning": "A tendency or inclination to suffer from something or behave in a particular way.",
         "example_en": "Some families share a genetic predisposition to heart disease.",
-        "tagalog": ["likas na hilig", "pagkahilig", "disposisyon"],
+        "tagalog": [
+          "likas na hilig",
+          "pagkahilig",
+          "disposisyon"
+        ],
         "example_tl": "May likas na hilig siyang maging mahinahon kahit sa oras ng krisis. (She has a natural predisposition to stay calm even in a crisis.)"
       }
     ],
@@ -656,7 +941,10 @@
         "cefr": "",
         "meaning": "1 expand and contract rhythmically; throb. 2 vibrate, quiver, thrill.",
         "example_en": "The city pulsated with music and excitement.",
-        "tagalog": ["tumibok", "pumintig"],
+        "tagalog": [
+          "tumibok",
+          "pumintig"
+        ],
         "example_tl": "Ang lungsod ay tumibok sa musika at kasabikan. (The city pulsated with music and excitement.)"
       }
     ],
@@ -666,7 +954,11 @@
         "cefr": "",
         "meaning": "A person or business that sells or supplies food, goods, or services.",
         "example_en": "The shop is a longtime purveyor of fine coffee and pastries.",
-        "tagalog": ["tagapagtustos", "tagapaglaan", "suplayer"],
+        "tagalog": [
+          "tagapagtustos",
+          "tagapaglaan",
+          "suplayer"
+        ],
         "example_tl": "Matagal nang tagapagtustos ng masarap na kape ang tindahang ito. (This shop has long been a purveyor of fine coffee.)"
       }
     ],
@@ -676,7 +968,12 @@
         "cefr": "C1",
         "meaning": "Unwilling and hesitant to do something, especially because you are not sure that it is right or because you do not want to do it.",
         "example_en": "Many employees are reluctant to report problems to their manager.",
-        "tagalog": ["nag-aatubili", "alangan", "mabigat ang loob", "ayaw sana"],
+        "tagalog": [
+          "nag-aatubili",
+          "alangan",
+          "mabigat ang loob",
+          "ayaw sana"
+        ],
         "example_tl": "Maraming empleyado ang nag-aatubiling iulat ang problema sa kanilang manager. (Many employees are reluctant to report problems to their manager.)"
       }
     ],
@@ -686,7 +983,12 @@
         "cefr": "C1",
         "meaning": "To do something harmful to somebody because they have harmed you; to strike back.",
         "example_en": "The government threatened to retaliate against the new import taxes.",
-        "tagalog": ["gumanti", "maghiganti", "magbalos", "manlaban pabalik"],
+        "tagalog": [
+          "gumanti",
+          "maghiganti",
+          "magbalos",
+          "manlaban pabalik"
+        ],
         "example_tl": "Nagbanta ang gobyerno na gaganti laban sa mga bagong buwis sa import. (The government threatened to retaliate against the new import taxes.)"
       }
     ],
@@ -696,7 +998,11 @@
         "cefr": "",
         "meaning": "A quick, sharp, or witty reply, especially one that answers a criticism or insult.",
         "example_en": "“Speak for yourself,” was her quick retort.",
-        "tagalog": ["pakli", "matalim na sagot", "mabilis na tugon"],
+        "tagalog": [
+          "pakli",
+          "matalim na sagot",
+          "mabilis na tugon"
+        ],
         "example_tl": "“Ikaw ang magsalita para sa sarili mo,” ang mabilis niyang pakli. (“Speak for yourself,” was her quick retort.)"
       },
       {
@@ -704,7 +1010,12 @@
         "cefr": "",
         "meaning": "1 to reply quickly and sharply, especially to a criticism. 2 to repay an insult or attack in the same way.",
         "example_en": "She retorted angrily when she was blamed for the mistake.",
-        "tagalog": ["sumagot nang pabalang", "pumakli", "ipakli", "gumanti ng sagot"],
+        "tagalog": [
+          "sumagot nang pabalang",
+          "pumakli",
+          "ipakli",
+          "gumanti ng sagot"
+        ],
         "example_tl": "Sumagot siya nang pabalang nang sisihin siya sa pagkakamali. (She retorted angrily when she was blamed for the mistake.)"
       }
     ],
@@ -714,7 +1025,11 @@
         "cefr": "",
         "meaning": "A long, complicated, and annoying procedure or rambling story.",
         "example_en": "We had to go through the whole rigmarole of filling out ten forms.",
-        "tagalog": ["pasikot-sikot", "mahabang seremonya", "abalang proseso"],
+        "tagalog": [
+          "pasikot-sikot",
+          "mahabang seremonya",
+          "abalang proseso"
+        ],
         "example_tl": "Dumaan pa kami sa mahabang pasikot-sikot bago naaprubahan ang papel. (We had to go through a whole rigmarole before the paper was approved.)"
       }
     ],
@@ -724,7 +1039,11 @@
         "cefr": "",
         "meaning": "An angry or sullen expression in which the eyebrows are pulled together.",
         "example_en": "He greeted the visitor with an angry scowl.",
-        "tagalog": ["simangot", "masamang tingin", "pagkunot ng noo"],
+        "tagalog": [
+          "simangot",
+          "masamang tingin",
+          "pagkunot ng noo"
+        ],
         "example_tl": "Sinalubong niya ang bisita nang masamang simangot. (He greeted the visitor with an angry scowl.)"
       },
       {
@@ -732,7 +1051,11 @@
         "cefr": "",
         "meaning": "To look at somebody or something with an angry or sullen expression.",
         "example_en": "She scowled at the noisy crowd outside.",
-        "tagalog": ["sumimangot", "simangutan", "kumunot ang noo"],
+        "tagalog": [
+          "sumimangot",
+          "simangutan",
+          "kumunot ang noo"
+        ],
         "example_tl": "Sumimangot siya sa maingay na pulutong sa labas. (She scowled at the noisy crowd outside.)"
       }
     ],
@@ -742,7 +1065,11 @@
         "cefr": "",
         "meaning": "To crush, crumple, or squeeze tightly into a smaller shape.",
         "example_en": "She scrunched the paper into a tight ball.",
-        "tagalog": ["lukutin", "lamukusin", "pisilin"],
+        "tagalog": [
+          "lukutin",
+          "lamukusin",
+          "pisilin"
+        ],
         "example_tl": "Nilamukos niya ang papel hanggang maging bilog ito. (She scrunched the paper into a ball.)"
       },
       {
@@ -750,7 +1077,10 @@
         "cefr": "",
         "meaning": "A crunching sound or crumpled state.",
         "example_en": "Snow gave a loud scrunch under his boots.",
-        "tagalog": ["kaluskos", "paglamukos"],
+        "tagalog": [
+          "kaluskos",
+          "paglamukos"
+        ],
         "example_tl": "May malakas na kaluskos sa ilalim ng kanyang sapatos. (There was a loud scrunch under his shoes.)"
       }
     ],
@@ -760,7 +1090,11 @@
         "cefr": "",
         "meaning": "Showing embarrassment or shame because you have done something silly or wrong.",
         "example_en": "He gave a sheepish grin after knocking over the glass.",
-        "tagalog": ["nahihiya", "kimi", "tila napahiya"],
+        "tagalog": [
+          "nahihiya",
+          "kimi",
+          "tila napahiya"
+        ],
         "example_tl": "Ngumiti siya nang nahihiya matapos matabig ang baso. (He smiled sheepishly after knocking over the glass.)"
       }
     ],
@@ -770,7 +1104,11 @@
         "cefr": "",
         "meaning": "1 to sit, lie, or fall with arms and legs spread out awkwardly. 2 to spread out over a wide area untidily.",
         "example_en": "The tired dog sprawled across the cool floor.",
-        "tagalog": ["humandusay", "bumulagta", "kumalat"],
+        "tagalog": [
+          "humandusay",
+          "bumulagta",
+          "kumalat"
+        ],
         "example_tl": "Humandusay ang pagod na aso sa malamig na sahig. (The tired dog sprawled across the cool floor.)"
       },
       {
@@ -778,7 +1116,10 @@
         "cefr": "",
         "meaning": "An untidy, irregular spread of buildings or limbs.",
         "example_en": "Urban sprawl has reached the nearby farmland.",
-        "tagalog": ["pagkalat", "pagkahandusay"],
+        "tagalog": [
+          "pagkalat",
+          "pagkahandusay"
+        ],
         "example_tl": "Umabot na sa mga bukirin ang mabilis na pagkalat ng lungsod. (Urban sprawl has already reached the farmlands.)"
       }
     ],
@@ -788,7 +1129,10 @@
         "cefr": "A2",
         "meaning": "Having four straight equal sides and four angles of 90°.",
         "example_en": "A square has four angles.",
-        "tagalog": ["parisukat", "kuwadrado"],
+        "tagalog": [
+          "parisukat",
+          "kuwadrado"
+        ],
         "example_tl": "May apat na sulok ang parisukat."
       },
       {
@@ -796,7 +1140,10 @@
         "cefr": "A2",
         "meaning": "A shape with four straight sides of equal length and four angles of 90°; a piece of something that has this shape.",
         "example_en": "Robert Hooke, a biologist from England, saw small squares in cork with a microscope.",
-        "tagalog": ["parisukat", "kuwadrado"],
+        "tagalog": [
+          "parisukat",
+          "kuwadrado"
+        ],
         "example_tl": "Nakita ni Robert Hooke, isang biologo mula sa Inglatera, ang mga maliliit na parisukat sa tapon gamit ang mikroskopyo."
       },
       {
@@ -804,7 +1151,11 @@
         "cefr": "",
         "meaning": "1 squarely (hit me square on the jaw). 2 fairly, honestly.",
         "example_en": "She faced the difficult problem squarely.",
-        "tagalog": ["nang tuwiran", "nang direkta", "nang parisukat"],
+        "tagalog": [
+          "nang tuwiran",
+          "nang direkta",
+          "nang parisukat"
+        ],
         "example_tl": "Hinarap niya nang tuwiran ang mabigat na problema. (She faced the difficult problem squarely.)"
       }
     ],
@@ -814,7 +1165,12 @@
         "cefr": "",
         "meaning": "1 holding on to something firmly; not giving up easily. 2 continuing for a long time and difficult to get rid of. 3 (of memory) very good at remembering.",
         "example_en": "Her tenacious research habits finally paid off.",
-        "tagalog": ["matiyaga", "matibay ang kapit", "hindi sumusuko", "mapilit"],
+        "tagalog": [
+          "matiyaga",
+          "matibay ang kapit",
+          "hindi sumusuko",
+          "mapilit"
+        ],
         "example_tl": "Sa wakas ay nagbunga ang matiyaga niyang pagsasaliksik. (Her tenacious research finally paid off.)"
       }
     ],
@@ -824,7 +1180,11 @@
         "cefr": "",
         "meaning": "1 pulsate, especially with more than the usual force or rapidity. 2 vibrate with a persistent rhythm or with emotion.",
         "example_en": "My head is throbbing.",
-        "tagalog": ["tumibok", "pumintig", "kumirot"],
+        "tagalog": [
+          "tumibok",
+          "pumintig",
+          "kumirot"
+        ],
         "example_tl": "Tumitibok nang mabilis at kumikirot ang ulo ko. (My head is throbbing rapidly.)"
       },
       {
@@ -832,7 +1192,12 @@
         "cefr": "",
         "meaning": "1 throbbing. 2 (especially violent) pulsation.",
         "example_en": "I felt a throb in my head.",
-        "tagalog": ["pintig", "pulso", "kutog", "tibok"],
+        "tagalog": [
+          "pintig",
+          "pulso",
+          "kutog",
+          "tibok"
+        ],
         "example_tl": "Na ito'y hindi magiging kalumbayan sa iyo o kutog man ng loob sa aking panginoon, maging ikaw ay nagbubo ng dugo sa walang kabuluhan, o gumanti ng sa kaniyang sarili ang aking panginoon: at pagka gumawa ang Panginoon ng mabuti sa aking panginoon, alalahanin mo nga ang iyong lingkod. (That this shall be no grief unto thee, nor offence of heart unto my lord, either that thou hast shed blood causeless, or that my lord hath avenged himself: but when the Lord shall have dealt well with my lord, then remember thine handmaid.)"
       }
     ],
@@ -842,7 +1207,11 @@
         "cefr": "",
         "meaning": "1 guardianship or protection. 2 instruction or guidance under a tutor.",
         "example_en": "Under her teacher's tutelage, she quickly mastered the piano.",
-        "tagalog": ["paggabay", "pag-aalaga", "pagtuturo"],
+        "tagalog": [
+          "paggabay",
+          "pag-aalaga",
+          "pagtuturo"
+        ],
         "example_tl": "Sa ilalim ng paggabay ng kanyang guro, mabilis siyang natuto. (Under her teacher's tutelage, she learned quickly.)"
       }
     ],
@@ -852,7 +1221,11 @@
         "cefr": "",
         "meaning": "Not embarrassed, ashamed, or discouraged.",
         "example_en": "She gave an unabashed cheer when her team scored.",
-        "tagalog": ["walang hiya-hiya", "tahasan", "hindi nahihiya"],
+        "tagalog": [
+          "walang hiya-hiya",
+          "tahasan",
+          "hindi nahihiya"
+        ],
         "example_tl": "Sumigaw siya nang walang hiya-hiya nang manalo ang kanyang koponan. (She gave an unabashed cheer when her team won.)"
       }
     ],
@@ -862,7 +1235,11 @@
         "cefr": "",
         "meaning": "1 strong, healthy, and full of energy. 2 forceful and energetic.",
         "example_en": "She shook her head vigorously when asked to agree.",
-        "tagalog": ["masigla", "malakas", "masigasig"],
+        "tagalog": [
+          "masigla",
+          "malakas",
+          "masigasig"
+        ],
         "example_tl": "Masigla niyang iniling ang kanyang ulo nang tanungin siya. (She shook her head vigorously when asked.)"
       }
     ],
@@ -872,7 +1249,11 @@
         "cefr": "",
         "meaning": "A short, sharp, high cry, especially one made by a dog in pain or excitement.",
         "example_en": "The puppy gave a sharp yelp when its tail was stepped on.",
-        "tagalog": ["tili", "matinis na tahol", "hiyaw"],
+        "tagalog": [
+          "tili",
+          "matinis na tahol",
+          "hiyaw"
+        ],
         "example_tl": "Tumili ang tuta nang matapakan ang buntot nito. (The puppy gave a sharp yelp when its tail was stepped on.)"
       },
       {
@@ -880,7 +1261,11 @@
         "cefr": "",
         "meaning": "To make a short, sharp, high cry, or to shout something in a high voice.",
         "example_en": "She yelped in surprise when the cold water hit her.",
-        "tagalog": ["tumili", "mapasigaw", "sumigaw nang matinis"],
+        "tagalog": [
+          "tumili",
+          "mapasigaw",
+          "sumigaw nang matinis"
+        ],
         "example_tl": "Napatili siya sa gulat nang tumama ang malamig na tubig sa kaniya. (She yelped in surprise when the cold water hit her.)"
       }
     ],
@@ -890,105 +1275,5142 @@
         "cefr": "",
         "meaning": "A person who secretly enters a place or organization to gather information, influence it, or cause harm.",
         "example_en": "The guards caught the infiltrator before he could reach the control room.",
-        "tagalog": ["espiya", "palihim na nakapasok", "infiltrador"],
+        "tagalog": [
+          "espiya",
+          "palihim na nakapasok",
+          "infiltrador"
+        ],
         "example_tl": "Nahuli ng mga guwardiya ang espiya bago siya nakapasok sa silid-pangkontrol. (The guards caught the infiltrator before he could reach the control room.)"
       }
     ]
   },
   "synonyms": {
-    "aides": ["aide"],
-    "aloofness": ["aloof"],
-    "befuddled": ["befuddle"],
-    "befuddles": ["befuddle"],
-    "befuddling": ["befuddle"],
-    "betterments": ["betterment"],
-    "chimed": ["chime"],
-    "chirruped": ["chirrup"],
-    "chirruping": ["chirrup"],
-    "chirrups": ["chirrup"],
-    "cliche": ["cliché"],
-    "cliches": ["cliché"],
-    "clichés": ["cliché"],
-    "coerced": ["coerce"],
-    "coerces": ["coerce"],
-    "coercing": ["coerce"],
-    "concluded": ["conclude"],
-    "concludes": ["conclude"],
-    "concluding": ["conclude"],
-    "deemed": ["deem"],
-    "dejected": ["deject"],
-    "dejecting": ["deject"],
-    "dejects": ["deject"],
-    "disdained": ["disdain"],
-    "disdainfully": ["disdainful"],
-    "disdaining": ["disdain"],
-    "disdains": ["disdain"],
-    "dratted": ["drat"],
-    "dratting": ["drat"],
-    "dreading": ["dread"],
-    "enclaves": ["enclave"],
-    "enticed": ["entice"],
-    "entices": ["entice"],
-    "enticing": ["entice"],
-    "fiefdoms": ["fiefdom"],
-    "frights": ["fright"],
-    "glistened": ["glisten"],
-    "hindered": ["hinder"],
-    "hindering": ["hinder"],
-    "hinders": ["hinder"],
-    "hordes": ["horde"],
-    "huffily": ["huffy"],
-    "hypothetically": ["hypothetical"],
-    "hypotheticals": ["hypothetical"],
-    "impended": ["impend"],
-    "impends": ["impend"],
-    "inadequately": ["inadequate"],
-    "infiltrators": ["infiltrator"],
-    "inaugurated": ["inaugurate"],
-    "inaugurates": ["inaugurate"],
-    "inaugurating": ["inaugurate"],
-    "kowtowed": ["kowtow"],
-    "kowtowing": ["kowtow"],
-    "kowtows": ["kowtow"],
-    "ludicrously": ["ludicrous"],
-    "morsels": ["morsel"],
-    "muttered": ["mutter"],
-    "muttering": ["mutter"],
-    "mutters": ["mutter"],
-    "ominously": ["ominous"],
-    "perched": ["perch"],
-    "piqued": ["pique"],
-    "plonked": ["plonk"],
-    "plonking": ["plonk"],
-    "plonks": ["plonk"],
-    "pragmatically": ["pragmatic"],
-    "predisposed": ["predispose"],
-    "predisposes": ["predispose"],
-    "predisposing": ["predispose"],
-    "predispositions": ["predisposition"],
-    "pulsating": ["pulsate"],
-    "purveyors": ["purveyor"],
-    "reluctantly": ["reluctant"],
-    "retaliated": ["retaliate"],
-    "retaliates": ["retaliate"],
-    "retaliating": ["retaliate"],
-    "retorted": ["retort"],
-    "rigmaroles": ["rigmarole"],
-    "scowled": ["scowl"],
-    "scrunched": ["scrunch"],
-    "scrunches": ["scrunch"],
-    "scrunching": ["scrunch"],
-    "sheepishly": ["sheepish"],
-    "sprawled": ["sprawl"],
-    "sprawling": ["sprawl"],
-    "sprawls": ["sprawl"],
-    "squarely": ["square"],
-    "tenaciously": ["tenacious"],
-    "throbbed": ["throb"],
-    "unabashedly": ["unabashed"],
-    "vigorously": ["vigorous"],
-    "yelped": ["yelp"],
-    "yelping": ["yelp"],
-    "yelps": ["yelp"]
+    "abandoning": [
+      "abandon"
+    ],
+    "abilities": [
+      "ability"
+    ],
+    "abruptly": [
+      "abrupt"
+    ],
+    "absently": [
+      "absent"
+    ],
+    "accepted": [
+      "accept"
+    ],
+    "accomplishing": [
+      "accomplish"
+    ],
+    "accosted": [
+      "accost"
+    ],
+    "achieved": [
+      "achieve"
+    ],
+    "acquainted": [
+      "acquaint"
+    ],
+    "acted": [
+      "act"
+    ],
+    "actions": [
+      "action"
+    ],
+    "activities": [
+      "activity"
+    ],
+    "adamantly": [
+      "adamant"
+    ],
+    "addressing": [
+      "address"
+    ],
+    "adjoining": [
+      "adjoin"
+    ],
+    "adopted": [
+      "adopt"
+    ],
+    "adored": [
+      "adore"
+    ],
+    "adults": [
+      "adult"
+    ],
+    "advancing": [
+      "advance"
+    ],
+    "advantages": [
+      "advantage"
+    ],
+    "adventurers": [
+      "adventurer"
+    ],
+    "adventuring": [
+      "adventure"
+    ],
+    "affectionately": [
+      "affectionate"
+    ],
+    "affixing": [
+      "affix"
+    ],
+    "ages": [
+      "age"
+    ],
+    "aggravated": [
+      "aggravate"
+    ],
+    "agitated": [
+      "agitate"
+    ],
+    "agreed": [
+      "agree"
+    ],
+    "aides": [
+      "aide"
+    ],
+    "aimed": [
+      "aim"
+    ],
+    "aiming": [
+      "aim"
+    ],
+    "airing": [
+      "air"
+    ],
+    "alarms": [
+      "alarm"
+    ],
+    "alerting": [
+      "alert"
+    ],
+    "allowed": [
+      "allow"
+    ],
+    "aloofness": [
+      "aloof"
+    ],
+    "amped": [
+      "amp"
+    ],
+    "angered": [
+      "anger"
+    ],
+    "angles": [
+      "angle"
+    ],
+    "animals": [
+      "animal"
+    ],
+    "announced": [
+      "announce"
+    ],
+    "answered": [
+      "answer"
+    ],
+    "answers": [
+      "answer"
+    ],
+    "apes": [
+      "ape"
+    ],
+    "apologized": [
+      "apologize"
+    ],
+    "apologizing": [
+      "apologize"
+    ],
+    "apparitions": [
+      "apparition"
+    ],
+    "appearances": [
+      "appearance"
+    ],
+    "appeared": [
+      "appear"
+    ],
+    "appears": [
+      "appear"
+    ],
+    "applies": [
+      "apply"
+    ],
+    "appointed": [
+      "appoint"
+    ],
+    "appreciated": [
+      "appreciate"
+    ],
+    "approached": [
+      "approach"
+    ],
+    "approaching": [
+      "approach"
+    ],
+    "archers": [
+      "archer"
+    ],
+    "arcing": [
+      "arc"
+    ],
+    "areas": [
+      "area"
+    ],
+    "argued": [
+      "argue"
+    ],
+    "arrested": [
+      "arrest"
+    ],
+    "arrived": [
+      "arrive"
+    ],
+    "arriving": [
+      "arrive"
+    ],
+    "arrows": [
+      "arrow"
+    ],
+    "asked": [
+      "ask"
+    ],
+    "asking": [
+      "ask"
+    ],
+    "aspects": [
+      "aspect"
+    ],
+    "assassins": [
+      "assassin"
+    ],
+    "assets": [
+      "asset"
+    ],
+    "assigned": [
+      "assign"
+    ],
+    "assumed": [
+      "assume"
+    ],
+    "assumptions": [
+      "assumption"
+    ],
+    "assured": [
+      "assure"
+    ],
+    "attached": [
+      "attach"
+    ],
+    "attacked": [
+      "attack"
+    ],
+    "attacking": [
+      "attack"
+    ],
+    "attacks": [
+      "attack"
+    ],
+    "attempted": [
+      "attempt"
+    ],
+    "attempts": [
+      "attempt"
+    ],
+    "attendants": [
+      "attendant"
+    ],
+    "attended": [
+      "attend"
+    ],
+    "attitudes": [
+      "attitude"
+    ],
+    "attributed": [
+      "attribute"
+    ],
+    "averaged": [
+      "average"
+    ],
+    "avidly": [
+      "avid"
+    ],
+    "avoided": [
+      "avoid"
+    ],
+    "avoiding": [
+      "avoid"
+    ],
+    "awaited": [
+      "await"
+    ],
+    "awaiting": [
+      "await"
+    ],
+    "awkwardly": [
+      "awkward"
+    ],
+    "backed": [
+      "back"
+    ],
+    "backs": [
+      "back"
+    ],
+    "bags": [
+      "bag"
+    ],
+    "bandits": [
+      "bandit"
+    ],
+    "barking": [
+      "bark"
+    ],
+    "barks": [
+      "bark"
+    ],
+    "barracks": [
+      "barrack"
+    ],
+    "basics": [
+      "basic"
+    ],
+    "basing": [
+      "base"
+    ],
+    "baths": [
+      "bath"
+    ],
+    "battled": [
+      "battle"
+    ],
+    "beams": [
+      "beam"
+    ],
+    "beastly": [
+      "beast"
+    ],
+    "beasts": [
+      "beast"
+    ],
+    "beating": [
+      "beat"
+    ],
+    "beats": [
+      "beat"
+    ],
+    "becoming": [
+      "become"
+    ],
+    "befuddled": [
+      "befuddle"
+    ],
+    "befuddles": [
+      "befuddle"
+    ],
+    "befuddling": [
+      "befuddle"
+    ],
+    "behaved": [
+      "behave"
+    ],
+    "behaving": [
+      "behave"
+    ],
+    "believed": [
+      "believe"
+    ],
+    "believing": [
+      "believe"
+    ],
+    "belonged": [
+      "belong"
+    ],
+    "belonging": [
+      "belong"
+    ],
+    "belongs": [
+      "belong"
+    ],
+    "benefiting": [
+      "benefit"
+    ],
+    "bested": [
+      "best"
+    ],
+    "betrayed": [
+      "betray"
+    ],
+    "betterments": [
+      "betterment"
+    ],
+    "bewildered": [
+      "bewilder"
+    ],
+    "birds": [
+      "bird"
+    ],
+    "birthing": [
+      "birth"
+    ],
+    "bits": [
+      "bit"
+    ],
+    "blades": [
+      "blade"
+    ],
+    "blankets": [
+      "blanket"
+    ],
+    "bleeding": [
+      "bleed"
+    ],
+    "blinded": [
+      "blind"
+    ],
+    "blinked": [
+      "blink"
+    ],
+    "blocking": [
+      "block"
+    ],
+    "blowing": [
+      "blow"
+    ],
+    "blows": [
+      "blow"
+    ],
+    "bluntly": [
+      "blunt"
+    ],
+    "blushed": [
+      "blush"
+    ],
+    "boars": [
+      "boar"
+    ],
+    "bodies": [
+      "body"
+    ],
+    "bodyguards": [
+      "bodyguard"
+    ],
+    "boiled": [
+      "boil"
+    ],
+    "bonds": [
+      "bond"
+    ],
+    "bones": [
+      "bone"
+    ],
+    "booked": [
+      "book"
+    ],
+    "books": [
+      "book"
+    ],
+    "boosted": [
+      "boost"
+    ],
+    "bordered": [
+      "border"
+    ],
+    "borders": [
+      "border"
+    ],
+    "botched": [
+      "botch"
+    ],
+    "bothered": [
+      "bother"
+    ],
+    "bottled": [
+      "bottle"
+    ],
+    "bottles": [
+      "bottle"
+    ],
+    "bounced": [
+      "bounce"
+    ],
+    "bowed": [
+      "bow"
+    ],
+    "bowing": [
+      "bow"
+    ],
+    "bows": [
+      "bow"
+    ],
+    "boys": [
+      "boy"
+    ],
+    "braced": [
+      "brace"
+    ],
+    "brains": [
+      "brain"
+    ],
+    "brakes": [
+      "brake"
+    ],
+    "branches": [
+      "branch"
+    ],
+    "brandished": [
+      "brandish"
+    ],
+    "brawling": [
+      "brawl"
+    ],
+    "breached": [
+      "breach"
+    ],
+    "brighter": [
+      "bright"
+    ],
+    "bringing": [
+      "bring"
+    ],
+    "brothers": [
+      "brother"
+    ],
+    "bubbling": [
+      "bubble"
+    ],
+    "buildings": [
+      "building"
+    ],
+    "bullets": [
+      "bullet"
+    ],
+    "bumped": [
+      "bump"
+    ],
+    "bundled": [
+      "bundle"
+    ],
+    "burglars": [
+      "burglar"
+    ],
+    "burned": [
+      "burn"
+    ],
+    "bursting": [
+      "burst"
+    ],
+    "busted": [
+      "bust"
+    ],
+    "butchered": [
+      "butcher"
+    ],
+    "butchering": [
+      "butcher"
+    ],
+    "butts": [
+      "butt"
+    ],
+    "cackling": [
+      "cackle"
+    ],
+    "calls": [
+      "call"
+    ],
+    "calmed": [
+      "calm"
+    ],
+    "calmer": [
+      "calm"
+    ],
+    "canceling": [
+      "cancel"
+    ],
+    "captured": [
+      "capture"
+    ],
+    "caressing": [
+      "caress"
+    ],
+    "carps": [
+      "carp"
+    ],
+    "carriages": [
+      "carriage"
+    ],
+    "carrying": [
+      "carry"
+    ],
+    "carved": [
+      "carve"
+    ],
+    "cases": [
+      "case"
+    ],
+    "casually": [
+      "casual"
+    ],
+    "catapulted": [
+      "catapult"
+    ],
+    "cats": [
+      "cat"
+    ],
+    "caused": [
+      "cause"
+    ],
+    "causes": [
+      "cause"
+    ],
+    "causing": [
+      "cause"
+    ],
+    "cautiously": [
+      "cautious"
+    ],
+    "caves": [
+      "cave"
+    ],
+    "ceases": [
+      "cease"
+    ],
+    "celebrated": [
+      "celebrate"
+    ],
+    "centered": [
+      "center"
+    ],
+    "centimeters": [
+      "centimeter"
+    ],
+    "chairs": [
+      "chair"
+    ],
+    "challenged": [
+      "challenge"
+    ],
+    "chamberlains": [
+      "chamberlain"
+    ],
+    "chances": [
+      "chance"
+    ],
+    "changed": [
+      "change"
+    ],
+    "changes": [
+      "change"
+    ],
+    "chanting": [
+      "chant"
+    ],
+    "chapters": [
+      "chapter"
+    ],
+    "characteristics": [
+      "characteristic"
+    ],
+    "characters": [
+      "character"
+    ],
+    "charged": [
+      "charge"
+    ],
+    "charging": [
+      "charge"
+    ],
+    "chased": [
+      "chase"
+    ],
+    "chasing": [
+      "chase"
+    ],
+    "cheating": [
+      "cheat"
+    ],
+    "cheats": [
+      "cheat"
+    ],
+    "checking": [
+      "check"
+    ],
+    "cheekily": [
+      "cheek"
+    ],
+    "cheered": [
+      "cheer"
+    ],
+    "cheering": [
+      "cheer"
+    ],
+    "chests": [
+      "chest"
+    ],
+    "chided": [
+      "chide"
+    ],
+    "chilled": [
+      "chill"
+    ],
+    "chilling": [
+      "chill"
+    ],
+    "chills": [
+      "chill"
+    ],
+    "chimed": [
+      "chime"
+    ],
+    "chips": [
+      "chip"
+    ],
+    "chirped": [
+      "chirp"
+    ],
+    "chirping": [
+      "chirp"
+    ],
+    "chirruped": [
+      "chirrup"
+    ],
+    "chirruping": [
+      "chirrup"
+    ],
+    "chirrups": [
+      "chirrup"
+    ],
+    "choices": [
+      "choice"
+    ],
+    "chooses": [
+      "choose"
+    ],
+    "chuckled": [
+      "chuckle"
+    ],
+    "circles": [
+      "circle"
+    ],
+    "circulates": [
+      "circulate"
+    ],
+    "circumstances": [
+      "circumstance"
+    ],
+    "circumvented": [
+      "circumvent"
+    ],
+    "citing": [
+      "cite"
+    ],
+    "citizens": [
+      "citizen"
+    ],
+    "claimed": [
+      "claim"
+    ],
+    "clappers": [
+      "clapper"
+    ],
+    "classes": [
+      "class"
+    ],
+    "classmates": [
+      "classmate"
+    ],
+    "claws": [
+      "claw"
+    ],
+    "cleaned": [
+      "clean"
+    ],
+    "cleaning": [
+      "clean"
+    ],
+    "cleansed": [
+      "cleanse"
+    ],
+    "cleared": [
+      "clear"
+    ],
+    "clearer": [
+      "clear"
+    ],
+    "clearing": [
+      "clear"
+    ],
+    "clenched": [
+      "clench"
+    ],
+    "cliche": [
+      "cliché"
+    ],
+    "cliches": [
+      "cliché"
+    ],
+    "clichés": [
+      "cliché"
+    ],
+    "climbed": [
+      "climb"
+    ],
+    "closer": [
+      "close"
+    ],
+    "closest": [
+      "close"
+    ],
+    "closing": [
+      "close"
+    ],
+    "clouds": [
+      "cloud"
+    ],
+    "clues": [
+      "clue"
+    ],
+    "clustered": [
+      "cluster"
+    ],
+    "coerced": [
+      "coerce"
+    ],
+    "coerces": [
+      "coerce"
+    ],
+    "coercing": [
+      "coerce"
+    ],
+    "coins": [
+      "coin"
+    ],
+    "collapsed": [
+      "collapse"
+    ],
+    "collected": [
+      "collect"
+    ],
+    "collecting": [
+      "collect"
+    ],
+    "combining": [
+      "combine"
+    ],
+    "comes": [
+      "come"
+    ],
+    "comforted": [
+      "comfort"
+    ],
+    "comforting": [
+      "comfort"
+    ],
+    "commanded": [
+      "command"
+    ],
+    "commands": [
+      "command"
+    ],
+    "comments": [
+      "comment"
+    ],
+    "commoner": [
+      "common"
+    ],
+    "companions": [
+      "companion"
+    ],
+    "comparatively": [
+      "comparative"
+    ],
+    "compared": [
+      "compare"
+    ],
+    "comparing": [
+      "compare"
+    ],
+    "compensated": [
+      "compensate"
+    ],
+    "complained": [
+      "complain"
+    ],
+    "complaining": [
+      "complain"
+    ],
+    "complaints": [
+      "complaint"
+    ],
+    "complimented": [
+      "compliment"
+    ],
+    "complimenting": [
+      "compliment"
+    ],
+    "compliments": [
+      "compliment"
+    ],
+    "compressed": [
+      "compress"
+    ],
+    "compromised": [
+      "compromise"
+    ],
+    "comrades": [
+      "comrade"
+    ],
+    "concealed": [
+      "conceal"
+    ],
+    "concealing": [
+      "conceal"
+    ],
+    "concentrated": [
+      "concentrate"
+    ],
+    "concerns": [
+      "concern"
+    ],
+    "concluded": [
+      "conclude"
+    ],
+    "concludes": [
+      "conclude"
+    ],
+    "concluding": [
+      "conclude"
+    ],
+    "conditions": [
+      "condition"
+    ],
+    "conducts": [
+      "conduct"
+    ],
+    "confessed": [
+      "confess"
+    ],
+    "confidently": [
+      "confident"
+    ],
+    "confiscated": [
+      "confiscate"
+    ],
+    "conflicted": [
+      "conflict"
+    ],
+    "connections": [
+      "connection"
+    ],
+    "connects": [
+      "connect"
+    ],
+    "conquered": [
+      "conquer"
+    ],
+    "conquering": [
+      "conquer"
+    ],
+    "cons": [
+      "con"
+    ],
+    "consequences": [
+      "consequence"
+    ],
+    "considered": [
+      "consider"
+    ],
+    "considering": [
+      "consider"
+    ],
+    "constructed": [
+      "construct"
+    ],
+    "constructing": [
+      "construct"
+    ],
+    "consulting": [
+      "consult"
+    ],
+    "consumed": [
+      "consume"
+    ],
+    "consuming": [
+      "consume"
+    ],
+    "contacted": [
+      "contact"
+    ],
+    "contained": [
+      "contain"
+    ],
+    "containing": [
+      "contain"
+    ],
+    "contents": [
+      "content"
+    ],
+    "continents": [
+      "continent"
+    ],
+    "continued": [
+      "continue"
+    ],
+    "contorted": [
+      "contort"
+    ],
+    "contracted": [
+      "contract"
+    ],
+    "contradicted": [
+      "contradict"
+    ],
+    "convalescing": [
+      "convalesce"
+    ],
+    "converged": [
+      "converge"
+    ],
+    "cooked": [
+      "cook"
+    ],
+    "coolly": [
+      "cool"
+    ],
+    "cooperated": [
+      "cooperate"
+    ],
+    "cores": [
+      "core"
+    ],
+    "corners": [
+      "corner"
+    ],
+    "corpses": [
+      "corpse"
+    ],
+    "corrected": [
+      "correct"
+    ],
+    "costs": [
+      "cost"
+    ],
+    "coughing": [
+      "cough"
+    ],
+    "counted": [
+      "count"
+    ],
+    "counting": [
+      "count"
+    ],
+    "countries": [
+      "country"
+    ],
+    "covering": [
+      "cover"
+    ],
+    "crabs": [
+      "crab"
+    ],
+    "cracked": [
+      "crack"
+    ],
+    "cracking": [
+      "crack"
+    ],
+    "cracks": [
+      "crack"
+    ],
+    "cramped": [
+      "cramp"
+    ],
+    "crashed": [
+      "crash"
+    ],
+    "crawled": [
+      "crawl"
+    ],
+    "crawling": [
+      "crawl"
+    ],
+    "crazed": [
+      "craze"
+    ],
+    "created": [
+      "create"
+    ],
+    "creates": [
+      "create"
+    ],
+    "creating": [
+      "create"
+    ],
+    "creatures": [
+      "creature"
+    ],
+    "credits": [
+      "credit"
+    ],
+    "cries": [
+      "cry"
+    ],
+    "criminals": [
+      "criminal"
+    ],
+    "crops": [
+      "crop"
+    ],
+    "crossed": [
+      "cross"
+    ],
+    "crouching": [
+      "crouch"
+    ],
+    "crowding": [
+      "crowd"
+    ],
+    "cruelly": [
+      "cruel"
+    ],
+    "crumbled": [
+      "crumble"
+    ],
+    "crumbling": [
+      "crumble"
+    ],
+    "crumpled": [
+      "crumple"
+    ],
+    "crushing": [
+      "crush"
+    ],
+    "cured": [
+      "cure"
+    ],
+    "curled": [
+      "curl"
+    ],
+    "currents": [
+      "current"
+    ],
+    "cursing": [
+      "curse"
+    ],
+    "customers": [
+      "customer"
+    ],
+    "cuts": [
+      "cut"
+    ],
+    "cycles": [
+      "cycle"
+    ],
+    "damaged": [
+      "damage"
+    ],
+    "damages": [
+      "damage"
+    ],
+    "damning": [
+      "damn"
+    ],
+    "dangers": [
+      "danger"
+    ],
+    "dared": [
+      "dare"
+    ],
+    "dating": [
+      "date"
+    ],
+    "days": [
+      "day"
+    ],
+    "dealing": [
+      "deal"
+    ],
+    "deaths": [
+      "death"
+    ],
+    "debts": [
+      "debt"
+    ],
+    "decapitated": [
+      "decapitate"
+    ],
+    "deciding": [
+      "decide"
+    ],
+    "decimated": [
+      "decimate"
+    ],
+    "decisions": [
+      "decision"
+    ],
+    "declared": [
+      "declare"
+    ],
+    "decreased": [
+      "decrease"
+    ],
+    "deeds": [
+      "deed"
+    ],
+    "deemed": [
+      "deem"
+    ],
+    "deepening": [
+      "deepen"
+    ],
+    "deepest": [
+      "deep"
+    ],
+    "defeated": [
+      "defeat"
+    ],
+    "defeating": [
+      "defeat"
+    ],
+    "defended": [
+      "defend"
+    ],
+    "defenders": [
+      "defender"
+    ],
+    "defending": [
+      "defend"
+    ],
+    "defenses": [
+      "defense"
+    ],
+    "defined": [
+      "define"
+    ],
+    "definitively": [
+      "definitive"
+    ],
+    "defying": [
+      "defy"
+    ],
+    "degraded": [
+      "degrade"
+    ],
+    "degrees": [
+      "degree"
+    ],
+    "dejected": [
+      "deject"
+    ],
+    "dejecting": [
+      "deject"
+    ],
+    "dejects": [
+      "deject"
+    ],
+    "denoted": [
+      "denote"
+    ],
+    "depended": [
+      "depend"
+    ],
+    "depending": [
+      "depend"
+    ],
+    "depicted": [
+      "depict"
+    ],
+    "depleted": [
+      "deplete"
+    ],
+    "depths": [
+      "depth"
+    ],
+    "deranged": [
+      "derange"
+    ],
+    "descended": [
+      "descend"
+    ],
+    "designated": [
+      "designate"
+    ],
+    "designed": [
+      "design"
+    ],
+    "destroyed": [
+      "destroy"
+    ],
+    "destroying": [
+      "destroy"
+    ],
+    "detached": [
+      "detach"
+    ],
+    "details": [
+      "detail"
+    ],
+    "detected": [
+      "detect"
+    ],
+    "detours": [
+      "detour"
+    ],
+    "devised": [
+      "devise"
+    ],
+    "devoting": [
+      "devote"
+    ],
+    "diapers": [
+      "diaper"
+    ],
+    "diced": [
+      "dice"
+    ],
+    "differences": [
+      "difference"
+    ],
+    "differing": [
+      "differ"
+    ],
+    "directed": [
+      "direct"
+    ],
+    "directions": [
+      "direction"
+    ],
+    "disagreed": [
+      "disagree"
+    ],
+    "disappeared": [
+      "disappear"
+    ],
+    "disappearing": [
+      "disappear"
+    ],
+    "discovered": [
+      "discover"
+    ],
+    "discussed": [
+      "discuss"
+    ],
+    "discussing": [
+      "discuss"
+    ],
+    "disdained": [
+      "disdain"
+    ],
+    "disdainfully": [
+      "disdainful"
+    ],
+    "disdaining": [
+      "disdain"
+    ],
+    "disdains": [
+      "disdain"
+    ],
+    "disgusted": [
+      "disgust"
+    ],
+    "dishes": [
+      "dish"
+    ],
+    "disobeyed": [
+      "disobey"
+    ],
+    "dispatched": [
+      "dispatch"
+    ],
+    "dispensed": [
+      "dispense"
+    ],
+    "displaced": [
+      "displace"
+    ],
+    "disposed": [
+      "dispose"
+    ],
+    "dissipated": [
+      "dissipate"
+    ],
+    "distorted": [
+      "distort"
+    ],
+    "distracted": [
+      "distract"
+    ],
+    "disturbing": [
+      "disturb"
+    ],
+    "diverted": [
+      "divert"
+    ],
+    "divided": [
+      "divide"
+    ],
+    "doctors": [
+      "doctor"
+    ],
+    "documents": [
+      "document"
+    ],
+    "dogs": [
+      "dog"
+    ],
+    "donated": [
+      "donate"
+    ],
+    "dots": [
+      "dot"
+    ],
+    "doubled": [
+      "double"
+    ],
+    "doubted": [
+      "doubt"
+    ],
+    "doubts": [
+      "doubt"
+    ],
+    "downing": [
+      "down"
+    ],
+    "downloading": [
+      "download"
+    ],
+    "dragons": [
+      "dragon"
+    ],
+    "drained": [
+      "drain"
+    ],
+    "drains": [
+      "drain"
+    ],
+    "dratted": [
+      "drat"
+    ],
+    "dratting": [
+      "drat"
+    ],
+    "dreading": [
+      "dread"
+    ],
+    "dreams": [
+      "dream"
+    ],
+    "drifted": [
+      "drift"
+    ],
+    "drinking": [
+      "drink"
+    ],
+    "ducks": [
+      "duck"
+    ],
+    "dues": [
+      "due"
+    ],
+    "dumped": [
+      "dump"
+    ],
+    "dumps": [
+      "dump"
+    ],
+    "duties": [
+      "duty"
+    ],
+    "earned": [
+      "earn"
+    ],
+    "earnestly": [
+      "earnest"
+    ],
+    "ears": [
+      "ear"
+    ],
+    "eating": [
+      "eat"
+    ],
+    "eats": [
+      "eat"
+    ],
+    "echoed": [
+      "echo"
+    ],
+    "edges": [
+      "edge"
+    ],
+    "edited": [
+      "edit"
+    ],
+    "editors": [
+      "editor"
+    ],
+    "effects": [
+      "effect"
+    ],
+    "eggs": [
+      "egg"
+    ],
+    "elaborated": [
+      "elaborate"
+    ],
+    "elders": [
+      "elder"
+    ],
+    "elements": [
+      "element"
+    ],
+    "embraced": [
+      "embrace"
+    ],
+    "embryos": [
+      "embryo"
+    ],
+    "emerged": [
+      "emerge"
+    ],
+    "emergencies": [
+      "emergency"
+    ],
+    "emotions": [
+      "emotion"
+    ],
+    "employees": [
+      "employee"
+    ],
+    "enclaves": [
+      "enclave"
+    ],
+    "encountered": [
+      "encounter"
+    ],
+    "encountering": [
+      "encounter"
+    ],
+    "encounters": [
+      "encounter"
+    ],
+    "ended": [
+      "end"
+    ],
+    "enemies": [
+      "enemy"
+    ],
+    "engulfed": [
+      "engulf"
+    ],
+    "enjoyed": [
+      "enjoy"
+    ],
+    "enjoying": [
+      "enjoy"
+    ],
+    "enlarging": [
+      "enlarge"
+    ],
+    "enraptured": [
+      "enrapture"
+    ],
+    "entails": [
+      "entail"
+    ],
+    "entered": [
+      "enter"
+    ],
+    "entering": [
+      "enter"
+    ],
+    "enticed": [
+      "entice"
+    ],
+    "entices": [
+      "entice"
+    ],
+    "enticing": [
+      "entice"
+    ],
+    "entrances": [
+      "entrance"
+    ],
+    "erased": [
+      "erase"
+    ],
+    "erected": [
+      "erect"
+    ],
+    "erupted": [
+      "erupt"
+    ],
+    "erupting": [
+      "erupt"
+    ],
+    "escaped": [
+      "escape"
+    ],
+    "escaping": [
+      "escape"
+    ],
+    "estranged": [
+      "estrange"
+    ],
+    "etched": [
+      "etch"
+    ],
+    "evacuated": [
+      "evacuate"
+    ],
+    "evacuating": [
+      "evacuate"
+    ],
+    "evaded": [
+      "evade"
+    ],
+    "events": [
+      "event"
+    ],
+    "examined": [
+      "examine"
+    ],
+    "examining": [
+      "examine"
+    ],
+    "exasperated": [
+      "exasperate"
+    ],
+    "exchanged": [
+      "exchange"
+    ],
+    "exclaimed": [
+      "exclaim"
+    ],
+    "excluding": [
+      "exclude"
+    ],
+    "excused": [
+      "excuse"
+    ],
+    "excuses": [
+      "excuse"
+    ],
+    "exhausted": [
+      "exhaust"
+    ],
+    "existed": [
+      "exist"
+    ],
+    "exists": [
+      "exist"
+    ],
+    "expanded": [
+      "expand"
+    ],
+    "expecting": [
+      "expect"
+    ],
+    "expended": [
+      "expend"
+    ],
+    "expending": [
+      "expend"
+    ],
+    "experiences": [
+      "experience"
+    ],
+    "experts": [
+      "expert"
+    ],
+    "explained": [
+      "explain"
+    ],
+    "explaining": [
+      "explain"
+    ],
+    "explanations": [
+      "explanation"
+    ],
+    "exploded": [
+      "explode"
+    ],
+    "exploring": [
+      "explore"
+    ],
+    "exposed": [
+      "expose"
+    ],
+    "expressions": [
+      "expression"
+    ],
+    "extracted": [
+      "extract"
+    ],
+    "eyeballs": [
+      "eyeball"
+    ],
+    "eyes": [
+      "eye"
+    ],
+    "faced": [
+      "face"
+    ],
+    "faces": [
+      "face"
+    ],
+    "facing": [
+      "face"
+    ],
+    "factions": [
+      "faction"
+    ],
+    "faculties": [
+      "faculty"
+    ],
+    "fainted": [
+      "faint"
+    ],
+    "falling": [
+      "fall"
+    ],
+    "families": [
+      "family"
+    ],
+    "fangs": [
+      "fang"
+    ],
+    "fashioned": [
+      "fashion"
+    ],
+    "faster": [
+      "fast"
+    ],
+    "faults": [
+      "fault"
+    ],
+    "favors": [
+      "favor"
+    ],
+    "feared": [
+      "fear"
+    ],
+    "feeding": [
+      "feed"
+    ],
+    "feelings": [
+      "feeling"
+    ],
+    "feels": [
+      "feel"
+    ],
+    "fewer": [
+      "few"
+    ],
+    "fictitiously": [
+      "fictitious"
+    ],
+    "fiefdoms": [
+      "fiefdom"
+    ],
+    "fielding": [
+      "field"
+    ],
+    "fields": [
+      "field"
+    ],
+    "fighters": [
+      "fighter"
+    ],
+    "fights": [
+      "fight"
+    ],
+    "figured": [
+      "figure"
+    ],
+    "figures": [
+      "figure"
+    ],
+    "figuring": [
+      "figure"
+    ],
+    "filled": [
+      "fill"
+    ],
+    "finances": [
+      "finance"
+    ],
+    "finds": [
+      "find"
+    ],
+    "fingers": [
+      "finger"
+    ],
+    "finished": [
+      "finish"
+    ],
+    "fins": [
+      "fin"
+    ],
+    "fired": [
+      "fire"
+    ],
+    "fires": [
+      "fire"
+    ],
+    "fished": [
+      "fish"
+    ],
+    "flailed": [
+      "flail"
+    ],
+    "flailing": [
+      "flail"
+    ],
+    "flames": [
+      "flame"
+    ],
+    "flaunts": [
+      "flaunt"
+    ],
+    "flexing": [
+      "flex"
+    ],
+    "floated": [
+      "float"
+    ],
+    "floors": [
+      "floor"
+    ],
+    "flowed": [
+      "flow"
+    ],
+    "flowing": [
+      "flow"
+    ],
+    "fluids": [
+      "fluid"
+    ],
+    "flushed": [
+      "flush"
+    ],
+    "foaming": [
+      "foam"
+    ],
+    "focused": [
+      "focus"
+    ],
+    "folks": [
+      "folk"
+    ],
+    "followed": [
+      "follow"
+    ],
+    "followers": [
+      "follower"
+    ],
+    "fondly": [
+      "fond"
+    ],
+    "fools": [
+      "fool"
+    ],
+    "forced": [
+      "force"
+    ],
+    "forces": [
+      "force"
+    ],
+    "forcing": [
+      "force"
+    ],
+    "foreshadowing": [
+      "foreshadow"
+    ],
+    "forged": [
+      "forge"
+    ],
+    "formally": [
+      "formal"
+    ],
+    "forming": [
+      "form"
+    ],
+    "forms": [
+      "form"
+    ],
+    "forties": [
+      "forty"
+    ],
+    "fortuitously": [
+      "fortuitous"
+    ],
+    "forwards": [
+      "forward"
+    ],
+    "foundations": [
+      "foundation"
+    ],
+    "fragments": [
+      "fragment"
+    ],
+    "freaking": [
+      "freak"
+    ],
+    "freshly": [
+      "fresh"
+    ],
+    "friends": [
+      "friend"
+    ],
+    "fries": [
+      "fry"
+    ],
+    "frights": [
+      "fright"
+    ],
+    "frowned": [
+      "frown"
+    ],
+    "funneling": [
+      "funnel"
+    ],
+    "gained": [
+      "gain"
+    ],
+    "gaining": [
+      "gain"
+    ],
+    "ganging": [
+      "gang"
+    ],
+    "gaps": [
+      "gap"
+    ],
+    "gasped": [
+      "gasp"
+    ],
+    "gates": [
+      "gate"
+    ],
+    "gathered": [
+      "gather"
+    ],
+    "gazed": [
+      "gaze"
+    ],
+    "geared": [
+      "gear"
+    ],
+    "gears": [
+      "gear"
+    ],
+    "gemstones": [
+      "gemstone"
+    ],
+    "generations": [
+      "generation"
+    ],
+    "gestured": [
+      "gesture"
+    ],
+    "gestures": [
+      "gesture"
+    ],
+    "gesturing": [
+      "gesture"
+    ],
+    "gets": [
+      "get"
+    ],
+    "ghosts": [
+      "ghost"
+    ],
+    "giants": [
+      "giant"
+    ],
+    "gifts": [
+      "gift"
+    ],
+    "girls": [
+      "girl"
+    ],
+    "gives": [
+      "give"
+    ],
+    "giving": [
+      "give"
+    ],
+    "glanced": [
+      "glance"
+    ],
+    "glances": [
+      "glance"
+    ],
+    "glared": [
+      "glare"
+    ],
+    "gleamed": [
+      "gleam"
+    ],
+    "gleaming": [
+      "gleam"
+    ],
+    "glimmers": [
+      "glimmer"
+    ],
+    "glinted": [
+      "glint"
+    ],
+    "glistened": [
+      "glisten"
+    ],
+    "gloves": [
+      "glove"
+    ],
+    "glued": [
+      "glue"
+    ],
+    "goats": [
+      "goat"
+    ],
+    "goblins": [
+      "goblin"
+    ],
+    "goddesses": [
+      "goddess"
+    ],
+    "gods": [
+      "god"
+    ],
+    "governing": [
+      "govern"
+    ],
+    "gracefully": [
+      "graceful"
+    ],
+    "grades": [
+      "grade"
+    ],
+    "graduated": [
+      "graduate"
+    ],
+    "grandfatherly": [
+      "grandfather"
+    ],
+    "granted": [
+      "grant"
+    ],
+    "grappler": [
+      "grapple"
+    ],
+    "grated": [
+      "grate"
+    ],
+    "graves": [
+      "grave"
+    ],
+    "gravestones": [
+      "gravestone"
+    ],
+    "grazed": [
+      "graze"
+    ],
+    "greater": [
+      "great"
+    ],
+    "greatest": [
+      "great"
+    ],
+    "greeted": [
+      "greet"
+    ],
+    "grievances": [
+      "grievance"
+    ],
+    "grieving": [
+      "grieve"
+    ],
+    "grins": [
+      "grin"
+    ],
+    "groans": [
+      "groan"
+    ],
+    "groups": [
+      "group"
+    ],
+    "groveled": [
+      "grovel"
+    ],
+    "groveling": [
+      "grovel"
+    ],
+    "guaranteed": [
+      "guarantee"
+    ],
+    "guards": [
+      "guard"
+    ],
+    "guessed": [
+      "guess"
+    ],
+    "guessing": [
+      "guess"
+    ],
+    "guides": [
+      "guide"
+    ],
+    "guns": [
+      "gun"
+    ],
+    "gushed": [
+      "gush"
+    ],
+    "gushing": [
+      "gush"
+    ],
+    "guts": [
+      "gut"
+    ],
+    "gutted": [
+      "gut"
+    ],
+    "guys": [
+      "guy"
+    ],
+    "hacking": [
+      "hack"
+    ],
+    "handed": [
+      "hand"
+    ],
+    "handing": [
+      "hand"
+    ],
+    "haphazardly": [
+      "haphazard"
+    ],
+    "happened": [
+      "happen"
+    ],
+    "happens": [
+      "happen"
+    ],
+    "harassed": [
+      "harass"
+    ],
+    "hawks": [
+      "hawk"
+    ],
+    "headed": [
+      "head"
+    ],
+    "heads": [
+      "head"
+    ],
+    "healed": [
+      "heal"
+    ],
+    "healing": [
+      "heal"
+    ],
+    "hearts": [
+      "heart"
+    ],
+    "heeding": [
+      "heed"
+    ],
+    "heels": [
+      "heel"
+    ],
+    "helped": [
+      "help"
+    ],
+    "helps": [
+      "help"
+    ],
+    "herbs": [
+      "herb"
+    ],
+    "hesitantly": [
+      "hesitant"
+    ],
+    "hesitated": [
+      "hesitate"
+    ],
+    "hides": [
+      "hide"
+    ],
+    "hierarchies": [
+      "hierarchy"
+    ],
+    "higher": [
+      "high"
+    ],
+    "highest": [
+      "high"
+    ],
+    "hindered": [
+      "hinder"
+    ],
+    "hindering": [
+      "hinder"
+    ],
+    "hinders": [
+      "hinder"
+    ],
+    "hired": [
+      "hire"
+    ],
+    "hoes": [
+      "hoe"
+    ],
+    "hooded": [
+      "hood"
+    ],
+    "hopelessness": [
+      "hopeless"
+    ],
+    "hordes": [
+      "horde"
+    ],
+    "horizons": [
+      "horizon"
+    ],
+    "horizontally": [
+      "horizontal"
+    ],
+    "horses": [
+      "horse"
+    ],
+    "hours": [
+      "hour"
+    ],
+    "houses": [
+      "house"
+    ],
+    "howling": [
+      "howl"
+    ],
+    "howls": [
+      "howl"
+    ],
+    "huddled": [
+      "huddle"
+    ],
+    "huffily": [
+      "huffy"
+    ],
+    "humans": [
+      "human"
+    ],
+    "hunted": [
+      "hunt"
+    ],
+    "hunters": [
+      "hunter"
+    ],
+    "hurts": [
+      "hurt"
+    ],
+    "hydras": [
+      "hydra"
+    ],
+    "hypothetically": [
+      "hypothetical"
+    ],
+    "hypotheticals": [
+      "hypothetical"
+    ],
+    "ideas": [
+      "idea"
+    ],
+    "identifying": [
+      "identify"
+    ],
+    "idiots": [
+      "idiot"
+    ],
+    "ignored": [
+      "ignore"
+    ],
+    "ignoring": [
+      "ignore"
+    ],
+    "illegally": [
+      "illegal"
+    ],
+    "illnesses": [
+      "illness"
+    ],
+    "images": [
+      "image"
+    ],
+    "imagined": [
+      "imagine"
+    ],
+    "imagining": [
+      "imagine"
+    ],
+    "imitating": [
+      "imitate"
+    ],
+    "impacts": [
+      "impact"
+    ],
+    "impended": [
+      "impend"
+    ],
+    "impends": [
+      "impend"
+    ],
+    "importantly": [
+      "important"
+    ],
+    "improving": [
+      "improve"
+    ],
+    "inadequately": [
+      "inadequate"
+    ],
+    "inaugurated": [
+      "inaugurate"
+    ],
+    "inaugurates": [
+      "inaugurate"
+    ],
+    "inaugurating": [
+      "inaugurate"
+    ],
+    "inching": [
+      "inch"
+    ],
+    "incidents": [
+      "incident"
+    ],
+    "incinerated": [
+      "incinerate"
+    ],
+    "incinerating": [
+      "incinerate"
+    ],
+    "incoming": [
+      "income"
+    ],
+    "inconveniences": [
+      "inconvenience"
+    ],
+    "increased": [
+      "increase"
+    ],
+    "increases": [
+      "increase"
+    ],
+    "increasing": [
+      "increase"
+    ],
+    "independently": [
+      "independent"
+    ],
+    "individuals": [
+      "individual"
+    ],
+    "infected": [
+      "infect"
+    ],
+    "infiltrators": [
+      "infiltrator"
+    ],
+    "inflicted": [
+      "inflict"
+    ],
+    "influenced": [
+      "influence"
+    ],
+    "infused": [
+      "infuse"
+    ],
+    "infusing": [
+      "infuse"
+    ],
+    "injuries": [
+      "injury"
+    ],
+    "injuring": [
+      "injure"
+    ],
+    "insides": [
+      "inside"
+    ],
+    "insisted": [
+      "insist"
+    ],
+    "instincts": [
+      "instinct"
+    ],
+    "instructed": [
+      "instruct"
+    ],
+    "instructions": [
+      "instruction"
+    ],
+    "intensely": [
+      "intense"
+    ],
+    "interests": [
+      "interest"
+    ],
+    "interfered": [
+      "interfere"
+    ],
+    "interrupted": [
+      "interrupt"
+    ],
+    "interrupting": [
+      "interrupt"
+    ],
+    "interspersed": [
+      "intersperse"
+    ],
+    "intervals": [
+      "interval"
+    ],
+    "intervened": [
+      "intervene"
+    ],
+    "intervenes": [
+      "intervene"
+    ],
+    "intimidating": [
+      "intimidate"
+    ],
+    "intoned": [
+      "intone"
+    ],
+    "introduced": [
+      "introduce"
+    ],
+    "introducing": [
+      "introduce"
+    ],
+    "investigated": [
+      "investigate"
+    ],
+    "investigating": [
+      "investigate"
+    ],
+    "involves": [
+      "involve"
+    ],
+    "islands": [
+      "island"
+    ],
+    "issued": [
+      "issue"
+    ],
+    "issues": [
+      "issue"
+    ],
+    "itching": [
+      "itch"
+    ],
+    "items": [
+      "item"
+    ],
+    "jewels": [
+      "jewel"
+    ],
+    "joined": [
+      "join"
+    ],
+    "joining": [
+      "join"
+    ],
+    "joints": [
+      "joint"
+    ],
+    "joked": [
+      "joke"
+    ],
+    "joking": [
+      "joke"
+    ],
+    "journeys": [
+      "journey"
+    ],
+    "judging": [
+      "judge"
+    ],
+    "jumped": [
+      "jump"
+    ],
+    "junctions": [
+      "junction"
+    ],
+    "keeping": [
+      "keep"
+    ],
+    "kicked": [
+      "kick"
+    ],
+    "kids": [
+      "kid"
+    ],
+    "killed": [
+      "kill"
+    ],
+    "kilograms": [
+      "kilogram"
+    ],
+    "kilometers": [
+      "kilometer"
+    ],
+    "kinds": [
+      "kind"
+    ],
+    "kings": [
+      "king"
+    ],
+    "knees": [
+      "knee"
+    ],
+    "knights": [
+      "knight"
+    ],
+    "knocked": [
+      "knock"
+    ],
+    "knocking": [
+      "knock"
+    ],
+    "knows": [
+      "know"
+    ],
+    "knuckles": [
+      "knuckle"
+    ],
+    "kowtowed": [
+      "kowtow"
+    ],
+    "kowtowing": [
+      "kowtow"
+    ],
+    "kowtows": [
+      "kowtow"
+    ],
+    "labeled": [
+      "label"
+    ],
+    "ladies": [
+      "lady"
+    ],
+    "lamented": [
+      "lament"
+    ],
+    "lanced": [
+      "lance"
+    ],
+    "landed": [
+      "land"
+    ],
+    "landmarks": [
+      "landmark"
+    ],
+    "larger": [
+      "large"
+    ],
+    "largest": [
+      "large"
+    ],
+    "lashed": [
+      "lash"
+    ],
+    "lasted": [
+      "last"
+    ],
+    "latched": [
+      "latch"
+    ],
+    "laughed": [
+      "laugh"
+    ],
+    "laundered": [
+      "launder"
+    ],
+    "laws": [
+      "law"
+    ],
+    "leaned": [
+      "lean"
+    ],
+    "learns": [
+      "learn"
+    ],
+    "leaving": [
+      "leave"
+    ],
+    "lectures": [
+      "lecture"
+    ],
+    "lecturing": [
+      "lecture"
+    ],
+    "legs": [
+      "leg"
+    ],
+    "lesser": [
+      "less"
+    ],
+    "lessons": [
+      "lesson"
+    ],
+    "lets": [
+      "let"
+    ],
+    "letters": [
+      "letter"
+    ],
+    "levels": [
+      "level"
+    ],
+    "licking": [
+      "lick"
+    ],
+    "lies": [
+      "lie"
+    ],
+    "lifted": [
+      "lift"
+    ],
+    "lightly": [
+      "light"
+    ],
+    "liked": [
+      "like"
+    ],
+    "likes": [
+      "like"
+    ],
+    "limbs": [
+      "limb"
+    ],
+    "lines": [
+      "line"
+    ],
+    "lingered": [
+      "linger"
+    ],
+    "lingering": [
+      "linger"
+    ],
+    "links": [
+      "link"
+    ],
+    "listened": [
+      "listen"
+    ],
+    "listening": [
+      "listen"
+    ],
+    "lived": [
+      "live"
+    ],
+    "locales": [
+      "local"
+    ],
+    "locations": [
+      "location"
+    ],
+    "locked": [
+      "lock"
+    ],
+    "lodged": [
+      "lodge"
+    ],
+    "logically": [
+      "logical"
+    ],
+    "loneliness": [
+      "lonely"
+    ],
+    "longer": [
+      "long"
+    ],
+    "longest": [
+      "long"
+    ],
+    "looked": [
+      "look"
+    ],
+    "looking": [
+      "look"
+    ],
+    "looks": [
+      "look"
+    ],
+    "looming": [
+      "loom"
+    ],
+    "loosed": [
+      "loose"
+    ],
+    "loosened": [
+      "loosen"
+    ],
+    "loosing": [
+      "loose"
+    ],
+    "losing": [
+      "lose"
+    ],
+    "lots": [
+      "lot"
+    ],
+    "loved": [
+      "love"
+    ],
+    "lowered": [
+      "lower"
+    ],
+    "lowering": [
+      "lower"
+    ],
+    "luckily": [
+      "luck"
+    ],
+    "ludicrously": [
+      "ludicrous"
+    ],
+    "lumps": [
+      "lump"
+    ],
+    "lunged": [
+      "lung"
+    ],
+    "lunging": [
+      "lung"
+    ],
+    "lungs": [
+      "lung"
+    ],
+    "lurking": [
+      "lurk"
+    ],
+    "mages": [
+      "mag"
+    ],
+    "magicians": [
+      "magician"
+    ],
+    "maids": [
+      "maid"
+    ],
+    "mailing": [
+      "mail"
+    ],
+    "maintained": [
+      "maintain"
+    ],
+    "makes": [
+      "make"
+    ],
+    "managed": [
+      "manage"
+    ],
+    "managing": [
+      "manage"
+    ],
+    "massacring": [
+      "massacre"
+    ],
+    "mastered": [
+      "master"
+    ],
+    "matching": [
+      "match"
+    ],
+    "materials": [
+      "material"
+    ],
+    "matters": [
+      "matter"
+    ],
+    "meals": [
+      "meal"
+    ],
+    "measures": [
+      "measure"
+    ],
+    "mechanisms": [
+      "mechanism"
+    ],
+    "medicines": [
+      "medicine"
+    ],
+    "melted": [
+      "melt"
+    ],
+    "members": [
+      "member"
+    ],
+    "memories": [
+      "memory"
+    ],
+    "mentally": [
+      "mental"
+    ],
+    "mentioned": [
+      "mention"
+    ],
+    "mentioning": [
+      "mention"
+    ],
+    "merchants": [
+      "merchant"
+    ],
+    "mercilessly": [
+      "merciless"
+    ],
+    "messed": [
+      "mess"
+    ],
+    "messengers": [
+      "messenger"
+    ],
+    "meters": [
+      "meter"
+    ],
+    "methods": [
+      "method"
+    ],
+    "microbes": [
+      "microbe"
+    ],
+    "milking": [
+      "milk"
+    ],
+    "minds": [
+      "mind"
+    ],
+    "minions": [
+      "minion"
+    ],
+    "ministers": [
+      "minister"
+    ],
+    "minutes": [
+      "minute"
+    ],
+    "miraculously": [
+      "miraculous"
+    ],
+    "mistakes": [
+      "mistake"
+    ],
+    "moaning": [
+      "moan"
+    ],
+    "modifications": [
+      "modification"
+    ],
+    "moments": [
+      "moment"
+    ],
+    "monkeys": [
+      "monkey"
+    ],
+    "monsters": [
+      "monster"
+    ],
+    "months": [
+      "month"
+    ],
+    "morbidly": [
+      "morbid"
+    ],
+    "morsels": [
+      "morsel"
+    ],
+    "mortifying": [
+      "mortify"
+    ],
+    "mothers": [
+      "mother"
+    ],
+    "mouths": [
+      "mouth"
+    ],
+    "moved": [
+      "move"
+    ],
+    "movements": [
+      "movement"
+    ],
+    "moves": [
+      "move"
+    ],
+    "movies": [
+      "movie"
+    ],
+    "mumbling": [
+      "mumble"
+    ],
+    "murdered": [
+      "murder"
+    ],
+    "murderer": [
+      "murder"
+    ],
+    "murmured": [
+      "murmur"
+    ],
+    "muscles": [
+      "muscle"
+    ],
+    "mused": [
+      "muse"
+    ],
+    "mustered": [
+      "muster"
+    ],
+    "muttered": [
+      "mutter"
+    ],
+    "muttering": [
+      "mutter"
+    ],
+    "mutters": [
+      "mutter"
+    ],
+    "mysteriously": [
+      "mysterious"
+    ],
+    "named": [
+      "name"
+    ],
+    "names": [
+      "name"
+    ],
+    "narrowly": [
+      "narrow"
+    ],
+    "nearer": [
+      "near"
+    ],
+    "nearest": [
+      "near"
+    ],
+    "nearing": [
+      "near"
+    ],
+    "necks": [
+      "neck"
+    ],
+    "needed": [
+      "need"
+    ],
+    "needles": [
+      "needle"
+    ],
+    "neighbors": [
+      "neighbor"
+    ],
+    "nerves": [
+      "nerve"
+    ],
+    "nervously": [
+      "nervous"
+    ],
+    "newest": [
+      "new"
+    ],
+    "nicest": [
+      "nice"
+    ],
+    "nicks": [
+      "nick"
+    ],
+    "nipples": [
+      "nipple"
+    ],
+    "nobles": [
+      "noble"
+    ],
+    "nods": [
+      "nod"
+    ],
+    "noises": [
+      "noise"
+    ],
+    "nonchalantly": [
+      "nonchalant"
+    ],
+    "noticed": [
+      "notice"
+    ],
+    "noticing": [
+      "notice"
+    ],
+    "novels": [
+      "novel"
+    ],
+    "numbers": [
+      "number"
+    ],
+    "numbing": [
+      "numb"
+    ],
+    "nuts": [
+      "nut"
+    ],
+    "obediently": [
+      "obedient"
+    ],
+    "obeyed": [
+      "obey"
+    ],
+    "objected": [
+      "object"
+    ],
+    "objects": [
+      "object"
+    ],
+    "obliterated": [
+      "obliterate"
+    ],
+    "obscuring": [
+      "obscure"
+    ],
+    "observed": [
+      "observe"
+    ],
+    "observing": [
+      "observe"
+    ],
+    "obtained": [
+      "obtain"
+    ],
+    "occurs": [
+      "occur"
+    ],
+    "offered": [
+      "offer"
+    ],
+    "officially": [
+      "official"
+    ],
+    "ogres": [
+      "ogre"
+    ],
+    "older": [
+      "old"
+    ],
+    "oldest": [
+      "old"
+    ],
+    "ominously": [
+      "ominous"
+    ],
+    "ones": [
+      "one"
+    ],
+    "onwards": [
+      "onward"
+    ],
+    "opened": [
+      "open"
+    ],
+    "openings": [
+      "opening"
+    ],
+    "opinions": [
+      "opinion"
+    ],
+    "opportunities": [
+      "opportunity"
+    ],
+    "options": [
+      "option"
+    ],
+    "ordered": [
+      "order"
+    ],
+    "orders": [
+      "order"
+    ],
+    "organs": [
+      "organ"
+    ],
+    "originated": [
+      "originate"
+    ],
+    "orphanages": [
+      "orphanage"
+    ],
+    "others": [
+      "other"
+    ],
+    "outnumbered": [
+      "outnumber"
+    ],
+    "overflowed": [
+      "overflow"
+    ],
+    "overflowing": [
+      "overflow"
+    ],
+    "overturned": [
+      "overturn"
+    ],
+    "overwhelming": [
+      "overwhelm"
+    ],
+    "owes": [
+      "owe"
+    ],
+    "owned": [
+      "own"
+    ],
+    "owning": [
+      "own"
+    ],
+    "packed": [
+      "pack"
+    ],
+    "packs": [
+      "pack"
+    ],
+    "pained": [
+      "pain"
+    ],
+    "pains": [
+      "pain"
+    ],
+    "paralyzed": [
+      "paralyze"
+    ],
+    "parasites": [
+      "parasite"
+    ],
+    "parents": [
+      "parent"
+    ],
+    "parted": [
+      "part"
+    ],
+    "particulars": [
+      "particular"
+    ],
+    "parties": [
+      "party"
+    ],
+    "parts": [
+      "part"
+    ],
+    "passed": [
+      "pass"
+    ],
+    "patches": [
+      "patch"
+    ],
+    "paths": [
+      "path"
+    ],
+    "pathways": [
+      "pathway"
+    ],
+    "paused": [
+      "pause"
+    ],
+    "pawns": [
+      "pawn"
+    ],
+    "paying": [
+      "pay"
+    ],
+    "peeked": [
+      "peek"
+    ],
+    "peeking": [
+      "peek"
+    ],
+    "peeled": [
+      "peel"
+    ],
+    "peered": [
+      "peer"
+    ],
+    "peers": [
+      "peer"
+    ],
+    "perched": [
+      "perch"
+    ],
+    "performed": [
+      "perform"
+    ],
+    "periodically": [
+      "periodical"
+    ],
+    "perished": [
+      "perish"
+    ],
+    "perpetrated": [
+      "perpetrate"
+    ],
+    "perplexed": [
+      "perplex"
+    ],
+    "personalities": [
+      "personality"
+    ],
+    "perverted": [
+      "pervert"
+    ],
+    "pheasants": [
+      "pheasant"
+    ],
+    "phrased": [
+      "phrase"
+    ],
+    "physically": [
+      "physical"
+    ],
+    "picked": [
+      "pick"
+    ],
+    "picking": [
+      "pick"
+    ],
+    "pictured": [
+      "picture"
+    ],
+    "pieces": [
+      "piece"
+    ],
+    "pierced": [
+      "pierce"
+    ],
+    "piercing": [
+      "pierce"
+    ],
+    "pigs": [
+      "pig"
+    ],
+    "piled": [
+      "pile"
+    ],
+    "piqued": [
+      "pique"
+    ],
+    "pitched": [
+      "pitch"
+    ],
+    "placating": [
+      "placate"
+    ],
+    "placed": [
+      "place"
+    ],
+    "places": [
+      "place"
+    ],
+    "placing": [
+      "place"
+    ],
+    "plains": [
+      "plain"
+    ],
+    "plans": [
+      "plan"
+    ],
+    "plants": [
+      "plant"
+    ],
+    "played": [
+      "play"
+    ],
+    "playing": [
+      "play"
+    ],
+    "pleas": [
+      "plea"
+    ],
+    "pleased": [
+      "please"
+    ],
+    "plonked": [
+      "plonk"
+    ],
+    "plonking": [
+      "plonk"
+    ],
+    "plonks": [
+      "plonk"
+    ],
+    "plummeted": [
+      "plummet"
+    ],
+    "pockets": [
+      "pocket"
+    ],
+    "points": [
+      "point"
+    ],
+    "poked": [
+      "poke"
+    ],
+    "poking": [
+      "poke"
+    ],
+    "politely": [
+      "polite"
+    ],
+    "pondered": [
+      "ponder"
+    ],
+    "pondering": [
+      "ponder"
+    ],
+    "posed": [
+      "pose"
+    ],
+    "poses": [
+      "pose"
+    ],
+    "posing": [
+      "pose"
+    ],
+    "positioned": [
+      "position"
+    ],
+    "possessed": [
+      "possess"
+    ],
+    "possesses": [
+      "possess"
+    ],
+    "possessions": [
+      "possession"
+    ],
+    "possibilities": [
+      "possibility"
+    ],
+    "potions": [
+      "potion"
+    ],
+    "poured": [
+      "pour"
+    ],
+    "pouring": [
+      "pour"
+    ],
+    "powers": [
+      "power"
+    ],
+    "practiced": [
+      "practice"
+    ],
+    "practicing": [
+      "practice"
+    ],
+    "pragmatically": [
+      "pragmatic"
+    ],
+    "pranks": [
+      "prank"
+    ],
+    "praying": [
+      "pray"
+    ],
+    "predicted": [
+      "predict"
+    ],
+    "predicting": [
+      "predict"
+    ],
+    "predisposed": [
+      "predispose"
+    ],
+    "predisposes": [
+      "predispose"
+    ],
+    "predisposing": [
+      "predispose"
+    ],
+    "predispositions": [
+      "predisposition"
+    ],
+    "preparing": [
+      "prepare"
+    ],
+    "preserved": [
+      "preserve"
+    ],
+    "preserving": [
+      "preserve"
+    ],
+    "pressed": [
+      "press"
+    ],
+    "pretended": [
+      "pretend"
+    ],
+    "prevented": [
+      "prevent"
+    ],
+    "problems": [
+      "problem"
+    ],
+    "proceeded": [
+      "proceed"
+    ],
+    "produced": [
+      "produce"
+    ],
+    "producing": [
+      "produce"
+    ],
+    "promised": [
+      "promise"
+    ],
+    "prompted": [
+      "prompt"
+    ],
+    "prompting": [
+      "prompt"
+    ],
+    "promptly": [
+      "prompt"
+    ],
+    "properties": [
+      "property"
+    ],
+    "proposed": [
+      "propose"
+    ],
+    "pros": [
+      "pro"
+    ],
+    "prospects": [
+      "prospect"
+    ],
+    "protected": [
+      "protect"
+    ],
+    "protections": [
+      "protection"
+    ],
+    "protectively": [
+      "protective"
+    ],
+    "protectors": [
+      "protector"
+    ],
+    "protested": [
+      "protest"
+    ],
+    "protruding": [
+      "protrude"
+    ],
+    "proved": [
+      "prove"
+    ],
+    "provided": [
+      "provide"
+    ],
+    "proving": [
+      "prove"
+    ],
+    "provoked": [
+      "provoke"
+    ],
+    "published": [
+      "publish"
+    ],
+    "puffed": [
+      "puff"
+    ],
+    "pulled": [
+      "pull"
+    ],
+    "pulling": [
+      "pull"
+    ],
+    "pulsating": [
+      "pulsate"
+    ],
+    "pummeled": [
+      "pummel"
+    ],
+    "pumped": [
+      "pump"
+    ],
+    "pumping": [
+      "pump"
+    ],
+    "punched": [
+      "punch"
+    ],
+    "punches": [
+      "punch"
+    ],
+    "punching": [
+      "punch"
+    ],
+    "punished": [
+      "punish"
+    ],
+    "punishments": [
+      "punishment"
+    ],
+    "pursuing": [
+      "pursue"
+    ],
+    "purveyors": [
+      "purveyor"
+    ],
+    "pushed": [
+      "push"
+    ],
+    "pushing": [
+      "push"
+    ],
+    "puts": [
+      "put"
+    ],
+    "puzzled": [
+      "puzzle"
+    ],
+    "quails": [
+      "quail"
+    ],
+    "qualities": [
+      "quality"
+    ],
+    "qualms": [
+      "qualm"
+    ],
+    "questioned": [
+      "question"
+    ],
+    "questioning": [
+      "question"
+    ],
+    "questions": [
+      "question"
+    ],
+    "quicker": [
+      "quick"
+    ],
+    "quieting": [
+      "quiet"
+    ],
+    "quivering": [
+      "quiver"
+    ],
+    "raced": [
+      "race"
+    ],
+    "racked": [
+      "rack"
+    ],
+    "raided": [
+      "raid"
+    ],
+    "rained": [
+      "rain"
+    ],
+    "raised": [
+      "raise"
+    ],
+    "raising": [
+      "raise"
+    ],
+    "rampaging": [
+      "rampage"
+    ],
+    "randomly": [
+      "random"
+    ],
+    "ranged": [
+      "range"
+    ],
+    "ranked": [
+      "rank"
+    ],
+    "ranks": [
+      "rank"
+    ],
+    "ransacked": [
+      "ransack"
+    ],
+    "rationally": [
+      "rational"
+    ],
+    "rattled": [
+      "rattle"
+    ],
+    "reached": [
+      "reach"
+    ],
+    "reaching": [
+      "reach"
+    ],
+    "reacted": [
+      "react"
+    ],
+    "reacting": [
+      "react"
+    ],
+    "readers": [
+      "reader"
+    ],
+    "readying": [
+      "ready"
+    ],
+    "realized": [
+      "realize"
+    ],
+    "realizing": [
+      "realize"
+    ],
+    "reasons": [
+      "reason"
+    ],
+    "recalled": [
+      "recall"
+    ],
+    "received": [
+      "receive"
+    ],
+    "recklessly": [
+      "reckless"
+    ],
+    "recognized": [
+      "recognize"
+    ],
+    "recovered": [
+      "recover"
+    ],
+    "recovering": [
+      "recover"
+    ],
+    "recruited": [
+      "recruit"
+    ],
+    "recruiting": [
+      "recruit"
+    ],
+    "reducing": [
+      "reduce"
+    ],
+    "reeked": [
+      "reek"
+    ],
+    "referenced": [
+      "reference"
+    ],
+    "reflecting": [
+      "reflect"
+    ],
+    "refreshed": [
+      "refresh"
+    ],
+    "refused": [
+      "refuse"
+    ],
+    "refusing": [
+      "refuse"
+    ],
+    "regained": [
+      "regain"
+    ],
+    "regarded": [
+      "regard"
+    ],
+    "regenerated": [
+      "regenerate"
+    ],
+    "regenerating": [
+      "regenerate"
+    ],
+    "registered": [
+      "register"
+    ],
+    "regrets": [
+      "regret"
+    ],
+    "reinforcements": [
+      "reinforcement"
+    ],
+    "relations": [
+      "relation"
+    ],
+    "relatives": [
+      "relative"
+    ],
+    "relaxed": [
+      "relax"
+    ],
+    "releases": [
+      "release"
+    ],
+    "releasing": [
+      "release"
+    ],
+    "relented": [
+      "relent"
+    ],
+    "reluctantly": [
+      "reluctant"
+    ],
+    "remained": [
+      "remain"
+    ],
+    "remaining": [
+      "remain"
+    ],
+    "remembered": [
+      "remember"
+    ],
+    "reminded": [
+      "remind"
+    ],
+    "reminding": [
+      "remind"
+    ],
+    "reminds": [
+      "remind"
+    ],
+    "removed": [
+      "remove"
+    ],
+    "removing": [
+      "remove"
+    ],
+    "rendered": [
+      "render"
+    ],
+    "repairing": [
+      "repair"
+    ],
+    "repeatedly": [
+      "repeated"
+    ],
+    "repeating": [
+      "repeat"
+    ],
+    "replacements": [
+      "replacement"
+    ],
+    "reported": [
+      "report"
+    ],
+    "reports": [
+      "report"
+    ],
+    "represented": [
+      "represent"
+    ],
+    "reptiles": [
+      "reptile"
+    ],
+    "requires": [
+      "require"
+    ],
+    "rescued": [
+      "rescue"
+    ],
+    "resembled": [
+      "resemble"
+    ],
+    "reserves": [
+      "reserve"
+    ],
+    "residents": [
+      "resident"
+    ],
+    "resolving": [
+      "resolve"
+    ],
+    "resounded": [
+      "resound"
+    ],
+    "resources": [
+      "resource"
+    ],
+    "respected": [
+      "respect"
+    ],
+    "respecting": [
+      "respect"
+    ],
+    "respects": [
+      "respect"
+    ],
+    "responded": [
+      "respond"
+    ],
+    "responding": [
+      "respond"
+    ],
+    "rested": [
+      "rest"
+    ],
+    "resting": [
+      "rest"
+    ],
+    "restricted": [
+      "restrict"
+    ],
+    "restrictions": [
+      "restriction"
+    ],
+    "resulted": [
+      "result"
+    ],
+    "resumed": [
+      "resume"
+    ],
+    "retaliated": [
+      "retaliate"
+    ],
+    "retaliates": [
+      "retaliate"
+    ],
+    "retaliating": [
+      "retaliate"
+    ],
+    "retirees": [
+      "retire"
+    ],
+    "retorted": [
+      "retort"
+    ],
+    "retreated": [
+      "retreat"
+    ],
+    "retrieved": [
+      "retrieve"
+    ],
+    "returned": [
+      "return"
+    ],
+    "returns": [
+      "return"
+    ],
+    "revealing": [
+      "reveal"
+    ],
+    "revived": [
+      "revive"
+    ],
+    "ridges": [
+      "ridge"
+    ],
+    "ridiculing": [
+      "ridicule"
+    ],
+    "rifled": [
+      "rifle"
+    ],
+    "rights": [
+      "right"
+    ],
+    "rigmaroles": [
+      "rigmarole"
+    ],
+    "risked": [
+      "risk"
+    ],
+    "roads": [
+      "road"
+    ],
+    "roaming": [
+      "roam"
+    ],
+    "roasted": [
+      "roast"
+    ],
+    "rocks": [
+      "rock"
+    ],
+    "rolled": [
+      "roll"
+    ],
+    "roots": [
+      "root"
+    ],
+    "rounds": [
+      "round"
+    ],
+    "ruined": [
+      "ruin"
+    ],
+    "ruining": [
+      "ruin"
+    ],
+    "ruins": [
+      "ruin"
+    ],
+    "rules": [
+      "rule"
+    ],
+    "rumors": [
+      "rumor"
+    ],
+    "rushed": [
+      "rush"
+    ],
+    "rustling": [
+      "rustle"
+    ],
+    "safely": [
+      "safe"
+    ],
+    "safest": [
+      "safe"
+    ],
+    "sailed": [
+      "sail"
+    ],
+    "sails": [
+      "sail"
+    ],
+    "salvaged": [
+      "salvage"
+    ],
+    "sandwiches": [
+      "sandwich"
+    ],
+    "saved": [
+      "save"
+    ],
+    "says": [
+      "say"
+    ],
+    "scales": [
+      "scale"
+    ],
+    "scars": [
+      "scar"
+    ],
+    "scolded": [
+      "scold"
+    ],
+    "scooped": [
+      "scoop"
+    ],
+    "scorching": [
+      "scorch"
+    ],
+    "scowled": [
+      "scowl"
+    ],
+    "scratched": [
+      "scratch"
+    ],
+    "scratching": [
+      "scratch"
+    ],
+    "screamed": [
+      "scream"
+    ],
+    "screaming": [
+      "scream"
+    ],
+    "screams": [
+      "scream"
+    ],
+    "scrunched": [
+      "scrunch"
+    ],
+    "scrunches": [
+      "scrunch"
+    ],
+    "scrunching": [
+      "scrunch"
+    ],
+    "scuffles": [
+      "scuffle"
+    ],
+    "searching": [
+      "search"
+    ],
+    "seasonings": [
+      "seasoning"
+    ],
+    "seconds": [
+      "second"
+    ],
+    "secretly": [
+      "secret"
+    ],
+    "seeking": [
+      "seek"
+    ],
+    "seemed": [
+      "seem"
+    ],
+    "seems": [
+      "seem"
+    ],
+    "seething": [
+      "seethe"
+    ],
+    "seizing": [
+      "seize"
+    ],
+    "selling": [
+      "sell"
+    ],
+    "sending": [
+      "send"
+    ],
+    "sensed": [
+      "sense"
+    ],
+    "senses": [
+      "sense"
+    ],
+    "sensing": [
+      "sense"
+    ],
+    "separated": [
+      "separate"
+    ],
+    "separately": [
+      "separate"
+    ],
+    "servants": [
+      "servant"
+    ],
+    "served": [
+      "serve"
+    ],
+    "serves": [
+      "serve"
+    ],
+    "settled": [
+      "settle"
+    ],
+    "shadows": [
+      "shadow"
+    ],
+    "shaping": [
+      "shape"
+    ],
+    "sharing": [
+      "share"
+    ],
+    "sharpest": [
+      "sharp"
+    ],
+    "sheepishly": [
+      "sheepish"
+    ],
+    "shielded": [
+      "shield"
+    ],
+    "shifted": [
+      "shift"
+    ],
+    "shins": [
+      "shin"
+    ],
+    "shops": [
+      "shop"
+    ],
+    "shots": [
+      "shot"
+    ],
+    "shoulders": [
+      "shoulder"
+    ],
+    "shouted": [
+      "shout"
+    ],
+    "shoved": [
+      "shove"
+    ],
+    "showed": [
+      "show"
+    ],
+    "showered": [
+      "shower"
+    ],
+    "shrouded": [
+      "shroud"
+    ],
+    "siblings": [
+      "sibling"
+    ],
+    "sides": [
+      "side"
+    ],
+    "sighed": [
+      "sigh"
+    ],
+    "sights": [
+      "sight"
+    ],
+    "signed": [
+      "sign"
+    ],
+    "signing": [
+      "sign"
+    ],
+    "signs": [
+      "sign"
+    ],
+    "silenced": [
+      "silence"
+    ],
+    "silently": [
+      "silent"
+    ],
+    "simplest": [
+      "simple"
+    ],
+    "situations": [
+      "situation"
+    ],
+    "sizes": [
+      "size"
+    ],
+    "sizing": [
+      "size"
+    ],
+    "skewered": [
+      "skewer"
+    ],
+    "skewering": [
+      "skewer"
+    ],
+    "skills": [
+      "skill"
+    ],
+    "skins": [
+      "skin"
+    ],
+    "skulls": [
+      "skull"
+    ],
+    "slashed": [
+      "slash"
+    ],
+    "slaves": [
+      "slave"
+    ],
+    "slaying": [
+      "slay"
+    ],
+    "sleeping": [
+      "sleep"
+    ],
+    "sliced": [
+      "slice"
+    ],
+    "slicing": [
+      "slice"
+    ],
+    "slightest": [
+      "slight"
+    ],
+    "slower": [
+      "slow"
+    ],
+    "slowing": [
+      "slow"
+    ],
+    "sluggishly": [
+      "sluggish"
+    ],
+    "smaller": [
+      "small"
+    ],
+    "smarter": [
+      "smart"
+    ],
+    "smashed": [
+      "smash"
+    ],
+    "smelled": [
+      "smell"
+    ],
+    "smiled": [
+      "smile"
+    ],
+    "smiles": [
+      "smile"
+    ],
+    "smiling": [
+      "smile"
+    ],
+    "smoothly": [
+      "smooth"
+    ],
+    "smothered": [
+      "smother"
+    ],
+    "snatched": [
+      "snatch"
+    ],
+    "sneakily": [
+      "sneak"
+    ],
+    "sniffing": [
+      "sniff"
+    ],
+    "soaked": [
+      "soak"
+    ],
+    "softly": [
+      "soft"
+    ],
+    "soldiers": [
+      "soldier"
+    ],
+    "solving": [
+      "solve"
+    ],
+    "sons": [
+      "son"
+    ],
+    "sooner": [
+      "soon"
+    ],
+    "sorting": [
+      "sort"
+    ],
+    "sorts": [
+      "sort"
+    ],
+    "souls": [
+      "soul"
+    ],
+    "sounded": [
+      "sound"
+    ],
+    "sounding": [
+      "sound"
+    ],
+    "sounds": [
+      "sound"
+    ],
+    "sovereigns": [
+      "sovereign"
+    ],
+    "spacing": [
+      "space"
+    ],
+    "sparks": [
+      "spark"
+    ],
+    "sparrows": [
+      "sparrow"
+    ],
+    "speaking": [
+      "speak"
+    ],
+    "spears": [
+      "spear"
+    ],
+    "specially": [
+      "special"
+    ],
+    "specifics": [
+      "specific"
+    ],
+    "spells": [
+      "spell"
+    ],
+    "spewed": [
+      "spew"
+    ],
+    "spewing": [
+      "spew"
+    ],
+    "spheres": [
+      "sphere"
+    ],
+    "spices": [
+      "spice"
+    ],
+    "spilled": [
+      "spill"
+    ],
+    "spires": [
+      "spire"
+    ],
+    "spirits": [
+      "spirit"
+    ],
+    "splashed": [
+      "splash"
+    ],
+    "splattered": [
+      "splatter"
+    ],
+    "spoiled": [
+      "spoil"
+    ],
+    "spoils": [
+      "spoil"
+    ],
+    "spooked": [
+      "spook"
+    ],
+    "spots": [
+      "spot"
+    ],
+    "spouting": [
+      "spout"
+    ],
+    "sprawled": [
+      "sprawl"
+    ],
+    "sprawling": [
+      "sprawl"
+    ],
+    "sprawls": [
+      "sprawl"
+    ],
+    "spreading": [
+      "spread"
+    ],
+    "sprouted": [
+      "sprout"
+    ],
+    "squarely": [
+      "square"
+    ],
+    "squeezed": [
+      "squeeze"
+    ],
+    "squinted": [
+      "squint"
+    ],
+    "stables": [
+      "stable"
+    ],
+    "staggered": [
+      "stagger"
+    ],
+    "stained": [
+      "stain"
+    ],
+    "started": [
+      "start"
+    ],
+    "starting": [
+      "start"
+    ],
+    "startled": [
+      "startle"
+    ],
+    "startling": [
+      "startle"
+    ],
+    "starts": [
+      "start"
+    ],
+    "statements": [
+      "statement"
+    ],
+    "stationed": [
+      "station"
+    ],
+    "staved": [
+      "stave"
+    ],
+    "stayed": [
+      "stay"
+    ],
+    "staying": [
+      "stay"
+    ],
+    "stealing": [
+      "steal"
+    ],
+    "steamed": [
+      "steam"
+    ],
+    "stimulating": [
+      "stimulate"
+    ],
+    "stinks": [
+      "stink"
+    ],
+    "stomped": [
+      "stomp"
+    ],
+    "stomping": [
+      "stomp"
+    ],
+    "stones": [
+      "stone"
+    ],
+    "stooped": [
+      "stoop"
+    ],
+    "stops": [
+      "stop"
+    ],
+    "stories": [
+      "story"
+    ],
+    "stowed": [
+      "stow"
+    ],
+    "straightened": [
+      "straighten"
+    ],
+    "straits": [
+      "strait"
+    ],
+    "strangely": [
+      "strange"
+    ],
+    "strangers": [
+      "stranger"
+    ],
+    "strayed": [
+      "stray"
+    ],
+    "streamed": [
+      "stream"
+    ],
+    "streaming": [
+      "stream"
+    ],
+    "stressed": [
+      "stress"
+    ],
+    "stretched": [
+      "stretch"
+    ],
+    "stretching": [
+      "stretch"
+    ],
+    "stroked": [
+      "stroke"
+    ],
+    "strolling": [
+      "stroll"
+    ],
+    "stubbornly": [
+      "stubborn"
+    ],
+    "students": [
+      "student"
+    ],
+    "studies": [
+      "study"
+    ],
+    "studying": [
+      "study"
+    ],
+    "stuffed": [
+      "stuff"
+    ],
+    "stuffs": [
+      "stuff"
+    ],
+    "stumbled": [
+      "stumble"
+    ],
+    "succeeded": [
+      "succeed"
+    ],
+    "succeeding": [
+      "succeed"
+    ],
+    "sucked": [
+      "suck"
+    ],
+    "sucks": [
+      "suck"
+    ],
+    "suffered": [
+      "suffer"
+    ],
+    "suffers": [
+      "suffer"
+    ],
+    "suggested": [
+      "suggest"
+    ],
+    "suggestions": [
+      "suggestion"
+    ],
+    "supplemented": [
+      "supplement"
+    ],
+    "supplies": [
+      "supply"
+    ],
+    "supporters": [
+      "supporter"
+    ],
+    "supposed": [
+      "suppose"
+    ],
+    "surpassed": [
+      "surpass"
+    ],
+    "surpasses": [
+      "surpass"
+    ],
+    "surprisingly": [
+      "surprising"
+    ],
+    "surrounded": [
+      "surround"
+    ],
+    "surveying": [
+      "survey"
+    ],
+    "survived": [
+      "survive"
+    ],
+    "surviving": [
+      "survive"
+    ],
+    "suspected": [
+      "suspect"
+    ],
+    "suspicions": [
+      "suspicion"
+    ],
+    "swallowed": [
+      "swallow"
+    ],
+    "swallowing": [
+      "swallow"
+    ],
+    "swarms": [
+      "swarm"
+    ],
+    "sweeping": [
+      "sweep"
+    ],
+    "swinging": [
+      "swing"
+    ],
+    "swirling": [
+      "swirl"
+    ],
+    "swishing": [
+      "swish"
+    ],
+    "switched": [
+      "switch"
+    ],
+    "switching": [
+      "switch"
+    ],
+    "swords": [
+      "sword"
+    ],
+    "tables": [
+      "table"
+    ],
+    "tailing": [
+      "tail"
+    ],
+    "takes": [
+      "take"
+    ],
+    "taking": [
+      "take"
+    ],
+    "tales": [
+      "tale"
+    ],
+    "talked": [
+      "talk"
+    ],
+    "tamed": [
+      "tame"
+    ],
+    "tamer": [
+      "tame"
+    ],
+    "taming": [
+      "tame"
+    ],
+    "targets": [
+      "target"
+    ],
+    "tasks": [
+      "task"
+    ],
+    "tasted": [
+      "taste"
+    ],
+    "taunts": [
+      "taunt"
+    ],
+    "teachers": [
+      "teacher"
+    ],
+    "tearfully": [
+      "tearful"
+    ],
+    "tearing": [
+      "tear"
+    ],
+    "tears": [
+      "tear"
+    ],
+    "teasing": [
+      "tease"
+    ],
+    "technically": [
+      "technical"
+    ],
+    "techniques": [
+      "technique"
+    ],
+    "telling": [
+      "tell"
+    ],
+    "temperatures": [
+      "temperature"
+    ],
+    "temples": [
+      "temple"
+    ],
+    "tenaciously": [
+      "tenacious"
+    ],
+    "tended": [
+      "tend"
+    ],
+    "terrifying": [
+      "terrify"
+    ],
+    "textbooks": [
+      "textbook"
+    ],
+    "texts": [
+      "text"
+    ],
+    "thanked": [
+      "thank"
+    ],
+    "thanking": [
+      "thank"
+    ],
+    "theories": [
+      "theory"
+    ],
+    "things": [
+      "thing"
+    ],
+    "thinks": [
+      "think"
+    ],
+    "thoughts": [
+      "thought"
+    ],
+    "thousands": [
+      "thousand"
+    ],
+    "threatening": [
+      "threaten"
+    ],
+    "throbbed": [
+      "throb"
+    ],
+    "throwing": [
+      "throw"
+    ],
+    "thrusting": [
+      "thrust"
+    ],
+    "tickets": [
+      "ticket"
+    ],
+    "tiers": [
+      "tier"
+    ],
+    "ties": [
+      "tie"
+    ],
+    "timed": [
+      "time"
+    ],
+    "times": [
+      "time"
+    ],
+    "tips": [
+      "tip"
+    ],
+    "titles": [
+      "title"
+    ],
+    "toes": [
+      "toe"
+    ],
+    "tools": [
+      "tool"
+    ],
+    "tortured": [
+      "torture"
+    ],
+    "tossed": [
+      "toss"
+    ],
+    "tossing": [
+      "toss"
+    ],
+    "touched": [
+      "touch"
+    ],
+    "tougher": [
+      "tough"
+    ],
+    "tousled": [
+      "tousle"
+    ],
+    "traced": [
+      "trace"
+    ],
+    "trampling": [
+      "trample"
+    ],
+    "transitioned": [
+      "transition"
+    ],
+    "translated": [
+      "translate"
+    ],
+    "traps": [
+      "trap"
+    ],
+    "traveled": [
+      "travel"
+    ],
+    "travelers": [
+      "traveler"
+    ],
+    "traveling": [
+      "travel"
+    ],
+    "travels": [
+      "travel"
+    ],
+    "treated": [
+      "treat"
+    ],
+    "treating": [
+      "treat"
+    ],
+    "trees": [
+      "tree"
+    ],
+    "trembled": [
+      "tremble"
+    ],
+    "trembling": [
+      "tremble"
+    ],
+    "tremendously": [
+      "tremendous"
+    ],
+    "tricks": [
+      "trick"
+    ],
+    "tries": [
+      "try"
+    ],
+    "triggered": [
+      "trigger"
+    ],
+    "trips": [
+      "trip"
+    ],
+    "trophies": [
+      "trophy"
+    ],
+    "troublemakers": [
+      "troublemaker"
+    ],
+    "trudging": [
+      "trudge"
+    ],
+    "trusted": [
+      "trust"
+    ],
+    "truthfully": [
+      "truthful"
+    ],
+    "trying": [
+      "try"
+    ],
+    "tumbled": [
+      "tumble"
+    ],
+    "turned": [
+      "turn"
+    ],
+    "turns": [
+      "turn"
+    ],
+    "tutoring": [
+      "tutor"
+    ],
+    "tutors": [
+      "tutor"
+    ],
+    "twisted": [
+      "twist"
+    ],
+    "twitched": [
+      "twitch"
+    ],
+    "twitching": [
+      "twitch"
+    ],
+    "types": [
+      "type"
+    ],
+    "unabashedly": [
+      "unabashed"
+    ],
+    "unconsciously": [
+      "unconscious"
+    ],
+    "unexpectedly": [
+      "unexpected"
+    ],
+    "unfolds": [
+      "unfold"
+    ],
+    "units": [
+      "unit"
+    ],
+    "unsheathed": [
+      "unsheathe"
+    ],
+    "unusually": [
+      "unusual"
+    ],
+    "uproariously": [
+      "uproarious"
+    ],
+    "urged": [
+      "urge"
+    ],
+    "urging": [
+      "urge"
+    ],
+    "uses": [
+      "use"
+    ],
+    "values": [
+      "value"
+    ],
+    "varying": [
+      "vary"
+    ],
+    "vassals": [
+      "vassal"
+    ],
+    "vastly": [
+      "vast"
+    ],
+    "vegetables": [
+      "vegetable"
+    ],
+    "vehemently": [
+      "vehement"
+    ],
+    "ventured": [
+      "venture"
+    ],
+    "vertically": [
+      "vertical"
+    ],
+    "vessels": [
+      "vessel"
+    ],
+    "vexing": [
+      "vex"
+    ],
+    "victims": [
+      "victim"
+    ],
+    "viewed": [
+      "view"
+    ],
+    "views": [
+      "view"
+    ],
+    "vigorously": [
+      "vigorous"
+    ],
+    "villagers": [
+      "villager"
+    ],
+    "villages": [
+      "village"
+    ],
+    "violently": [
+      "violent"
+    ],
+    "visited": [
+      "visit"
+    ],
+    "visitors": [
+      "visitor"
+    ],
+    "vividly": [
+      "vivid"
+    ],
+    "voiced": [
+      "voice"
+    ],
+    "voices": [
+      "voice"
+    ],
+    "voicing": [
+      "voice"
+    ],
+    "volumes": [
+      "volume"
+    ],
+    "volunteers": [
+      "volunteer"
+    ],
+    "vowed": [
+      "vow"
+    ],
+    "waited": [
+      "wait"
+    ],
+    "waiting": [
+      "wait"
+    ],
+    "walked": [
+      "walk"
+    ],
+    "walls": [
+      "wall"
+    ],
+    "wandered": [
+      "wander"
+    ],
+    "wandering": [
+      "wander"
+    ],
+    "wanted": [
+      "want"
+    ],
+    "wants": [
+      "want"
+    ],
+    "warmer": [
+      "warm"
+    ],
+    "warned": [
+      "warn"
+    ],
+    "warriors": [
+      "warrior"
+    ],
+    "washed": [
+      "wash"
+    ],
+    "wasps": [
+      "wasp"
+    ],
+    "wasting": [
+      "waste"
+    ],
+    "watched": [
+      "watch"
+    ],
+    "watches": [
+      "watch"
+    ],
+    "watching": [
+      "watch"
+    ],
+    "waved": [
+      "wave"
+    ],
+    "waves": [
+      "wave"
+    ],
+    "ways": [
+      "way"
+    ],
+    "weakened": [
+      "weaken"
+    ],
+    "weaker": [
+      "weak"
+    ],
+    "weakest": [
+      "weak"
+    ],
+    "weapons": [
+      "weapon"
+    ],
+    "wearing": [
+      "wear"
+    ],
+    "websites": [
+      "website"
+    ],
+    "weighed": [
+      "weigh"
+    ],
+    "weighing": [
+      "weigh"
+    ],
+    "welcomed": [
+      "welcome"
+    ],
+    "welled": [
+      "well"
+    ],
+    "whacked": [
+      "whack"
+    ],
+    "whining": [
+      "whine"
+    ],
+    "whirled": [
+      "whirl"
+    ],
+    "whirls": [
+      "whirl"
+    ],
+    "whispered": [
+      "whisper"
+    ],
+    "whispering": [
+      "whisper"
+    ],
+    "whoops": [
+      "whoop"
+    ],
+    "widened": [
+      "widen"
+    ],
+    "wielder": [
+      "wield"
+    ],
+    "wielding": [
+      "wield"
+    ],
+    "wildly": [
+      "wild"
+    ],
+    "wills": [
+      "will"
+    ],
+    "winding": [
+      "wind"
+    ],
+    "wings": [
+      "wing"
+    ],
+    "winked": [
+      "wink"
+    ],
+    "wiped": [
+      "wipe"
+    ],
+    "wished": [
+      "wish"
+    ],
+    "wishes": [
+      "wish"
+    ],
+    "witnessed": [
+      "witness"
+    ],
+    "witnesses": [
+      "witness"
+    ],
+    "wondered": [
+      "wonder"
+    ],
+    "wondering": [
+      "wonder"
+    ],
+    "words": [
+      "word"
+    ],
+    "worked": [
+      "work"
+    ],
+    "workings": [
+      "working"
+    ],
+    "worries": [
+      "worry"
+    ],
+    "worrying": [
+      "worry"
+    ],
+    "wounded": [
+      "wound"
+    ],
+    "wounds": [
+      "wound"
+    ],
+    "wriggled": [
+      "wriggle"
+    ],
+    "wriggling": [
+      "wriggle"
+    ],
+    "wrinkles": [
+      "wrinkle"
+    ],
+    "writhed": [
+      "writhe"
+    ],
+    "writhing": [
+      "writhe"
+    ],
+    "wryly": [
+      "wry"
+    ],
+    "yanked": [
+      "yank"
+    ],
+    "yawning": [
+      "yawn"
+    ],
+    "years": [
+      "year"
+    ],
+    "yelled": [
+      "yell"
+    ],
+    "yelling": [
+      "yell"
+    ],
+    "yelped": [
+      "yelp"
+    ],
+    "yelping": [
+      "yelp"
+    ],
+    "yelps": [
+      "yelp"
+    ],
+    "youths": [
+      "youth"
+    ]
   }
 }
