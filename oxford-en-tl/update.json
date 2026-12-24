@@ -11,12 +11,12 @@
   },
   "files": {
     "oxford-en-tl.dict.dz": {
-      "size": 2262076,
-      "sha256": "832d309664ee2f2d3b5475d639c6d2c95fdad09dc6993be9e74e9b37352e27ed"
+      "size": 2261731,
+      "sha256": "713781dd6330747cf881a174866379dc9f98212a51f0bdb4ba2472a74ac977e7"
     },
     "oxford-en-tl.idx": {
       "size": 271386,
-      "sha256": "d06acccb4f729d8177ee00064b6e4828424cf216ce3534f719ea6d8fa320a859"
+      "sha256": "57a6400326f6c048c5454f935a680ceea42145271f26fa83d6928c6f16c9cad6"
     },
     "oxford-en-tl.ifo": {
       "size": 163,
