@@ -1,0 +1,41 @@
+{
+  "entries": {
+    "needless": [{"pos":"adjective","cefr":"","meaning":"Unnecessary or avoidable; more than is needed.","example_en":"The needless delay frustrated the passengers.","tagalog":["hindi kailangan","di-kailangan","maiwasan"],"example_tl":"Nainis ang mga pasahero sa hindi kailangang pagkaantala. (The needless delay frustrated the passengers.)"}],
+    "promissory": [{"pos":"adjective","cefr":"","meaning":"Containing or expressing a promise, especially a written promise to pay money.","example_en":"The borrower signed a promissory note.","tagalog":["nangangako","naglalaman ng pangako","kasulatan ng pangako"],"example_tl":"Lumagda ang nangutang sa isang kasulatan ng pangako na magbabayad. (The borrower signed a promissory note.)"}],
+    "reflexive": [{"pos":"adjective","cefr":"","meaning":"Done automatically or without conscious thought; in grammar, referring back to the subject of a sentence.","example_en":"She made a reflexive movement to shield her face.","tagalog":["kusang-loob","awtomatiko","pabalik sa simuno"],"example_tl":"Kusang itinaas niya ang kamay upang protektahan ang mukha. (She made a reflexive movement to shield her face.)"}],
+    "upload": [{"pos":"verb","cefr":"","meaning":"To transfer a file or information from a local device to a remote computer or online service.","example_en":"Please upload the completed form to the website.","tagalog":["mag-upload","ilipat sa internet","magpadala ng file online"],"example_tl":"Paki-upload sa website ang nakumpletong pormularyo. (Please upload the completed form to the website.)"}],
+    "valentine": [{"pos":"noun","cefr":"","meaning":"A person to whom one sends a card or gift expressing affection, especially on Valentine's Day; also, such a card.","example_en":"He gave his valentine a handwritten card.","tagalog":["minamahal sa Araw ng mga Puso","kard ng pagmamahal"],"example_tl":"Binigyan niya ng sulat-kamay na kard ang minamahal niya sa Araw ng mga Puso. (He gave his valentine a handwritten card.)"}],
+    "vibe": [{"pos":"noun","cefr":"informal","meaning":"A distinctive feeling, atmosphere, or impression given by a person or place.","example_en":"The café has a relaxed, friendly vibe.","tagalog":["dating","pakiramdam","atmospera"],"example_tl":"Magaan at palakaibigan ang dating ng kapihan. (The café has a relaxed, friendly vibe.)"}],
+    "visualization": [{"pos":"noun","cefr":"","meaning":"The act of forming a mental image of something; a visual representation of information or data.","example_en":"The chart provides a clear visualization of the results.","tagalog":["paglalarawan sa isip","biswalisasyon","biswal na pagpapakita"],"example_tl":"Nagbibigay ang tsart ng malinaw na biswal na pagpapakita ng mga resulta. (The chart provides a clear visualization of the results.)"}],
+    "visualize": [{"pos":"verb","cefr":"","meaning":"To form a picture or idea of something in the mind; to represent information visually.","example_en":"Try to visualize the route before you start driving.","tagalog":["ilarawan sa isip","isalarawan","ipakita sa anyong biswal"],"example_tl":"Subukang ilarawan sa isip ang ruta bago magmaneho. (Try to visualize the route before you start driving.)"}],
+    "warmth": [{"pos":"noun","cefr":"","meaning":"The quality or state of being warm; also, friendliness, kindness, or affection.","example_en":"She welcomed the guests with warmth.","tagalog":["init","kainitan","pagkamagiliw","kabaitan"],"example_tl":"Magiliw na tinanggap niya ang mga bisita. (She welcomed the guests with warmth.)"}],
+    "weakling": [{"pos":"noun","cefr":"","meaning":"A person or animal considered physically or emotionally weak; often insulting.","example_en":"The bully mocked him as a weakling, but he refused to give up.","tagalog":["mahina","duwag","mahina ang katawan o loob"],"example_tl":"Tinawag siyang mahina ng mapang-api ngunit tumanggi siyang sumuko. (The bully mocked him as a weakling, but he refused to give up.)"}],
+    "wildfire": [{"pos":"noun","cefr":"","meaning":"A large, uncontrolled fire that spreads through forests, grassland, or other wild areas.","example_en":"Firefighters worked through the night to contain the wildfire.","tagalog":["sunog sa kagubatan","di-makontrol na sunog sa ilang"],"example_tl":"Magdamag na nagtrabaho ang mga bumbero upang mapigil ang sunog sa kagubatan. (Firefighters worked through the night to contain the wildfire.)"}],
+    "wit": [{"pos":"noun","cefr":"","meaning":"The ability to think quickly and express ideas in a clever or amusing way; intelligence and good judgment.","example_en":"Her quick wit made the interview entertaining.","tagalog":["talas ng isip","matalas na pagpapatawa","talino"],"example_tl":"Naging kawili-wili ang panayam dahil sa talas ng isip niya. (Her quick wit made the interview entertaining.)"}],
+    "yam": [{"pos":"noun","cefr":"","meaning":"An edible starchy tuber from a climbing plant, grown in tropical regions.","example_en":"They roasted yams over the fire.","tagalog":["ube","yam","ugat na halamang pagkain"],"example_tl":"Inihaw nila sa apoy ang mga yam. (They roasted yams over the fire.)"}],
+    "yen": [{"pos":"noun","cefr":"","meaning":"The basic unit of money used in Japan; also, a strong desire for something, as in the phrase have a yen for.","example_en":"The book cost two thousand yen.","tagalog":["yen","salaping Hapones","matinding paghahangad"],"example_tl":"Nagkakahalaga ng dalawang libong yen ang aklat. (The book cost two thousand yen.)"}],
+    "zombie": [{"pos":"noun","cefr":"","meaning":"In horror stories, a dead person brought back to life; informally, someone who acts mechanically or without energy.","example_en":"The film follows a group trying to escape a city of zombies.","tagalog":["zombi","buhay-muli","taong kumikilos na parang walang malay"],"example_tl":"Sinusundan ng pelikula ang pangkat na tumatakas sa lungsod na puno ng mga zombi. (The film follows a group trying to escape a city of zombies.)"}],
+    "loch": [{"pos":"noun","cefr":"","meaning":"A lake or inlet of the sea, especially in Scotland.","example_en":"The village lies beside a deep loch.","tagalog":["lawa","makitid na look","looch"],"example_tl":"Nasa tabi ng malalim na lawa ang nayon. (The village lies beside a deep loch.)"}],
+    "southeast": [{"pos":"noun","cefr":"","meaning":"The direction midway between south and east; the southeastern part of a region.","example_en":"The storm is moving toward the southeast.","tagalog":["timog-silangan","dakong timog-silangan"],"example_tl":"Kumikilos ang bagyo patungong timog-silangan. (The storm is moving toward the southeast.)"}],
+    "southern": [{"pos":"adjective","cefr":"","meaning":"Situated in, coming from, or relating to the south.","example_en":"They moved to a southern region with a warmer climate.","tagalog":["timog","pangtimog","nasa dakong timog"],"example_tl":"Lumipat sila sa rehiyong timog na may mas mainit na klima. (They moved to a southern region with a warmer climate.)"}],
+    "tonight": [{"pos":"noun","cefr":"","meaning":"The evening or night of the present day; during this evening or night.","example_en":"We are meeting tonight after work.","tagalog":["ngayong gabi","sa gabing ito"],"example_tl":"Magkikita kami ngayong gabi pagkatapos ng trabaho. (We are meeting tonight after work.)"}],
+    "without": [{"pos":"preposition","cefr":"","meaning":"Not having, using, or accompanied by something; in the absence of.","example_en":"She left without her umbrella.","tagalog":["nang walang","wala","kung wala"],"example_tl":"Umalis siya nang walang payong. (She left without her umbrella.)"}]
+  },
+  "synonyms": {
+    "added": ["add"],
+    "adding": ["add"],
+    "counterattacks": ["counterattack"],
+    "creepier": ["creepy"],
+    "died": ["die"],
+    "engaging": ["engage"],
+    "extraordinarily": ["extraordinary"],
+    "aided": ["aid"],
+    "bathed": ["bathe"],
+    "uploading": ["upload"],
+    "visualized": ["visualize"],
+    "voluntarily": ["voluntary"],
+    "visibly": ["visible"],
+    "yams": ["yam"],
+    "zombies": ["zombie"]
+  }
+}

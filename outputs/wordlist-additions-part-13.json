@@ -1,0 +1,202 @@
+{
+  "entries": {
+    "belongings": [
+      {
+        "pos": "noun plural",
+        "cefr": "",
+        "meaning": "The things that a person owns and keeps; possessions.",
+        "example_en": "She packed her belongings before leaving the apartment.",
+        "tagalog": [
+          "mga ari-arian",
+          "mga gamit",
+          "mga pag-aari"
+        ],
+        "example_tl": "Inimpake niya ang kanyang mga gamit bago umalis sa apartment. (She packed her belongings before leaving the apartment.)"
+      }
+    ],
+    "frantically": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "In a hurried, anxious, and uncontrolled way.",
+        "example_en": "They searched frantically for the missing child.",
+        "tagalog": [
+          "nang tarantang-taranta",
+          "nang balisa at nagmamadali",
+          "nang desperado"
+        ],
+        "example_tl": "Naghahanap sila nang balisa at nagmamadali sa nawawalang bata. (They searched frantically for the missing child.)"
+      }
+    ],
+    "mobilized": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "Organized people or resources and prepared them for action; caused something to move or become active.",
+        "example_en": "The community mobilized volunteers after the storm.",
+        "tagalog": [
+          "pina-kilos",
+          "tinipon upang kumilos",
+          "inihanda"
+        ],
+        "example_tl": "Pinakilos ng komunidad ang mga boluntaryo matapos ang bagyo. (The community mobilized volunteers after the storm.)"
+      }
+    ],
+    "obsessed": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Unable to stop thinking about someone or something; excessively preoccupied.",
+        "example_en": "He became obsessed with solving the puzzle.",
+        "tagalog": [
+          "nahumaling nang labis",
+          "hindi maalis sa isip",
+          "lubhang abala ang isip"
+        ],
+        "example_tl": "Labis siyang nahumaling sa paglutas ng palaisipan. (He became obsessed with solving the puzzle.)"
+      }
+    ],
+    "parboil": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To boil food briefly, often as a preliminary step before finishing it by another method.",
+        "example_en": "Parboil the potatoes before roasting them.",
+        "tagalog": [
+          "pakuluan nang bahagya",
+          "paunang pakuluan"
+        ],
+        "example_tl": "Pakuluan nang bahagya ang mga patatas bago ihurno. (Parboil the potatoes before roasting them.)"
+      }
+    ],
+    "piped": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "Moved or conveyed through a pipe; also, made a high, clear sound or spoke in a high voice.",
+        "example_en": "Water was piped into the new building.",
+        "tagalog": [
+          "ipinasok sa tubo",
+          "ipinarating sa pamamagitan ng tubo",
+          "tumunog nang matinis"
+        ],
+        "example_tl": "Ipinadaan sa tubo ang tubig papasok sa bagong gusali. (Water was piped into the new building.)"
+      }
+    ],
+    "porcines": [
+      {
+        "pos": "adjective plural",
+        "cefr": "",
+        "meaning": "Relating to pigs or resembling pigs.",
+        "example_en": "The story featured several porcine creatures.",
+        "tagalog": [
+          "may kaugnayan sa mga baboy",
+          "kahawig ng baboy"
+        ],
+        "example_tl": "Itinampok sa kuwento ang ilang nilalang na kahawig ng baboy. (The story featured several porcine creatures.)"
+      }
+    ],
+    "rating": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A measurement or evaluation of quality, performance, popularity, or suitability, often expressed as a number or score.",
+        "example_en": "The restaurant received a high rating from visitors.",
+        "tagalog": [
+          "marka",
+          "pagsusuri",
+          "antas ng pagtataya"
+        ],
+        "example_tl": "Nakatanggap ng mataas na marka ang restawran mula sa mga bisita. (The restaurant received a high rating from visitors.)"
+      }
+    ],
+    "razorback": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A wild or feral pig, especially one with a narrow ridge of bristles along its back.",
+        "example_en": "A razorback appeared at the edge of the clearing.",
+        "tagalog": [
+          "mailap na baboy",
+          "mabangis na baboy-ilang"
+        ],
+        "example_tl": "May mailap na baboy na lumitaw sa gilid ng maluwang na lugar. (A razorback appeared at the edge of the clearing.)"
+      }
+    ],
+    "shortsword": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A short-bladed sword, typically designed for close combat.",
+        "example_en": "The guard carried a shortsword at his side.",
+        "tagalog": [
+          "maikling espada",
+          "espadang pangmalapitan"
+        ],
+        "example_tl": "May dalang maikling espada sa tagiliran ang bantay. (The guard carried a shortsword at his side.)"
+      }
+    ],
+    "shrugged": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "Raised and lowered the shoulders to show uncertainty, indifference, or lack of knowledge.",
+        "example_en": "She shrugged and said she did not know.",
+        "tagalog": [
+          "nagkibit-balikat",
+          "nagtaas at nagbaba ng balikat"
+        ],
+        "example_tl": "Nagkibit-balikat siya at sinabing hindi niya alam. (She shrugged and said she did not know.)"
+      }
+    ],
+    "stared": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "Looked fixedly at someone or something for a long time, often with surprise or anger.",
+        "example_en": "Everyone stared at the enormous statue.",
+        "tagalog": [
+          "tumitig",
+          "matagal na tumingin",
+          "nakatitig"
+        ],
+        "example_tl": "Nakatitig ang lahat sa napakalaking rebulto. (Everyone stared at the enormous statue.)"
+      }
+    ],
+    "staring": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "Looking fixedly at someone or something for a long time, often with surprise or anger.",
+        "example_en": "He was staring at the map in silence.",
+        "tagalog": [
+          "pagtitig",
+          "nakatingin nang matagal",
+          "nakatitig"
+        ],
+        "example_tl": "Tahimik siyang nakatitig sa mapa. (He was staring at the map in silence.)"
+      }
+    ],
+    "windsword": [
+      {
+        "pos": "noun",
+        "cefr": "fantasy",
+        "meaning": "A fictional sword associated with wind or capable of producing wind-like attacks.",
+        "example_en": "The warrior raised his windsword against the monster.",
+        "tagalog": [
+          "espada ng hangin",
+          "sandatang may kapangyarihan ng hangin"
+        ],
+        "example_tl": "Itinaas ng mandirigma ang kanyang espada ng hangin laban sa halimaw. (The warrior raised his windsword against the monster.)"
+      }
+    ]
+  },
+  "synonyms": {
+    "parboiled": [
+      "parboil"
+    ],
+    "razorbacks": [
+      "razorback"
+    ]
+  }
+}

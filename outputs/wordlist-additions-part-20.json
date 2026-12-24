@@ -1,0 +1,7 @@
+{
+  "entries": {
+    "an": [{"pos":"article","cefr":"","meaning":"The form of the indefinite article used before a word beginning with a vowel sound; it refers to one unspecified person or thing.","example_en":"She adopted an old dog from the shelter.","tagalog":["isang","anumang isa"],"example_tl":"Nag-ampon siya ng isang matandang aso mula sa silungan. (She adopted an old dog from the shelter.)"}],
+    "versa": [{"pos":"adverb","cefr":"","meaning":"The opposite way or direction; used chiefly in the expression vice versa, meaning the reverse is also true.","example_en":"Parents influence their children, and vice versa.","tagalog":["sa kabaligtarang paraan","gayundin sa kabaligtaran"],"example_tl":"May impluwensiya ang mga magulang sa kanilang mga anak, at gayundin sa kabaligtaran. (Parents influence their children, and vice versa.)"}]
+  },
+  "synonyms": {}
+}

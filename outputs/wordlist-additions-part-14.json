@@ -1,0 +1,137 @@
+{
+  "entries": {
+    "animallike": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Resembling an animal in appearance or behavior.",
+        "example_en": "The creature made an animallike sound in the dark.",
+        "tagalog": [
+          "kahawig ng hayop",
+          "parang hayop",
+          "may kilos-hayop"
+        ],
+        "example_tl": "Gumawa ng tunog na parang hayop ang nilalang sa dilim. (The creature made an animallike sound in the dark.)"
+      }
+    ],
+    "faceup": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "With the face or front surface turned upward.",
+        "example_en": "The card landed faceup on the table.",
+        "tagalog": [
+          "nakaharap paitaas",
+          "nakataob ang mukha paitaas"
+        ],
+        "example_tl": "Bumagsak ang baraha sa mesa nang nakaharap paitaas. (The card landed faceup on the table.)"
+      }
+    ],
+    "meanies": [
+      {
+        "pos": "noun plural",
+        "cefr": "informal",
+        "meaning": "People who are unkind or behave unpleasantly; an informal, often childish term.",
+        "example_en": "The children called the bullies meanies.",
+        "tagalog": [
+          "mga malupit",
+          "mga taong masama ang ugali",
+          "mga mapang-api"
+        ],
+        "example_tl": "Tinawag ng mga bata na malupit ang mga mapang-api. (The children called the bullies meanies.)"
+      }
+    ],
+    "momentarily": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "For a very short time; or, especially in some varieties of English, very soon.",
+        "example_en": "The lights flickered momentarily and then came back on.",
+        "tagalog": [
+          "sandali lamang",
+          "panandalian",
+          "sa ilang saglit"
+        ],
+        "example_tl": "Kumikislap ang mga ilaw nang sandali lamang at muling bumalik. (The lights flickered momentarily and then came back on.)"
+      }
+    ],
+    "omnivore": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An animal or person that eats both plant material and other animals.",
+        "example_en": "A bear is an omnivore that eats berries as well as fish.",
+        "tagalog": [
+          "omniboro",
+          "hayop na kumakain ng halaman at karne"
+        ],
+        "example_tl": "Ang oso ay omniboro na kumakain ng mga berry at isda. (A bear is an omnivore that eats berries as well as fish.)"
+      }
+    ],
+    "slime": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A soft, slippery, unpleasantly thick substance; in fantasy, a gelatinous creature.",
+        "example_en": "A green slime covered the stones near the cave.",
+        "tagalog": [
+          "malapot at madulas na likido",
+          "putik",
+          "malapot na nilalang sa pantasya"
+        ],
+        "example_tl": "Natakpan ng berdeng malapot na likido ang mga batong malapit sa yungib. (A green slime covered the stones near the cave.)"
+      }
+    ],
+    "udon": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Thick Japanese wheat noodles, commonly served in soup or with a dipping sauce.",
+        "example_en": "She ordered udon in a hot broth.",
+        "tagalog": [
+          "udon",
+          "makapal na pansit na Hapones"
+        ],
+        "example_tl": "Umorder siya ng udon sa mainit na sabaw. (She ordered udon in a hot broth.)"
+      }
+    ],
+    "wyvern": [
+      {
+        "pos": "noun",
+        "cefr": "fantasy",
+        "meaning": "A legendary winged creature resembling a dragon, typically with two legs and a barbed tail.",
+        "example_en": "A wyvern circled above the ruined tower.",
+        "tagalog": [
+          "wyvern",
+          "may pakpak na nilalang na parang dragon"
+        ],
+        "example_tl": "Umikot ang isang wyvern sa ibabaw ng wasak na tore. (A wyvern circled above the ruined tower.)"
+      }
+    ],
+    "youngun": [
+      {
+        "pos": "noun",
+        "cefr": "informal, dialect",
+        "meaning": "A young person or child; a dialectal or informal form of young one.",
+        "example_en": "The old farmer waved at the youngun running across the field.",
+        "tagalog": [
+          "bata",
+          "musmos",
+          "batang paslit"
+        ],
+        "example_tl": "Kinawayan ng matandang magsasaka ang batang tumatakbo sa bukid. (The old farmer waved at the youngun running across the field.)"
+      }
+    ]
+  },
+  "synonyms": {
+    "omnivores": [
+      "omnivore"
+    ],
+    "slimes": [
+      "slime"
+    ],
+    "wyverns": [
+      "wyvern"
+    ]
+  }
+}

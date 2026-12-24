@@ -1,0 +1,9 @@
+{
+  "entries": {
+    "okonomiyaki": [{"pos":"noun","cefr":"","meaning":"A savory Japanese pancake made with a batter and ingredients such as cabbage, meat, seafood, or vegetables, cooked on a griddle.","example_en":"We shared an okonomiyaki topped with sauce and bonito flakes.","tagalog":["okonomiyaki","malasang pankeyk na Hapones"],"example_tl":"Pinagsaluhan namin ang okonomiyaki na nilagyan ng sarsa at pinatuyong isda. (We shared an okonomiyaki topped with sauce and bonito flakes.)"}],
+    "per": [{"pos":"preposition","cefr":"","meaning":"For each; in accordance with; by means of; or through, depending on context.","example_en":"The tickets cost ten dollars per person.","tagalog":["bawat","alinsunod sa","sa pamamagitan ng"],"example_tl":"Sampung dolyar ang halaga ng tiket bawat tao. (The tickets cost ten dollars per person.)"}]
+  },
+  "synonyms": {
+    "notes": ["note"]
+  }
+}
