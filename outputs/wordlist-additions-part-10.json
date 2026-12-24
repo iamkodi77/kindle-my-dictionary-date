@@ -1,0 +1,399 @@
+{
+  "entries": {
+    "aimless": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having no clear purpose, plan, or direction.",
+        "example_en": "They took an aimless walk through the old streets.",
+        "tagalog": [
+          "walang tiyak na pakay",
+          "palaboy-laboy",
+          "walang direksiyon"
+        ],
+        "example_tl": "Naglakad sila nang walang tiyak na pakay sa mga lumang kalye. (They took an aimless walk through the old streets.)"
+      }
+    ],
+    "anymore": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Any longer; used especially in negative statements and questions about the present.",
+        "example_en": "She does not work at that shop anymore.",
+        "tagalog": [
+          "hindi na",
+          "mula ngayon",
+          "anumang karagdagan"
+        ],
+        "example_tl": "Hindi na siya nagtatrabaho sa tindahang iyon. (She does not work at that shop anymore.)"
+      }
+    ],
+    "attacker": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person or animal that uses physical force or other means to harm someone or something.",
+        "example_en": "The attacker ran away before help arrived.",
+        "tagalog": [
+          "mananalakay",
+          "umatake",
+          "salaring umatake"
+        ],
+        "example_tl": "Tumakas ang mananalakay bago dumating ang tulong. (The attacker ran away before help arrived.)"
+      }
+    ],
+    "backtrack": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To return along the route one came by; to withdraw or change a statement or decision.",
+        "example_en": "They had to backtrack after taking the wrong path.",
+        "tagalog": [
+          "bumalik sa dinaanan",
+          "magbawi ng sinabi",
+          "magpalit ng pasya"
+        ],
+        "example_tl": "Kinailangan nilang bumalik sa dinaanan matapos maligaw. (They had to backtrack after taking the wrong path.)"
+      }
+    ],
+    "belly": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The front part of the body below the chest; the stomach area.",
+        "example_en": "The child laughed and rubbed his full belly.",
+        "tagalog": [
+          "tiyan",
+          "puson",
+          "tiyan ng hayop o bagay"
+        ],
+        "example_tl": "Tumawa ang bata at hinimas ang busog niyang tiyan. (The child laughed and rubbed his full belly.)"
+      }
+    ],
+    "bereave": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To cause someone to suffer the loss of a loved one, especially through death.",
+        "example_en": "The family was bereaved by the sudden loss of their father.",
+        "tagalog": [
+          "mangulila",
+          "mabawian ng mahal sa buhay",
+          "maulila"
+        ],
+        "example_tl": "Nangulila ang pamilya nang biglang pumanaw ang kanilang ama. (The family was bereaved by the sudden loss of their father.)"
+      }
+    ],
+    "creepy": [
+      {
+        "pos": "adjective",
+        "cefr": "informal",
+        "meaning": "Causing an unpleasant feeling of fear, unease, or discomfort.",
+        "example_en": "A creepy shadow moved across the empty room.",
+        "tagalog": [
+          "nakakatakot",
+          "nakakakilabot",
+          "nakakailang"
+        ],
+        "example_tl": "May nakakatakot na aninong gumalaw sa walang lamang silid. (A creepy shadow moved across the empty room.)"
+      }
+    ],
+    "eavesdrop": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To secretly listen to a conversation that is not intended for you.",
+        "example_en": "He tried not to eavesdrop on the neighbors.",
+        "tagalog": [
+          "makinig nang palihim",
+          "makitsismis",
+          "maniktik sa usapan"
+        ],
+        "example_tl": "Sinikap niyang huwag makinig nang palihim sa usapan ng mga kapitbahay. (He tried not to eavesdrop on the neighbors.)"
+      }
+    ],
+    "facial": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to the face.",
+        "example_en": "The mask covered her entire facial area.",
+        "tagalog": [
+          "pangmukha",
+          "may kaugnayan sa mukha"
+        ],
+        "example_tl": "Tinakpan ng maskara ang buong bahagi ng kanyang mukha. (The mask covered her entire facial area.)"
+      }
+    ],
+    "fend": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To defend oneself or manage without help, usually in the phrase fend off or fend for oneself.",
+        "example_en": "The camper used a stick to fend off the stray dog.",
+        "tagalog": [
+          "ipagtanggol ang sarili",
+          "itaboy",
+          "harapin nang mag-isa"
+        ],
+        "example_tl": "Gumamit ng patpat ang nagkakampo upang itaboy ang ligaw na aso. (The camper used a stick to fend off the stray dog.)"
+      }
+    ],
+    "fixate": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To focus on one person or thing so intensely that it is difficult to think about anything else.",
+        "example_en": "Do not fixate on one small error in the report.",
+        "tagalog": [
+          "masyadong magpokus",
+          "mahulog ang isip nang labis",
+          "magtutok nang labis"
+        ],
+        "example_tl": "Huwag masyadong magpokus sa isang maliit na pagkakamali sa ulat. (Do not fixate on one small error in the report.)"
+      }
+    ],
+    "floppy": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Soft and hanging loosely; lacking firmness or stiffness.",
+        "example_en": "The puppy had floppy ears.",
+        "tagalog": [
+          "malambot at nakalaylay",
+          "luyloy",
+          "hindi matigas"
+        ],
+        "example_tl": "Malalambot at nakalaylay ang mga tainga ng tuta. (The puppy had floppy ears.)"
+      }
+    ],
+    "instinctive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Done naturally or without conscious thought, rather than being learned or carefully planned.",
+        "example_en": "Her instinctive reaction was to protect the child.",
+        "tagalog": [
+          "likas",
+          "katutubo",
+          "kusang-loob"
+        ],
+        "example_tl": "Likas na reaksyon niyang protektahan ang bata. (Her instinctive reaction was to protect the child.)"
+      }
+    ],
+    "lighthearted": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Cheerful and relaxed, without serious worry or concern.",
+        "example_en": "They shared a lighthearted joke during the break.",
+        "tagalog": [
+          "magaan ang loob",
+          "masayahin",
+          "walang mabigat na alalahanin"
+        ],
+        "example_tl": "Nagbiruan sila nang magaan ang loob habang nagpapahinga. (They shared a lighthearted joke during the break.)"
+      }
+    ],
+    "lob": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To throw or hit something in a high, slow arc.",
+        "example_en": "He lobbed the ball over the defender.",
+        "tagalog": [
+          "ihagis nang mataas",
+          "ihampas nang pakurba"
+        ],
+        "example_tl": "Ipinukol niya nang mataas ang bola lampas sa tagapagtanggol. (He lobbed the ball over the defender.)"
+      }
+    ],
+    "lop": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To cut off a part, especially a branch or the top of something.",
+        "example_en": "They lopped off the damaged branches.",
+        "tagalog": [
+          "putulin",
+          "tabasin",
+          "alisin sa pagputol"
+        ],
+        "example_tl": "Pinutol nila ang mga sirang sanga. (They lopped off the damaged branches.)"
+      }
+    ],
+    "newtype": [
+      {
+        "pos": "noun",
+        "cefr": "fiction",
+        "meaning": "In the Gundam science-fiction series, a person with evolved abilities associated with living in space; more generally, a newly developed type or category.",
+        "example_en": "The science-fiction story describes a newtype with heightened perception.",
+        "tagalog": [
+          "newtype",
+          "bagong uri ng tao sa kathang-isip"
+        ],
+        "example_tl": "Inilalarawan ng kuwentong kathang-isip ang isang newtype na may pambihirang pandama. (The science-fiction story describes a newtype with heightened perception.)"
+      }
+    ],
+    "orc": [
+      {
+        "pos": "noun",
+        "cefr": "fantasy",
+        "meaning": "In fantasy stories, a humanoid creature often portrayed as fierce or warlike.",
+        "example_en": "The orc guarded the entrance to the fortress.",
+        "tagalog": [
+          "ork",
+          "nilalang na pantao sa kuwentong pantasya"
+        ],
+        "example_tl": "Binantayan ng ork ang pasukan ng kuta. (The orc guarded the entrance to the fortress.)"
+      }
+    ],
+    "otherworld": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A world or realm imagined as different from ordinary human life, especially a supernatural or spiritual realm.",
+        "example_en": "The tale begins when a traveler enters another world.",
+        "tagalog": [
+          "ibang daigdig",
+          "kabilang-buhay",
+          "mundong sobrenatural"
+        ],
+        "example_tl": "Nagsimula ang salaysay nang pumasok ang manlalakbay sa ibang daigdig. (The tale begins when a traveler enters another world.)"
+      }
+    ],
+    "scary": [
+      {
+        "pos": "adjective",
+        "cefr": "informal",
+        "meaning": "Causing fear or alarm.",
+        "example_en": "The dark forest looked scary at night.",
+        "tagalog": [
+          "nakakatakot",
+          "nakakakilabot",
+          "nakapangangamba"
+        ],
+        "example_tl": "Nakakatakot tingnan ang madilim na gubat sa gabi. (The dark forest looked scary at night.)"
+      }
+    ],
+    "soba": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Thin Japanese noodles traditionally made from buckwheat, often served hot or cold.",
+        "example_en": "They ordered cold soba noodles for lunch.",
+        "tagalog": [
+          "soba",
+          "pansit na Hapones na gawa sa bakwit"
+        ],
+        "example_tl": "Umorder sila ng malamig na soba para sa tanghalian. (They ordered cold soba noodles for lunch.)"
+      }
+    ],
+    "standby": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A state of readiness or waiting; a person or thing kept available for immediate use.",
+        "example_en": "Keep a flashlight on standby in case the power goes out.",
+        "tagalog": [
+          "nakaantabay",
+          "handa sakaling kailanganin",
+          "reserba"
+        ],
+        "example_tl": "Panatilihing nakaantabay ang flashlight sakaling mawalan ng kuryente. (Keep a flashlight on standby in case the power goes out.)"
+      }
+    ],
+    "stats": [
+      {
+        "pos": "noun plural",
+        "cefr": "informal",
+        "meaning": "Statistics or numerical attributes used to describe or compare people, things, or characters in a game.",
+        "example_en": "The game displays each character's stats on the screen.",
+        "tagalog": [
+          "mga estadistika",
+          "mga bilang o katangian",
+          "mga estadistika ng karakter"
+        ],
+        "example_tl": "Ipinapakita ng laro sa screen ang mga estadistika ng bawat karakter. (The game displays each character's stats on the screen.)"
+      }
+    ],
+    "thankful": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Feeling or expressing gratitude for something received or done.",
+        "example_en": "We are thankful for your help during the move.",
+        "tagalog": [
+          "nagpapasalamat",
+          "mapagpasalamat",
+          "taos-pusong nagpapasalamat"
+        ],
+        "example_tl": "Nagpapasalamat kami sa tulong mo sa paglilipat. (We are thankful for your help during the move.)"
+      }
+    ],
+    "user": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who uses something, especially a service, device, or computer system.",
+        "example_en": "The app lets each user choose a preferred language.",
+        "tagalog": [
+          "gumagamit",
+          "tagagamit",
+          "manggagamit"
+        ],
+        "example_tl": "Pinipili ng bawat gumagamit ng app ang wikang gusto niya. (The app lets each user choose a preferred language.)"
+      }
+    ]
+  },
+  "synonyms": {
+    "aimlessly": [
+      "aimless"
+    ],
+    "attackers": [
+      "attacker"
+    ],
+    "backtracked": [
+      "backtrack"
+    ],
+    "bellies": [
+      "belly"
+    ],
+    "bereaved": [
+      "bereave"
+    ],
+    "eavesdropped": [
+      "eavesdrop"
+    ],
+    "gaping": [
+      "gape"
+    ],
+    "geezers": [
+      "geezer"
+    ],
+    "golems": [
+      "golem"
+    ],
+    "lobbed": [
+      "lob"
+    ],
+    "lopped": [
+      "lop"
+    ],
+    "lopping": [
+      "lop"
+    ],
+    "orcs": [
+      "orc"
+    ],
+    "otherworlds": [
+      "otherworld"
+    ],
+    "users": [
+      "user"
+    ],
+    "using": [
+      "use"
+    ]
+  }
+}

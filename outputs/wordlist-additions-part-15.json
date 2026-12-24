@@ -1,0 +1,11 @@
+{
+  "entries": {
+    "ebook": [{"pos":"noun","cefr":"","meaning":"A book published in digital form and read on an electronic device.","example_en":"She downloaded an ebook to read during the flight.","tagalog":["elektronikong aklat","e-book","aklat na digital"],"example_tl":"Nag-download siya ng elektronikong aklat na babasahin habang nasa biyahe sa eroplano. (She downloaded an ebook to read during the flight.)"}],
+    "european": [{"pos":"noun","cefr":"","meaning":"A person from Europe; as an adjective, relating to Europe or its people.","example_en":"The museum welcomed visitors from every European country.","tagalog":["taga-Europa","Europeo","may kaugnayan sa Europa"],"example_tl":"Tinanggap ng museo ang mga bisita mula sa bawat bansang Europeo. (The museum welcomed visitors from every European country.)"}],
+    "kraken": [{"pos":"noun","cefr":"mythology","meaning":"A legendary enormous sea monster, often depicted as an octopus or squid.","example_en":"The sailors told stories of a kraken beneath the waves.","tagalog":["kraken","maalamat na dambuhalang halimaw-dagat"],"example_tl":"Nagkuwento ang mga mandaragat tungkol sa kraken sa ilalim ng mga alon. (The sailors told stories of a kraken beneath the waves.)"}],
+    "misjudge": [{"pos":"verb","cefr":"","meaning":"To form an incorrect opinion or estimate about someone or something.","example_en":"I misjudged how long the hike would take.","tagalog":["magkamali ng paghatol","maling tantiyahin","magkamali ng pagtataya"],"example_tl":"Nagkamali ako ng tantiya kung gaano katagal ang paglalakad. (I misjudged how long the hike would take.)"}]
+  },
+  "synonyms": {
+    "misjudged": ["misjudge"]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "entries": {
+    "groggily": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "In a dazed, sleepy, or confused manner, especially just after waking or being ill.",
+        "example_en": "He sat up groggily and asked what time it was.",
+        "tagalog": [
+          "nang antok at hilo",
+          "nang tuliro",
+          "nang wala sa wisyo"
+        ],
+        "example_tl": "Umupo siya nang antok at hilo at nagtanong kung anong oras na. (He sat up groggily and asked what time it was.)"
+      }
+    ],
+    "hastily": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Quickly and often carelessly, without taking enough time.",
+        "example_en": "She hastily packed her bag before leaving.",
+        "tagalog": [
+          "nang padalus-dalos",
+          "nang nagmamadali",
+          "nang minamadali"
+        ],
+        "example_tl": "Nagmamadali niyang inayos ang kanyang bag bago umalis. (She hastily packed her bag before leaving.)"
+      }
+    ],
+    "instinctive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Done naturally or without conscious thought, rather than being learned or carefully planned.",
+        "example_en": "His instinctive response was to duck when the object flew toward him.",
+        "tagalog": [
+          "likas",
+          "katutubo",
+          "kusang-loob"
+        ],
+        "example_tl": "Likas ang pagtungo niya nang lumipad patungo sa kanya ang bagay. (His instinctive response was to duck when the object flew toward him.)"
+      }
+    ],
+    "mobilize": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To organize people or resources and prepare them for action; to make something move or become active.",
+        "example_en": "The town mobilized volunteers to help after the flood.",
+        "tagalog": [
+          "pakilusin",
+          "tipunin para kumilos",
+          "ihanda"
+        ],
+        "example_tl": "Pinakilos ng bayan ang mga boluntaryo upang tumulong matapos ang baha. (The town mobilized volunteers to help after the flood.)"
+      }
+    ],
+    "mutilate": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To cause severe damage or injury by cutting, removing, or destroying a part.",
+        "example_en": "The vandals mutilated the statue by breaking off its arms.",
+        "tagalog": [
+          "sirain nang malubha",
+          "putulin o alisin ang bahagi",
+          "lapastanganin"
+        ],
+        "example_tl": "Malubhang sinira ng mga bandalo ang rebulto at binali ang mga bisig nito. (The vandals mutilated the statue by breaking off its arms.)"
+      }
+    ],
+    "obsessive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Involving thoughts or behavior that are persistent and difficult to control; excessively preoccupied with something.",
+        "example_en": "His obsessive attention to every detail slowed the work.",
+        "tagalog": [
+          "mapilit",
+          "labis na nahuhumaling",
+          "paulit-ulit at mahirap pigilan"
+        ],
+        "example_tl": "Pinabagal ng labis niyang pagkahumaling sa bawat detalye ang gawain. (His obsessive attention to every detail slowed the work.)"
+      }
+    ],
+    "painkiller": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A medicine that reduces or removes pain.",
+        "example_en": "She took a painkiller for her headache.",
+        "tagalog": [
+          "pampawala ng sakit",
+          "gamot sa pananakit",
+          "analgesiko"
+        ],
+        "example_tl": "Uminom siya ng pampawala ng sakit para sa kanyang ulo. (She took a painkiller for her headache.)"
+      }
+    ],
+    "ping": [
+      {
+        "pos": "verb",
+        "cefr": "informal",
+        "meaning": "To send a brief electronic message or notification; also, to make a short, high-pitched sound.",
+        "example_en": "Ping me when you arrive at the station.",
+        "tagalog": [
+          "padalhan ng maikling mensahe",
+          "magpadala ng abiso",
+          "tumunog nang matinis"
+        ],
+        "example_tl": "Padalhan mo ako ng maikling mensahe pagdating mo sa istasyon. (Ping me when you arrive at the station.)"
+      }
+    ],
+    "porcine": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Relating to pigs or resembling a pig.",
+        "example_en": "The character had a porcine face and a cheerful smile.",
+        "tagalog": [
+          "may kaugnayan sa baboy",
+          "kahawig ng baboy",
+          "pangbaboy"
+        ],
+        "example_tl": "May mukhang kahawig ng baboy at masayang ngiti ang tauhan. (The character had a porcine face and a cheerful smile.)"
+      }
+    ],
+    "reflexively": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Automatically and without conscious thought; in grammar, in a way that refers back to the subject.",
+        "example_en": "He reflexively reached out to catch the falling cup.",
+        "tagalog": [
+          "nang kusa",
+          "nang hindi pinag-iisipan",
+          "pabalik sa simuno"
+        ],
+        "example_tl": "Kusa siyang dumukot upang saluhin ang nahuhulog na tasa. (He reflexively reached out to catch the falling cup.)"
+      }
+    ],
+    "scan": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To look over something quickly or systematically in order to find information; to examine using a scanning device.",
+        "example_en": "She scanned the shelves for the right title.",
+        "tagalog": [
+          "mabilis na suriin",
+          "hanapin sa pamamagitan ng pagtingin",
+          "i-scan"
+        ],
+        "example_tl": "Mabilis niyang sinuri ang mga estante upang hanapin ang tamang pamagat. (She scanned the shelves for the right title.)"
+      }
+    ],
+    "scarier": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "More frightening or causing greater fear than something else.",
+        "example_en": "The empty house seemed scarier after midnight.",
+        "tagalog": [
+          "mas nakakatakot",
+          "mas nakakakilabot",
+          "mas nakapangangamba"
+        ],
+        "example_tl": "Mas nakakatakot ang walang lamang bahay pagkalipas ng hatinggabi. (The empty house seemed scarier after midnight.)"
+      }
+    ],
+    "scariest": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "The most frightening or fear-inducing.",
+        "example_en": "That was the scariest storm I have ever seen.",
+        "tagalog": [
+          "pinakanakakatakot",
+          "pinakanakakakilabot",
+          "pinakanakapangamba"
+        ],
+        "example_tl": "Iyon ang pinakanakakatakot na bagyong nakita ko. (That was the scariest storm I have ever seen.)"
+      }
+    ],
+    "shrug": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To raise and lower the shoulders to show uncertainty, indifference, or lack of knowledge.",
+        "example_en": "He shrugged when asked where the keys were.",
+        "tagalog": [
+          "magkibit-balikat",
+          "itaas at ibaba ang mga balikat",
+          "magpakita ng kawalang-katiyakan"
+        ],
+        "example_tl": "Nagkibit-balikat siya nang tanungin kung nasaan ang mga susi. (He shrugged when asked where the keys were.)"
+      }
+    ],
+    "supposedly": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "According to what is claimed or believed, though the truth may be uncertain.",
+        "example_en": "The package supposedly arrived yesterday.",
+        "tagalog": [
+          "diumano",
+          "ayon umano sa sabi",
+          "sinasabing"
+        ],
+        "example_tl": "Diumano'y dumating kahapon ang pakete. (The package supposedly arrived yesterday.)"
+      }
+    ],
+    "thankful": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Feeling or expressing gratitude for something received or done.",
+        "example_en": "I am thankful that everyone got home safely.",
+        "tagalog": [
+          "nagpapasalamat",
+          "mapagpasalamat",
+          "taos-pusong nagpapasalamat"
+        ],
+        "example_tl": "Nagpapasalamat ako na ligtas na nakauwi ang lahat. (I am thankful that everyone got home safely.)"
+      }
+    ],
+    "throughout": [
+      {
+        "pos": "preposition",
+        "cefr": "",
+        "meaning": "In every part of a place or thing; during the whole period of time.",
+        "example_en": "It rained throughout the night.",
+        "tagalog": [
+          "sa buong",
+          "sa kabuuan ng",
+          "sa lahat ng bahagi"
+        ],
+        "example_tl": "Umulan sa buong magdamag. (It rained throughout the night.)"
+      }
+    ],
+    "unbelievably": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "To an extraordinary degree, or in a way that is difficult to believe.",
+        "example_en": "The mountain view was unbelievably beautiful.",
+        "tagalog": [
+          "hindi kapani-paniwalang",
+          "lubhang",
+          "di-kapani-paniwala"
+        ],
+        "example_tl": "Hindi kapani-paniwalang ganda ng tanawin sa bundok. (The mountain view was unbelievably beautiful.)"
+      }
+    ],
+    "windcutter": [
+      {
+        "pos": "noun",
+        "cefr": "fantasy",
+        "meaning": "A fictional blade or weapon that cuts through or is associated with wind.",
+        "example_en": "The warrior drew his windcutter before the duel.",
+        "tagalog": [
+          "sandatang pamputol-hangin",
+          "espada ng hangin",
+          "windcutter"
+        ],
+        "example_tl": "Bumunot ng sandatang pamputol-hangin ang mandirigma bago ang tunggalian. (The warrior drew his windcutter before the duel.)"
+      }
+    ],
+    "wits": [
+      {
+        "pos": "noun plural",
+        "cefr": "",
+        "meaning": "The ability to think quickly and use good judgment, especially in a difficult situation; mental sharpness.",
+        "example_en": "She kept her wits about her during the emergency.",
+        "tagalog": [
+          "talas ng isip",
+          "talino",
+          "mahusay na paghatol"
+        ],
+        "example_tl": "Napanatili niya ang talas ng isip sa gitna ng kagipitan. (She kept her wits about her during the emergency.)"
+      }
+    ]
+  },
+  "synonyms": {
+    "fended": [
+      "fend"
+    ],
+    "fixated": [
+      "fixate"
+    ],
+    "hated": [
+      "hate"
+    ],
+    "mutilated": [
+      "mutilate"
+    ],
+    "needlessly": [
+      "needless"
+    ],
+    "painkillers": [
+      "painkiller"
+    ],
+    "pinged": [
+      "ping"
+    ],
+    "pings": [
+      "ping"
+    ],
+    "scanning": [
+      "scan"
+    ],
+    "scaring": [
+      "scare"
+    ],
+    "sturdily": [
+      "sturdy"
+    ],
+    "unsteadily": [
+      "unsteady"
+    ],
+    "windcutters": [
+      "windcutter"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "entries": {
+    "chuck": [
+      {
+        "pos": "verb",
+        "cefr": "informal",
+        "meaning": "To throw something carelessly or forcefully; to discard or get rid of something.",
+        "example_en": "He chucked the empty box into the recycling bin.",
+        "tagalog": [
+          "ihagis",
+          "itapon",
+          "iwaksi"
+        ],
+        "example_tl": "Ipinukol niya ang walang lamang kahon sa basurahan para sa pagreresiklo. (He chucked the empty box into the recycling bin.)"
+      }
+    ]
+  },
+  "synonyms": {
+    "analyzed": [
+      "analyze"
+    ],
+    "biting": [
+      "bite"
+    ],
+    "butted": [
+      "butt"
+    ],
+    "called": [
+      "call"
+    ],
+    "cared": [
+      "care"
+    ],
+    "cares": [
+      "care"
+    ],
+    "chucked": [
+      "chuck"
+    ],
+    "comfortably": [
+      "comfortable"
+    ],
+    "faded": [
+      "fade"
+    ],
+    "goodbyes": [
+      "goodbye"
+    ],
+    "hoped": [
+      "hope"
+    ],
+    "robes": [
+      "robe"
+    ],
+    "shining": [
+      "shine"
+    ],
+    "these": [
+      "this"
+    ],
+    "those": [
+      "that"
+    ]
+  }
+}
