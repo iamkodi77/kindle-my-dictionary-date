@@ -6432,6 +6432,1967 @@
         ],
         "example_tl": "Maaaring makaapekto ang tulog sa kakayahang mag-isip kinabukasan."
       }
+    ],
+    "abnormality": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A condition or quality that differs from what is usual or normal.",
+        "example_en": "The scan showed no abnormality.",
+        "tagalog": [
+          "pagkakaiba sa karaniwan",
+          "abnormalidad"
+        ],
+        "example_tl": "Walang nakitang abnormalidad sa pagsusuri."
+      }
+    ],
+    "absentmindedly": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "In a distracted way, without paying attention to what one is doing.",
+        "example_en": "She absentmindedly put the keys in the refrigerator.",
+        "tagalog": [
+          "nang wala sa isip",
+          "nang hindi nakapagtutuon ng pansin"
+        ],
+        "example_tl": "Nang wala sa isip, inilagay niya sa refrigerator ang mga susi."
+      }
+    ],
+    "ascetic": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who practices strict self-discipline and avoids physical comforts, often for religious reasons; also, relating to such a practice.",
+        "example_en": "The ascetic lived with few possessions.",
+        "tagalog": [
+          "asetiko",
+          "taong umiiwas sa luho at nagsasagawa ng mahigpit na disiplina sa sarili"
+        ],
+        "example_tl": "Kaunti lamang ang ari-arian ng asetiko."
+      }
+    ],
+    "befall": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To happen to someone, especially something unpleasant or unexpected.",
+        "example_en": "No one knew what misfortune might befall the travelers.",
+        "tagalog": [
+          "mangyari sa isang tao",
+          "sapitin"
+        ],
+        "example_tl": "Walang nakaaalam kung anong kasawian ang maaaring sapitin ng mga manlalakbay."
+      }
+    ],
+    "befit": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To be suitable or appropriate for someone or something.",
+        "example_en": "A calm response would befit the seriousness of the moment.",
+        "tagalog": [
+          "bumagay",
+          "maging angkop"
+        ],
+        "example_tl": "Babagay sa bigat ng sandali ang isang mahinahong tugon."
+      }
+    ],
+    "belligerent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Hostile and ready to argue or fight; relating to a state of war.",
+        "example_en": "His belligerent tone turned a small disagreement into an argument.",
+        "tagalog": [
+          "palaban",
+          "mapanlaban",
+          "palihim na naghahanap ng away"
+        ],
+        "example_tl": "Dahil sa palaban niyang tono, nauwi sa pagtatalo ang maliit na hindi pagkakasundo."
+      }
+    ],
+    "bide": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To wait patiently, usually in the phrase bide one's time.",
+        "example_en": "She decided to bide her time before asking for a promotion.",
+        "tagalog": [
+          "maghintay nang matiyaga",
+          "magpalipas ng panahon"
+        ],
+        "example_tl": "Nagpasya siyang maghintay muna nang matiyaga bago humingi ng promosyon."
+      }
+    ],
+    "blanch": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To become pale, especially from fear or shock; in cooking, to briefly boil food and then cool it quickly.",
+        "example_en": "The frightening news made him blanch.",
+        "tagalog": [
+          "mamuti sa takot o gulat",
+          "pakuluan nang bahagya"
+        ],
+        "example_tl": "Namuti siya nang marinig ang nakatatakot na balita."
+      }
+    ],
+    "bolster": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To support, strengthen, or improve something.",
+        "example_en": "The new evidence helped bolster her argument.",
+        "tagalog": [
+          "suportahan",
+          "patatagin",
+          "palakasin"
+        ],
+        "example_tl": "Nakatulong ang bagong ebidensiya upang patatagin ang kanyang pangangatwiran."
+      }
+    ],
+    "boorish": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Rude, insensitive, or lacking good manners.",
+        "example_en": "His boorish behavior offended the guests.",
+        "tagalog": [
+          "bastos",
+          "walang modo",
+          "walang pakundangan"
+        ],
+        "example_tl": "Nainsulto ang mga bisita sa bastos niyang asal."
+      }
+    ],
+    "brutish": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Cruel, violent, or lacking ordinary human sensitivity.",
+        "example_en": "The story describes a brutish ruler who terrorized the village.",
+        "tagalog": [
+          "mabangis",
+          "malupit",
+          "marahas"
+        ],
+        "example_tl": "Inilalarawan ng kuwento ang isang malupit na pinunong nanakot sa nayon."
+      }
+    ],
+    "bureaucrat": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An official who works in an administrative system, especially one governed by many rules and procedures.",
+        "example_en": "A bureaucrat helped the family complete the application.",
+        "tagalog": [
+          "kawani ng burukrasya",
+          "opisyal na tagapangasiwa"
+        ],
+        "example_tl": "Tinulungan ng isang kawani ng burukrasya ang pamilya na kumpletuhin ang aplikasyon."
+      }
+    ],
+    "cascade": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To fall or flow down in a series of stages; a large or rapid flow of something.",
+        "example_en": "Water cascaded over the rocks after the storm.",
+        "tagalog": [
+          "bumuhos nang sunod-sunod",
+          "talon o agos na pababa"
+        ],
+        "example_tl": "Bumuhos ang tubig sa ibabaw ng mga bato matapos ang bagyo."
+      }
+    ],
+    "catalyst": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person or thing that causes or speeds up change; in chemistry, a substance that increases a reaction rate without being consumed.",
+        "example_en": "The conversation became a catalyst for change in the team.",
+        "tagalog": [
+          "tagapagpasimula ng pagbabago",
+          "katalista"
+        ],
+        "example_tl": "Naging tagapagpasimula ng pagbabago sa pangkat ang pag-uusap."
+      }
+    ],
+    "circa": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Approximately, especially when giving an uncertain date.",
+        "example_en": "The building was constructed circa 1900.",
+        "tagalog": [
+          "humigit-kumulang",
+          "bandang"
+        ],
+        "example_tl": "Itinayo ang gusali bandang taong 1900."
+      }
+    ],
+    "clairvoyance": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An alleged ability to know about events or information beyond normal perception.",
+        "example_en": "The novel's fortune-teller claimed to have clairvoyance.",
+        "tagalog": [
+          "di-umano'y kakayahang makaalam ng mga bagay na hindi nakikita o naririnig"
+        ],
+        "example_tl": "Sinabi ng manghuhula sa nobela na taglay niya ang di-umano'y kakayahang makaalam ng mga bagay na lampas sa karaniwang pandama."
+      }
+    ],
+    "competency": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The ability, knowledge, or skill needed to do something successfully.",
+        "example_en": "Clear writing is an important competency for the role.",
+        "tagalog": [
+          "kakayahan",
+          "kasanayan",
+          "kahusayan"
+        ],
+        "example_tl": "Mahalagang kasanayan sa tungkuling iyon ang malinaw na pagsusulat."
+      }
+    ],
+    "concoction": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A mixture made by combining various ingredients or elements, often in an unusual way.",
+        "example_en": "He prepared a warm concoction of ginger, honey, and lemon.",
+        "tagalog": [
+          "pinaghalong sangkap",
+          "timpla"
+        ],
+        "example_tl": "Naghanda siya ng mainit na timplang luya, pulot, at lemon."
+      }
+    ],
+    "corporeal": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having a physical body; material rather than spiritual or imaginary.",
+        "example_en": "The story contrasts corporeal needs with spiritual hopes.",
+        "tagalog": [
+          "may katawang pisikal",
+          "materyal"
+        ],
+        "example_tl": "Ikinukumpara ng kuwento ang mga pangangailangang pisikal sa mga pag-asang espirituwal."
+      }
+    ],
+    "craven": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely cowardly; lacking courage.",
+        "example_en": "The captain refused to make a craven retreat.",
+        "tagalog": [
+          "duwag",
+          "walang tapang"
+        ],
+        "example_tl": "Tumanggi ang kapitan na umatras dahil sa kaduwagan."
+      }
+    ],
+    "culmination": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The highest point or final result of a process or series of events.",
+        "example_en": "The award was the culmination of years of careful work.",
+        "tagalog": [
+          "rurok",
+          "pinakahuling kinalabasan"
+        ],
+        "example_tl": "Rurok ng mga taon ng maingat na paggawa ang parangal."
+      }
+    ],
+    "dastardly": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Wicked or cowardly, especially in a sneaky or treacherous way.",
+        "example_en": "The hero uncovered a dastardly plan to steal the medicine.",
+        "tagalog": [
+          "kasuklam-suklam",
+          "duwag at tuso"
+        ],
+        "example_tl": "Nabisto ng bayani ang kasuklam-suklam na planong nakawin ang gamot."
+      }
+    ],
+    "daunting": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Seeming difficult, worrying, or intimidating to deal with.",
+        "example_en": "The long reading list looked daunting at first.",
+        "tagalog": [
+          "nakapanghihina ng loob",
+          "nakatatakot harapin"
+        ],
+        "example_tl": "Sa una, nakapanghihina ng loob tingnan ang mahabang talaan ng babasahin."
+      }
+    ],
+    "depletion": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The reduction or exhaustion of a supply, resource, or substance.",
+        "example_en": "The drought caused a serious depletion of the reservoir.",
+        "tagalog": [
+          "pagkaubos",
+          "pagkaunti ng suplay"
+        ],
+        "example_tl": "Nagdulot ang tagtuyot ng matinding pagkaubos ng tubig sa imbakan."
+      }
+    ],
+    "dichotomy": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A division between two things treated as completely different or opposite.",
+        "example_en": "The speaker questioned the dichotomy between work and creativity.",
+        "tagalog": [
+          "paghahating dalawahan",
+          "matinding pagkakaiba"
+        ],
+        "example_tl": "Kinuwestiyon ng tagapagsalita ang paghahati sa trabaho at pagkamalikhain na para bang magkasalungat ang mga ito."
+      }
+    ],
+    "draconian": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely harsh or severe, especially about laws, rules, or punishments.",
+        "example_en": "The school replaced its draconian rules with fairer policies.",
+        "tagalog": [
+          "napakahigpit",
+          "napakalupit"
+        ],
+        "example_tl": "Pinalitan ng paaralan ng mas makatarungang mga patakaran ang napakahigpit nitong mga tuntunin."
+      }
+    ],
+    "dumbfounded": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "So surprised or shocked that one cannot respond immediately.",
+        "example_en": "I was dumbfounded when the quiet student won the contest.",
+        "tagalog": [
+          "natigilan sa gulat",
+          "hindi makapaniwala"
+        ],
+        "example_tl": "Natigilan ako sa gulat nang manalo sa paligsahan ang tahimik na mag-aaral."
+      }
+    ],
+    "echelon": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A level or rank in an organization, profession, or system.",
+        "example_en": "She rose through the lower echelons of the company.",
+        "tagalog": [
+          "antas",
+          "ranggo",
+          "baitang sa isang organisasyon"
+        ],
+        "example_tl": "Umakyat siya mula sa mabababang antas ng kompanya."
+      }
+    ],
+    "ecstatic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely happy, excited, or delighted.",
+        "example_en": "The children were ecstatic when the trip was announced.",
+        "tagalog": [
+          "tuwang-tuwa",
+          "labis na nasisiyahan"
+        ],
+        "example_tl": "Tuwang-tuwa ang mga bata nang ipahayag ang paglalakbay."
+      }
+    ],
+    "egotistical": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Excessively focused on oneself and one's own importance.",
+        "example_en": "His egotistical remarks made the meeting uncomfortable.",
+        "tagalog": [
+          "mayabang",
+          "labis na mataas ang tingin sa sarili"
+        ],
+        "example_tl": "Naging hindi komportable ang pulong dahil sa mga mayabang niyang pahayag."
+      }
+    ],
+    "elated": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Very happy and excited, especially because of success or good news.",
+        "example_en": "She felt elated after completing the difficult course.",
+        "tagalog": [
+          "tuwang-tuwa",
+          "nag-uumapaw sa galak"
+        ],
+        "example_tl": "Nag-uumapaw sa galak ang damdamin niya matapos matapos ang mahirap na kurso."
+      }
+    ],
+    "enrage": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To make someone extremely angry.",
+        "example_en": "The unfair accusation enraged the entire team.",
+        "tagalog": [
+          "lubhang magalit",
+          "magpagalit nang husto"
+        ],
+        "example_tl": "Nagpagalit nang husto sa buong pangkat ang di-makatarungang paratang."
+      }
+    ],
+    "exertion": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The use of physical or mental effort.",
+        "example_en": "After several hours of exertion, the hikers stopped to rest.",
+        "tagalog": [
+          "paggamit ng lakas o pagsisikap",
+          "pagpupunyagi"
+        ],
+        "example_tl": "Huminto muna upang magpahinga ang mga naglalakad matapos ang ilang oras ng pagpupunyagi."
+      }
+    ],
+    "extravagance": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The habit or quality of spending or using more than is necessary; something costly or excessive.",
+        "example_en": "They avoided extravagance while saving for a home.",
+        "tagalog": [
+          "pagiging magastos",
+          "karangyaan"
+        ],
+        "example_tl": "Iniwasan nila ang pagiging magastos habang nag-iipon para sa bahay."
+      }
+    ],
+    "feud": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A long and bitter disagreement or hostility between people, families, or groups.",
+        "example_en": "The two families ended their feud after many years.",
+        "tagalog": [
+          "matagal at matinding alitan"
+        ],
+        "example_tl": "Tinapos ng dalawang pamilya ang matagal nilang alitan."
+      }
+    ],
+    "fiendish": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Cruel or wicked; extremely difficult or clever in a troublesome way.",
+        "example_en": "The puzzle had a fiendish twist near the end.",
+        "tagalog": [
+          "malupit",
+          "napakahirap at tuso"
+        ],
+        "example_tl": "May napakahirap at tusong liko ang palaisipan sa bandang huli."
+      }
+    ],
+    "finesse": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Skill and delicate control in handling a situation or performing a task.",
+        "example_en": "She handled the disagreement with patience and finesse.",
+        "tagalog": [
+          "kahusayan at pino o maingat na paghawak"
+        ],
+        "example_tl": "Hinarap niya nang may tiyaga at kahusayan ang hindi pagkakasundo."
+      }
+    ],
+    "flabbergasted": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely surprised or astonished.",
+        "example_en": "We were flabbergasted by the unexpected announcement.",
+        "tagalog": [
+          "lubhang nagulat",
+          "natulala sa pagkabigla"
+        ],
+        "example_tl": "Natulala kami sa pagkabigla sa di-inaasahang anunsiyo."
+      }
+    ],
+    "flitting": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Moving quickly and lightly from one place or thing to another.",
+        "example_en": "A small bird was flitting between the branches.",
+        "tagalog": [
+          "palipat-lipat nang mabilis at magaan"
+        ],
+        "example_tl": "Mabilis at magaan na palipat-lipat ang isang maliit na ibon sa mga sanga."
+      }
+    ],
+    "fluctuation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A change that repeatedly rises and falls in amount, level, or value.",
+        "example_en": "Daily fluctuation in energy is normal for many people.",
+        "tagalog": [
+          "pagbabago-bago",
+          "pagtaas at pagbaba"
+        ],
+        "example_tl": "Karaniwan sa maraming tao ang pagbabago-bago ng sigla sa maghapon."
+      }
+    ],
+    "forage": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To search for food or supplies, especially in the wild; the act of doing so.",
+        "example_en": "The birds forage for seeds in the field.",
+        "tagalog": [
+          "maghanap ng pagkain",
+          "paghahanap ng makakain"
+        ],
+        "example_tl": "Naghahanap ng mga buto sa bukid ang mga ibon."
+      }
+    ],
+    "frugality": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The habit of using money and resources carefully and avoiding waste.",
+        "example_en": "Frugality helped them save enough for an emergency fund.",
+        "tagalog": [
+          "matipid na pamumuhay",
+          "pagtitipid"
+        ],
+        "example_tl": "Nakatulong ang pagtitipid upang makaipon sila para sa pondong pang-emerhensiya."
+      }
+    ],
+    "frumpy": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Untidy or unattractive in appearance, especially because of old-fashioned or ill-fitting clothes.",
+        "example_en": "He replaced his frumpy jacket with a simple, well-fitted one.",
+        "tagalog": [
+          "gusgusin o makaluma ang itsura"
+        ],
+        "example_tl": "Pinalitan niya ng simple at maayos ang sukat na dyaket ang luma at gusgusin niyang dyaket."
+      }
+    ],
+    "glower": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To stare at someone angrily or resentfully.",
+        "example_en": "The customer began to glower when the service was delayed.",
+        "tagalog": [
+          "sumimangot at tumitig nang galit"
+        ],
+        "example_tl": "Sumimangot at tumitig nang galit ang kostumer nang maantala ang serbisyo."
+      }
+    ],
+    "havoc": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Widespread damage, confusion, or disorder.",
+        "example_en": "The sudden outage caused havoc across the office.",
+        "tagalog": [
+          "matinding pinsala o kaguluhan"
+        ],
+        "example_tl": "Nagdulot ng matinding kaguluhan sa buong opisina ang biglaang pagkawala ng kuryente."
+      }
+    ],
+    "haze": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A thin layer of smoke, dust, or moisture in the air that makes it difficult to see; a state of confusion.",
+        "example_en": "A light haze covered the hills at sunrise.",
+        "tagalog": [
+          "manipis na ulap ng usok o alikabok",
+          "kalituhan"
+        ],
+        "example_tl": "Balot ng manipis na ulap ang mga burol pagsikat ng araw."
+      }
+    ],
+    "holistic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Considering a whole system or person rather than only separate parts.",
+        "example_en": "The clinic takes a holistic approach to health.",
+        "tagalog": [
+          "holistiko",
+          "tumitingin sa kabuuan"
+        ],
+        "example_tl": "Holistiko ang paraan ng klinika sa pangangalaga ng kalusugan."
+      }
+    ],
+    "idyllic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely peaceful, pleasant, and beautiful, often in a simple or rural way.",
+        "example_en": "They spent an idyllic afternoon beside the lake.",
+        "tagalog": [
+          "payapa at napakaganda",
+          "parang nasa isang perpektong tanawin"
+        ],
+        "example_tl": "Nagpalipas sila ng payapa at napakagandang hapon sa tabi ng lawa."
+      }
+    ],
+    "inanimate": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Not alive; lacking life or movement of its own.",
+        "example_en": "The sculpture looked almost human, though it was inanimate.",
+        "tagalog": [
+          "walang buhay",
+          "di-buhay"
+        ],
+        "example_tl": "Halos mukha itong tao, ngunit walang buhay ang eskultura."
+      }
+    ],
+    "inbuilt": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Existing as a natural or permanent part of something; built in.",
+        "example_en": "The device has an inbuilt safety feature.",
+        "tagalog": [
+          "likas na bahagi",
+          "nakapaloob na"
+        ],
+        "example_tl": "May nakapaloob na panseguridad na katangian ang aparato."
+      }
+    ],
+    "incognito": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "With one's identity concealed, especially while traveling or appearing in public.",
+        "example_en": "The actor traveled incognito to avoid attention.",
+        "tagalog": [
+          "nang hindi nagpapakilala",
+          "lihim ang pagkakakilanlan"
+        ],
+        "example_tl": "Naglakbay ang aktor nang hindi nagpapakilala upang maiwasan ang pansin."
+      }
+    ],
+    "ineptitude": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Lack of skill or ability to do something well.",
+        "example_en": "The report revealed serious ineptitude in planning.",
+        "tagalog": [
+          "kawalan ng kakayahan o kahusayan"
+        ],
+        "example_tl": "Ipinakita ng ulat ang matinding kawalan ng kahusayan sa pagpaplano."
+      }
+    ],
+    "infamy": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The state of being well known for a shameful or evil act.",
+        "example_en": "The scandal brought the official lasting infamy.",
+        "tagalog": [
+          "kasuklam-suklam na katanyagan",
+          "kahiya-hiyang reputasyon"
+        ],
+        "example_tl": "Nagdulot ng pangmatagalang kahiya-hiyang reputasyon sa opisyal ang iskandalo."
+      }
+    ],
+    "infatuate": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To cause someone to develop an intense but often short-lived admiration or attraction.",
+        "example_en": "The glamorous lifestyle seemed to infatuate him.",
+        "tagalog": [
+          "paghumalingin",
+          "maging sanhi ng matinding pagkabighani"
+        ],
+        "example_tl": "Tila pinaghumaling siya ng marangyang pamumuhay."
+      }
+    ],
+    "infuriatingly": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "In a way that causes intense annoyance or anger.",
+        "example_en": "The instructions were infuriatingly vague.",
+        "tagalog": [
+          "nakakagalit na paraan",
+          "lubhang nakakainis"
+        ],
+        "example_tl": "Nakakagalit na malabo ang mga tagubilin."
+      }
+    ],
+    "inherently": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "As a natural, essential, or inseparable part of something.",
+        "example_en": "The task is not inherently difficult, but it requires patience.",
+        "tagalog": [
+          "likas na",
+          "likas na bahagi ng isang bagay"
+        ],
+        "example_tl": "Hindi likas na mahirap ang gawain, ngunit nangangailangan ito ng tiyaga."
+      }
+    ],
+    "insidious": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Developing gradually and subtly in a harmful way, often without being noticed.",
+        "example_en": "The insidious effects of stress accumulated over time.",
+        "tagalog": [
+          "palihim at unti-unting nakapipinsala"
+        ],
+        "example_tl": "Unti-unting naipon sa paglipas ng panahon ang palihim na masamang epekto ng stress."
+      }
+    ],
+    "invariably": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "Always or almost always; without exception.",
+        "example_en": "She invariably checks her notes before a meeting.",
+        "tagalog": [
+          "palagi",
+          "walang palya"
+        ],
+        "example_tl": "Palagi niyang sinusuri ang kanyang mga tala bago ang pulong."
+      }
+    ],
+    "irk": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To annoy or irritate someone.",
+        "example_en": "It began to irk him when people interrupted every explanation.",
+        "tagalog": [
+          "inis-inisin",
+          "mang-inis"
+        ],
+        "example_tl": "Nainis siya nang paulit-ulit na putulin ng mga tao ang bawat paliwanag niya."
+      }
+    ],
+    "ironic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Involving a contrast between what is expected and what actually happens or is meant.",
+        "example_en": "It was ironic that the fire station lost power during the storm.",
+        "tagalog": [
+          "mapagbalintuna",
+          "kabaligtaran ng inaasahan"
+        ],
+        "example_tl": "Mapagbalintuna na nawalan ng kuryente ang istasyon ng bumbero habang may bagyo."
+      }
+    ],
+    "irreversible": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Impossible or very difficult to change back to an earlier condition.",
+        "example_en": "The chemical reaction is irreversible.",
+        "tagalog": [
+          "hindi na maibabalik sa dating kalagayan"
+        ],
+        "example_tl": "Hindi na maibabalik sa dating kalagayan ang reaksiyong kemikal."
+      }
+    ],
+    "aesthetics": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The study or appreciation of beauty, art, and principles of artistic taste.",
+        "example_en": "The course introduces students to the aesthetics of modern design.",
+        "tagalog": [
+          "estetika",
+          "pag-aaral at pagpapahalaga sa kagandahan at sining"
+        ],
+        "example_tl": "Ipinakikilala ng kurso sa mga mag-aaral ang estetika ng makabagong disenyo."
+      }
+    ],
+    "grail": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Something eagerly sought as a major goal or achievement, by comparison with the Holy Grail of legend.",
+        "example_en": "For the researchers, a reliable cure remains the grail of the project.",
+        "tagalog": [
+          "pinakahahangad na layunin",
+          "pinakamimithing tagumpay"
+        ],
+        "example_tl": "Para sa mga mananaliksik, nananatiling pinakamimithing tagumpay ng proyekto ang maaasahang lunas."
+      }
+    ],
+    "juxtapose": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To place two or more things close together so that their differences or similarities can be compared.",
+        "example_en": "The photographer juxtaposed old and new buildings in one frame.",
+        "tagalog": [
+          "pagtambalin upang maikumpara",
+          "ipagtabi"
+        ],
+        "example_tl": "Pinagtabi ng potograpo sa iisang kuha ang luma at bagong mga gusali."
+      }
+    ],
+    "laud": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To praise someone or something highly.",
+        "example_en": "The community gathered to laud the volunteers.",
+        "tagalog": [
+          "purihin nang lubos",
+          "luwalhatiin"
+        ],
+        "example_tl": "Nagtipon ang komunidad upang lubos na purihin ang mga boluntaryo."
+      }
+    ],
+    "lethargic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Lacking energy or enthusiasm; unusually tired or sluggish.",
+        "example_en": "After the long trip, everyone felt lethargic.",
+        "tagalog": [
+          "matamlay",
+          "matamlay ang katawan at isip"
+        ],
+        "example_tl": "Matamlay ang lahat matapos ang mahabang biyahe."
+      }
+    ],
+    "leverage": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The use of an advantage or influence to achieve a result; in finance, the use of borrowed money to increase potential returns.",
+        "example_en": "She used her experience as leverage in the salary discussion.",
+        "tagalog": [
+          "pakinabangan bilang bentahe",
+          "impluwensiya"
+        ],
+        "example_tl": "Ginamit niya bilang bentahe ang kanyang karanasan sa pag-uusap tungkol sa sahod."
+      }
+    ],
+    "lilting": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having a light, lively, rhythmic rise and fall in sound or movement.",
+        "example_en": "A lilting melody drifted from the open window.",
+        "tagalog": [
+          "may magaan at indayog na himig"
+        ],
+        "example_tl": "Mula sa bukas na bintana ay umalingawngaw ang himig na magaan at may indayog."
+      }
+    ],
+    "listless": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Lacking energy, interest, or enthusiasm.",
+        "example_en": "The heat left the team listless by noon.",
+        "tagalog": [
+          "matamlay",
+          "walang sigla o gana"
+        ],
+        "example_tl": "Naging matamlay ang pangkat pagsapit ng tanghali dahil sa init."
+      }
+    ],
+    "lucid": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Clear and easy to understand; mentally alert and coherent.",
+        "example_en": "The lecturer gave a lucid explanation of the process.",
+        "tagalog": [
+          "malinaw at madaling maunawaan",
+          "matino ang pag-iisip"
+        ],
+        "example_tl": "Nagbigay ang tagapagsalita ng malinaw at madaling maunawaang paliwanag sa proseso."
+      }
+    ],
+    "lucrative": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Producing a large amount of money or profit.",
+        "example_en": "They turned the small workshop into a lucrative business.",
+        "tagalog": [
+          "malaki ang kinikita",
+          "kapaki-pakinabang"
+        ],
+        "example_tl": "Ginawa nilang negosyong malaki ang kinikita ang maliit na pagawaan."
+      }
+    ],
+    "magnanimous": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Generous and forgiving, especially toward a rival or someone who has acted unfairly.",
+        "example_en": "The winner was magnanimous toward her defeated opponent.",
+        "tagalog": [
+          "mapagbigay at mapagpatawad",
+          "marangal ang loob"
+        ],
+        "example_tl": "Mapagbigay ang loob ng nanalo sa kalaban niyang natalo."
+      }
+    ],
+    "malign": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To speak harmful untruths about someone; also, evil or harmful in nature.",
+        "example_en": "She refused to malign her former colleague.",
+        "tagalog": [
+          "siraan",
+          "magsalita nang masama tungkol sa isang tao",
+          "mapaminsala"
+        ],
+        "example_tl": "Tumanggi siyang siraan ang dati niyang kasamahan."
+      }
+    ],
+    "mettle": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person's courage, strength, and ability to deal with difficulty.",
+        "example_en": "The difficult assignment tested the students' mettle.",
+        "tagalog": [
+          "tapang at tibay ng loob"
+        ],
+        "example_tl": "Sinubok ng mahirap na takdang-aralin ang tapang at tibay ng loob ng mga mag-aaral."
+      }
+    ],
+    "misconception": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A belief or idea that is incorrect because it is based on misunderstanding.",
+        "example_en": "The teacher corrected the misconception that all deserts are hot.",
+        "tagalog": [
+          "maling akala",
+          "maling pagkaunawa"
+        ],
+        "example_tl": "Itinuwid ng guro ang maling akalang mainit ang lahat ng disyerto."
+      }
+    ],
+    "miscreant": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who behaves badly or commits wrongdoing; a villain or wrongdoer.",
+        "example_en": "The guards caught the miscreant trying to break into the store.",
+        "tagalog": [
+          "salbaheng tao",
+          "salarin"
+        ],
+        "example_tl": "Nahuli ng mga guwardiya ang salaring nagtangkang pumasok sa tindahan."
+      }
+    ],
+    "munificent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "More generous than is usual or expected, especially in giving money or gifts.",
+        "example_en": "A munificent donor funded the library's new reading room.",
+        "tagalog": [
+          "lubhang mapagbigay",
+          "napakalaking pagkakaloob"
+        ],
+        "example_tl": "Pinondohan ng isang lubhang mapagbigay na donor ang bagong silid-babasahan ng aklatan."
+      }
+    ],
+    "naive": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Lacking experience or judgment, often showing too much trust or simplicity.",
+        "example_en": "It was naive to believe that the offer had no conditions.",
+        "tagalog": [
+          "walang muwang",
+          "kulang sa karanasan"
+        ],
+        "example_tl": "Walang muwang ang maniwalang walang kondisyon ang alok."
+      }
+    ],
+    "nemesis": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A long-standing rival or source of a person's repeated defeat; in mythology, a force that punishes wrongdoing.",
+        "example_en": "The chess champion finally defeated her longtime nemesis.",
+        "tagalog": [
+          "pangmatagalang karibal",
+          "paulit-ulit na sanhi ng pagkatalo"
+        ],
+        "example_tl": "Sa wakas ay natalo ng kampeon sa chess ang dati na niyang karibal."
+      }
+    ],
+    "nocturnal": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Active mainly at night.",
+        "example_en": "Owls are nocturnal birds.",
+        "tagalog": [
+          "aktibo sa gabi",
+          "panggabi"
+        ],
+        "example_tl": "Mga ibong aktibo sa gabi ang mga kuwago."
+      }
+    ],
+    "nonsensical": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having no sensible meaning or reason; absurd.",
+        "example_en": "The claim sounded nonsensical without any supporting evidence.",
+        "tagalog": [
+          "walang katuturan",
+          "katawa-tawa"
+        ],
+        "example_tl": "Walang katuturan ang pahayag dahil wala itong sumusuportang ebidensiya."
+      }
+    ],
+    "obedience": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The act or quality of following rules, orders, or instructions.",
+        "example_en": "The dog learned obedience through patient training.",
+        "tagalog": [
+          "pagsunod",
+          "pagiging masunurin"
+        ],
+        "example_tl": "Natutuhan ng aso ang pagsunod sa pamamagitan ng matiyagang pagsasanay."
+      }
+    ],
+    "occlude": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To block, close, or obstruct an opening or passage.",
+        "example_en": "A small clot can occlude a blood vessel.",
+        "tagalog": [
+          "harangan",
+          "barahan"
+        ],
+        "example_tl": "Maaaring humarang sa daluyan ng dugo ang isang maliit na namuong dugo."
+      }
+    ],
+    "oddball": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person or thing that is unusual or different from what is expected; an eccentric person.",
+        "example_en": "The oddball invention turned out to be surprisingly useful.",
+        "tagalog": [
+          "kakaibang tao o bagay",
+          "di-pangkaraniwan"
+        ],
+        "example_tl": "Nakagulat na naging kapaki-pakinabang ang kakaibang imbensiyon."
+      }
+    ],
+    "omniscient": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Knowing everything; having unlimited knowledge.",
+        "example_en": "The novel uses an omniscient narrator who knows every character's thoughts.",
+        "tagalog": [
+          "nakaaalam ng lahat",
+          "may ganap na kaalaman"
+        ],
+        "example_tl": "Gumagamit ang nobela ng tagapagsalaysay na nakaaalam ng iniisip ng bawat tauhan."
+      }
+    ],
+    "optimal": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Best or most favorable for a particular purpose or condition.",
+        "example_en": "The plants grow best under optimal light and temperature.",
+        "tagalog": [
+          "pinakamainam",
+          "pinakamabuti para sa isang layunin"
+        ],
+        "example_tl": "Pinakamainam ang paglaki ng mga halaman sa angkop na liwanag at temperatura."
+      }
+    ],
+    "optimum": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "The most favorable level, amount, or condition for achieving a result.",
+        "example_en": "The guide recommends the optimum amount of water for each plant.",
+        "tagalog": [
+          "pinakamainam na antas o dami"
+        ],
+        "example_tl": "Inirerekomenda ng gabay ang pinakamainam na dami ng tubig para sa bawat halaman."
+      }
+    ],
+    "ostentatious": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Designed to attract attention by being showy, extravagant, or excessive.",
+        "example_en": "The ostentatious display of wealth made the guests uncomfortable.",
+        "tagalog": [
+          "magarbo at mapagpasikat",
+          "labis na marangya"
+        ],
+        "example_tl": "Hindi naging komportable ang mga bisita sa magarbo at mapagpasikat na pagpapakita ng yaman."
+      }
+    ],
+    "outlier": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person or thing that differs greatly from the rest of a group; in statistics, an observation far from other values.",
+        "example_en": "One unusually high score was an outlier in the data.",
+        "tagalog": [
+          "naiibang kasapi o datos",
+          "halagang malayo sa karamihan"
+        ],
+        "example_tl": "Isang halagang naiiba sa datos ang pambihirang taas na iskor."
+      }
+    ],
+    "parsimonious": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Unwilling to spend or use resources; extremely stingy or frugal.",
+        "example_en": "The parsimonious manager refused to replace the broken chairs.",
+        "tagalog": [
+          "kuripot",
+          "labis na matipid"
+        ],
+        "example_tl": "Tumanggi ang kuripot na tagapamahala na palitan ang mga sirang upuan."
+      }
+    ],
+    "paucity": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A very small amount or number; a lack or shortage.",
+        "example_en": "The report noted a paucity of reliable data.",
+        "tagalog": [
+          "kakulangan",
+          "napakakaunting bilang o dami"
+        ],
+        "example_tl": "Binanggit sa ulat ang kakulangan ng mapagkakatiwalaang datos."
+      }
+    ],
+    "pejorative": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Expressing disapproval or contempt; a word or phrase that carries a negative meaning.",
+        "example_en": "The editor replaced the pejorative label with a neutral description.",
+        "tagalog": [
+          "mapanlait",
+          "may negatibong kahulugan"
+        ],
+        "example_tl": "Pinalitan ng patnugot ng neutral na paglalarawan ang mapanlait na katawagan."
+      }
+    ],
+    "penchant": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A strong liking or tendency for something.",
+        "example_en": "He has a penchant for solving complicated puzzles.",
+        "tagalog": [
+          "matinding pagkahilig",
+          "hilig"
+        ],
+        "example_tl": "May matinding pagkahilig siya sa paglutas ng mahihirap na palaisipan."
+      }
+    ],
+    "penitent": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Feeling or showing regret for having done something wrong.",
+        "example_en": "The penitent student apologized for damaging the book.",
+        "tagalog": [
+          "nagsisisi",
+          "nagsisisi sa nagawang kasalanan"
+        ],
+        "example_tl": "Humingi ng tawad ang nagsisising mag-aaral dahil nasira niya ang aklat."
+      }
+    ],
+    "perseverance": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Continued effort and determination despite difficulty or delay.",
+        "example_en": "Her perseverance helped her finish the demanding course.",
+        "tagalog": [
+          "pagtitiyaga",
+          "pagpupunyagi"
+        ],
+        "example_tl": "Nakatulong ang kanyang pagtitiyaga upang matapos ang mahirap na kurso."
+      }
+    ],
+    "philanderer": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A man who has many casual romantic or sexual relationships, often without commitment.",
+        "example_en": "The novel portrays him as a charming philanderer.",
+        "tagalog": [
+          "lalaking palikero",
+          "lalaking mahilig makipagrelasyon nang walang pangako"
+        ],
+        "example_tl": "Inilalarawan siya ng nobela bilang isang kaakit-akit na lalaking palikero."
+      }
+    ],
+    "philistine": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person who is indifferent or hostile to culture, art, or intellectual pursuits; also, uncultured or materialistic.",
+        "example_en": "The critic called the character a philistine for dismissing every work of art.",
+        "tagalog": [
+          "taong walang pagpapahalaga sa sining o kultura",
+          "makitid ang panlasa"
+        ],
+        "example_tl": "Tinawag ng kritiko na walang pagpapahalaga sa sining ang tauhang nagwalang-halaga sa bawat likhang-sining."
+      }
+    ],
+    "plausible": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Seeming reasonable or likely to be true, though not proven.",
+        "example_en": "Her explanation sounded plausible, but we checked the facts.",
+        "tagalog": [
+          "kapani-paniwala",
+          "tila makatwiran"
+        ],
+        "example_tl": "Tila kapani-paniwala ang paliwanag niya, ngunit sinuri pa rin namin ang mga katotohanan."
+      }
+    ],
+    "plethora": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An excessive or very large amount of something.",
+        "example_en": "The website offers a plethora of resources for new learners.",
+        "tagalog": [
+          "napakarami",
+          "labis na dami"
+        ],
+        "example_tl": "Nag-aalok ang website ng napakaraming sanggunian para sa mga bagong mag-aaral."
+      }
+    ],
+    "poignant": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Causing strong feelings of sadness, tenderness, or sympathy.",
+        "example_en": "The film ended with a poignant farewell between the siblings.",
+        "tagalog": [
+          "madamdamin at nakaaantig",
+          "nakalulungkot"
+        ],
+        "example_tl": "Nagtapos ang pelikula sa madamdamin at nakaaantig na pamamaalam ng magkapatid."
+      }
+    ],
+    "primordial": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Existing from the earliest time; very ancient or fundamental.",
+        "example_en": "The story describes a primordial forest untouched by people.",
+        "tagalog": [
+          "sinauna",
+          "umiiral mula pa sa pinakamaagang panahon"
+        ],
+        "example_tl": "Inilalarawan ng kuwento ang sinaunang gubat na hindi pa nagagalaw ng tao."
+      }
+    ],
+    "pristine": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "In its original, clean, or undamaged condition; fresh and unspoiled.",
+        "example_en": "They found a pristine stretch of coastline far from the town.",
+        "tagalog": [
+          "malinis at hindi pa nasisira",
+          "nasa orihinal na kalagayan"
+        ],
+        "example_tl": "Nakakita sila ng malinis at hindi pa nasisirang bahagi ng baybayin na malayo sa bayan."
+      }
+    ],
+    "proclivity": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A natural tendency or inclination toward a particular activity or behavior.",
+        "example_en": "She has a proclivity for noticing small details.",
+        "tagalog": [
+          "likas na hilig",
+          "pagkiling"
+        ],
+        "example_tl": "May likas siyang hilig na mapansin ang maliliit na detalye."
+      }
+    ],
+    "prophetic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Accurately predicting or seeming to predict what will happen in the future; relating to a prophet.",
+        "example_en": "His early warning proved prophetic when the storm arrived.",
+        "tagalog": [
+          "makahula",
+          "tila nagbabadya ng mangyayari"
+        ],
+        "example_tl": "Napatunayang makahula ang maaga niyang babala nang dumating ang bagyo."
+      }
+    ],
+    "prudence": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "Careful judgment that helps avoid unnecessary risk or harm.",
+        "example_en": "Prudence led them to save money before making the purchase.",
+        "tagalog": [
+          "pag-iingat",
+          "maingat na pagpapasya"
+        ],
+        "example_tl": "Dahil sa maingat na pagpapasya, nag-ipon muna sila bago bumili."
+      }
+    ],
+    "purge": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To remove unwanted or harmful things completely; an act of removal or cleansing.",
+        "example_en": "The team purged outdated files from the shared folder.",
+        "tagalog": [
+          "alisin nang lubos",
+          "linisin"
+        ],
+        "example_tl": "Inalis nang lubos ng pangkat ang mga lumang file sa pinagsasaluhang folder."
+      }
+    ],
+    "quirk": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An unusual habit, feature, or way of behaving.",
+        "example_en": "One quirk of the old clock is that it chimes five minutes early.",
+        "tagalog": [
+          "kakaibang gawi o katangian"
+        ],
+        "example_tl": "Isang kakaibang katangian ng lumang orasan ang pagtunog nito nang limang minuto nang maaga."
+      }
+    ],
+    "recalcitrant": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Stubbornly resistant to authority, control, or direction.",
+        "example_en": "The recalcitrant mule refused to leave the gate.",
+        "tagalog": [
+          "matigas ang ulo",
+          "ayaw pasunod"
+        ],
+        "example_tl": "Tumangging umalis sa tarangkahan ang matigas-ulong mola."
+      }
+    ],
+    "remorseful": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Feeling deep regret or guilt for something wrong one has done.",
+        "example_en": "He was remorseful after realizing how much his words had hurt her.",
+        "tagalog": [
+          "nagsisisi nang lubos",
+          "nakokonsensiya"
+        ],
+        "example_tl": "Lubha siyang nagsisi nang mapagtanto kung gaano nasaktan siya ng kanyang mga salita."
+      }
+    ],
+    "reprehensible": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Deserving strong criticism or blame because of being morally wrong.",
+        "example_en": "The judge described the deliberate fraud as reprehensible.",
+        "tagalog": [
+          "dapat kondenahin",
+          "kasuklam-suklam"
+        ],
+        "example_tl": "Inilarawan ng hukom na dapat kondenahin ang sinadyang pandaraya."
+      }
+    ],
+    "resonate": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To produce a deep or continuing sound; to have special meaning or appeal to someone.",
+        "example_en": "Her message about patience resonated with the audience.",
+        "tagalog": [
+          "umalingawngaw",
+          "tumimo o umantig sa damdamin"
+        ],
+        "example_tl": "Tumimo sa mga tagapakinig ang mensahe niya tungkol sa pagtitiyaga."
+      }
+    ],
+    "reticent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Unwilling to speak freely about one's thoughts or feelings; reserved.",
+        "example_en": "He was reticent about discussing his plans.",
+        "tagalog": [
+          "mailap magsalita",
+          "tikom ang bibig"
+        ],
+        "example_tl": "Mailap siyang magsalita tungkol sa kanyang mga plano."
+      }
+    ],
+    "riffraff": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "People regarded as disreputable, undesirable, or of low social standing; an insulting term.",
+        "example_en": "The snobbish host dismissed the visitors as riffraff.",
+        "tagalog": [
+          "mga taong hinahamak o itinuturing na mababa",
+          "mapanlait na katawagan"
+        ],
+        "example_tl": "Mapanlait na itinuring ng mayabang na punong-abala na hamak na tao ang mga bisita."
+      }
+    ],
+    "rudimentary": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Basic and not fully developed; consisting of the simplest parts.",
+        "example_en": "The course gives students a rudimentary understanding of coding.",
+        "tagalog": [
+          "payak",
+          "batayan",
+          "hindi pa ganap na nadebelop"
+        ],
+        "example_tl": "Nagbibigay ang kurso sa mga mag-aaral ng batayang pag-unawa sa coding."
+      }
+    ],
+    "sadistic": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Taking pleasure in causing pain, suffering, or humiliation to others.",
+        "example_en": "The story's sadistic villain enjoyed frightening his captives.",
+        "tagalog": [
+          "sadistiko",
+          "nasisiyahan sa pagpapahirap sa iba"
+        ],
+        "example_tl": "Nasiyahan ang sadistikong kontrabida sa pananakot sa kanyang mga bihag."
+      }
+    ],
+    "sagacious": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having or showing good judgment and understanding; wise.",
+        "example_en": "The sagacious mentor asked questions before giving advice.",
+        "tagalog": [
+          "matalino at maingat humatol",
+          "marunong"
+        ],
+        "example_tl": "Nagtanong muna ang matalinong tagapayo bago magbigay ng payo."
+      }
+    ],
+    "scrutinize": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To examine something very carefully and closely.",
+        "example_en": "The editor scrutinized every figure in the report.",
+        "tagalog": [
+          "suriing mabuti",
+          "siyasatin nang masinsinan"
+        ],
+        "example_tl": "Sinuri nang mabuti ng patnugot ang bawat bilang sa ulat."
+      }
+    ],
+    "seclude": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To keep someone or oneself apart from other people or from public view.",
+        "example_en": "They chose to seclude themselves in a quiet cabin for the weekend.",
+        "tagalog": [
+          "ibukod",
+          "ilayo sa ibang tao"
+        ],
+        "example_tl": "Pinili nilang ibukod ang kanilang sarili sa isang tahimik na kubo sa katapusan ng linggo."
+      }
+    ],
+    "sophistication": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The quality of being complex, refined, or knowledgeable; worldly experience and good judgment.",
+        "example_en": "The design combines technical sophistication with simple controls.",
+        "tagalog": [
+          "pagiging sopistikado",
+          "pagiging masalimuot o pino"
+        ],
+        "example_tl": "Pinagsasama ng disenyo ang sopistikadong teknolohiya at payak na mga kontrol."
+      }
+    ],
+    "staunch": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Firm and loyal in support of a person, belief, or cause; strong and dependable.",
+        "example_en": "She remained a staunch supporter of the community program.",
+        "tagalog": [
+          "matatag at tapat na sumusuporta",
+          "matibay"
+        ],
+        "example_tl": "Nanatili siyang matatag at tapat na tagasuporta ng programa ng komunidad."
+      }
+    ],
+    "stealth": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The act or quality of moving, acting, or being done secretly to avoid notice.",
+        "example_en": "The team approached the building with stealth.",
+        "tagalog": [
+          "palihim na pagkilos",
+          "paglilihim upang hindi mapansin"
+        ],
+        "example_tl": "Palihim na lumapit sa gusali ang pangkat upang hindi mapansin."
+      }
+    ],
+    "stigmatize": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To treat or describe someone as shameful or unacceptable, often unfairly.",
+        "example_en": "We should not stigmatize people for asking for help.",
+        "tagalog": [
+          "bigyan ng masamang tatak",
+          "hiyain o itakwil"
+        ],
+        "example_tl": "Hindi natin dapat bigyan ng masamang tatak ang mga taong humihingi ng tulong."
+      }
+    ],
+    "stringent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Very strict, exact, or demanding.",
+        "example_en": "The laboratory follows stringent safety rules.",
+        "tagalog": [
+          "mahigpit",
+          "masusi at istrikto"
+        ],
+        "example_tl": "Sinusunod ng laboratoryo ang mahigpit na mga tuntunin sa kaligtasan."
+      }
+    ],
+    "subpar": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Below an expected or acceptable standard.",
+        "example_en": "The first draft was subpar, so she revised it carefully.",
+        "tagalog": [
+          "mas mababa sa pamantayan",
+          "hindi sapat ang kalidad"
+        ],
+        "example_tl": "Mas mababa sa pamantayan ang unang burador kaya maingat niya itong binago."
+      }
+    ],
+    "succumb": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To fail to resist pressure, temptation, illness, or an attack; to die from an illness or injury.",
+        "example_en": "He refused to succumb to discouragement after the setback.",
+        "tagalog": [
+          "magpadaig",
+          "sumuko",
+          "mamatay dahil sa sakit o pinsala"
+        ],
+        "example_tl": "Tumanggi siyang magpadaig sa panghihina ng loob matapos ang kabiguan."
+      }
+    ],
+    "superfluous": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "More than is needed or useful; unnecessary.",
+        "example_en": "The final paragraph contained several superfluous details.",
+        "tagalog": [
+          "hindi kailangan",
+          "labis"
+        ],
+        "example_tl": "May ilang hindi kailangang detalye sa huling talata."
+      }
+    ],
+    "susceptible": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Easily affected, influenced, or harmed by something.",
+        "example_en": "Young plants are susceptible to frost.",
+        "tagalog": [
+          "madaling maapektuhan",
+          "madaling tamaan"
+        ],
+        "example_tl": "Madaling tamaan ng yelo ang mga batang halaman."
+      }
+    ],
+    "swagger": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To walk or behave with an exaggeratedly confident or self-important manner; an attitude of bold confidence.",
+        "example_en": "He entered the room with a swagger that amused his friends.",
+        "tagalog": [
+          "maglakad nang may labis na kumpiyansa",
+          "pagyayabang"
+        ],
+        "example_tl": "Pumasok siya sa silid nang may mapagpatawang pagyayabang."
+      }
+    ],
+    "teem": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To be full of or crowded with people, animals, or things.",
+        "example_en": "The garden teems with butterflies in spring.",
+        "tagalog": [
+          "punô ng",
+          "nag-uumapaw sa dami"
+        ],
+        "example_tl": "Punô ng mga paruparo ang hardin tuwing tagsibol."
+      }
+    ],
+    "temperament": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A person's usual nature or emotional character, especially as shown in reactions.",
+        "example_en": "Her calm temperament helped during the emergency.",
+        "tagalog": [
+          "ugali",
+          "likas na disposisyon",
+          "asal"
+        ],
+        "example_tl": "Nakatulong sa panahon ng emerhensiya ang mahinahon niyang disposisyon."
+      }
+    ],
+    "tenacity": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The quality of continuing firmly despite difficulty; persistence.",
+        "example_en": "Her tenacity helped the team finish the project.",
+        "tagalog": [
+          "pagpupursigi",
+          "tibay ng loob",
+          "pagpupunyagi"
+        ],
+        "example_tl": "Nakatulong ang kanyang pagpupursigi upang matapos ng pangkat ang proyekto."
+      }
+    ],
+    "transmute": [
+      {
+        "pos": "verb",
+        "cefr": "",
+        "meaning": "To change something into a different form or nature.",
+        "example_en": "The process can transmute waste into useful material.",
+        "tagalog": [
+          "baguhin tungo sa ibang anyo",
+          "gawing iba"
+        ],
+        "example_tl": "Kayang baguhin ng prosesong ito ang basura tungo sa kapaki-pakinabang na materyal."
+      }
+    ],
+    "trepidation": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A feeling of fear or anxiety about something that may happen.",
+        "example_en": "She approached the interview with some trepidation.",
+        "tagalog": [
+          "pangamba",
+          "pagkabalisa"
+        ],
+        "example_tl": "May pangamba siyang humarap sa panayam."
+      }
+    ],
+    "truculent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Eager to argue or fight; aggressively defiant.",
+        "example_en": "The truculent response made a peaceful discussion difficult.",
+        "tagalog": [
+          "palaban",
+          "agresibo at mapanghamon"
+        ],
+        "example_tl": "Pinahirap ng agresibo at mapanghamong tugon ang mahinahong talakayan."
+      }
+    ],
+    "unanimous": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Fully agreed on by everyone involved.",
+        "example_en": "The committee reached a unanimous decision.",
+        "tagalog": [
+          "nagkakaisa",
+          "pinagkaisahan ng lahat"
+        ],
+        "example_tl": "Nagkaisa ang komite sa pasya."
+      }
+    ],
+    "uncharted": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Not mapped, explored, or previously known.",
+        "example_en": "The expedition moved into uncharted territory.",
+        "tagalog": [
+          "hindi pa namamapa",
+          "hindi pa nasasaliksik"
+        ],
+        "example_tl": "Pumasok ang ekspedisyon sa teritoryong hindi pa nasasaliksik."
+      }
+    ],
+    "unflattering": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Making someone or something look worse or less attractive than they are.",
+        "example_en": "The photograph was taken from an unflattering angle.",
+        "tagalog": [
+          "hindi nakapapaganda",
+          "nagpapakita ng di-kaaya-ayang anyo"
+        ],
+        "example_tl": "Kinuha ang larawan mula sa anggulong hindi nakapapaganda."
+      }
+    ],
+    "unforeseeable": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Impossible or very difficult to predict in advance.",
+        "example_en": "Unforeseeable delays affected the delivery schedule.",
+        "tagalog": [
+          "hindi mahuhulaan",
+          "di-inaasahan"
+        ],
+        "example_tl": "Naapektuhan ng mga di-inaasahang pagkaantala ang iskedyul ng paghahatid."
+      }
+    ],
+    "unhinged": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Mentally or emotionally unstable; behaving in an uncontrolled or irrational way.",
+        "example_en": "The character's unhinged behavior worried his friends.",
+        "tagalog": [
+          "wala sa katinuan",
+          "hindi mapigilan ang kilos"
+        ],
+        "example_tl": "Ikinabahala ng mga kaibigan ang kilos ng tauhang wala sa katinuan."
+      }
+    ],
+    "unsung": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Not praised or recognized, despite deserving attention or appreciation.",
+        "example_en": "The volunteers were the unsung heroes of the recovery effort.",
+        "tagalog": [
+          "hindi napupuri o nakikilala",
+          "di-napapansin"
+        ],
+        "example_tl": "Ang mga boluntaryo ang mga bayaning hindi napupuri sa pagsisikap na makabangon."
+      }
+    ],
+    "unwieldy": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Difficult to carry, move, use, or manage because of size, shape, or complexity.",
+        "example_en": "The unwieldy box would not fit through the doorway.",
+        "tagalog": [
+          "mahirap buhatin o hawakan",
+          "mahirap pangasiwaan"
+        ],
+        "example_tl": "Hindi maipasok sa pintuan ang malaking kahong mahirap buhatin."
+      }
+    ],
+    "urchin": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "A mischievous or poorly dressed child; also, a small sea animal with a round, spiny shell.",
+        "example_en": "The little urchin raced barefoot down the lane.",
+        "tagalog": [
+          "batang palabiro o gusgusin",
+          "sea urchin"
+        ],
+        "example_tl": "Tumakbo nang nakapaa sa makitid na daan ang batang palabiro."
+      }
+    ],
+    "utmost": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The greatest possible degree, amount, or effort.",
+        "example_en": "Please handle the private documents with the utmost care.",
+        "tagalog": [
+          "pinakamataas na antas",
+          "sukdulan"
+        ],
+        "example_tl": "Pakiingatan nang sukdulan ang mga pribadong dokumento."
+      }
+    ],
+    "veracity": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "The quality of being truthful or accurate.",
+        "example_en": "The journalist checked the veracity of each claim.",
+        "tagalog": [
+          "katotohanan",
+          "pagiging tapat o wasto"
+        ],
+        "example_tl": "Sinuri ng mamamahayag ang katotohanan ng bawat pahayag."
+      }
+    ],
+    "veritable": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Used to emphasize that someone or something is truly or almost exactly what is described.",
+        "example_en": "The small garden became a veritable jungle by summer.",
+        "tagalog": [
+          "tunay na",
+          "halos maituturing na"
+        ],
+        "example_tl": "Naging tunay na gubat ang maliit na hardin pagsapit ng tag-init."
+      }
+    ],
+    "virulent": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Extremely harmful, poisonous, or infectious; intensely hostile in speech or feeling.",
+        "example_en": "The clinic took precautions against the virulent infection.",
+        "tagalog": [
+          "lubhang mapaminsala o nakahahawa",
+          "matinding mapanlait"
+        ],
+        "example_tl": "Nag-ingat ang klinika laban sa lubhang nakahahawang impeksiyon."
+      }
+    ],
+    "vivacious": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Lively, energetic, and full of spirit.",
+        "example_en": "Her vivacious personality made the gathering more cheerful.",
+        "tagalog": [
+          "masigla",
+          "buhay na buhay",
+          "puno ng sigla"
+        ],
+        "example_tl": "Lalong naging masaya ang pagtitipon dahil sa masigla niyang personalidad."
+      }
+    ],
+    "voluptuous": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Having a full, rounded, attractive body shape; also, richly pleasing to the senses.",
+        "example_en": "The painting showed a voluptuous figure draped in flowing fabric.",
+        "tagalog": [
+          "may malaman at kurbadong pangangatawan",
+          "marangya sa pandama"
+        ],
+        "example_tl": "Ipinakita sa pinta ang isang babaeng may malaman at kurbadong pangangatawan na nababalot ng umaagos na tela."
+      }
+    ],
+    "wistful": [
+      {
+        "pos": "adjective",
+        "cefr": "",
+        "meaning": "Showing gentle sadness or longing for something that is absent or past.",
+        "example_en": "He gave a wistful smile as he remembered his childhood home.",
+        "tagalog": [
+          "nangungulila",
+          "malungkot na nag-aasam"
+        ],
+        "example_tl": "Ngumiti siya nang may pangungulila habang inaalala ang bahay noong bata pa siya."
+      }
+    ],
+    "woefully": [
+      {
+        "pos": "adverb",
+        "cefr": "",
+        "meaning": "In a way that shows great sadness or regret; also, to a very inadequate degree.",
+        "example_en": "The team was woefully unprepared for the sudden change.",
+        "tagalog": [
+          "lubhang",
+          "sa paraang nakalulungkot o kapos na kapos"
+        ],
+        "example_tl": "Lubhang hindi handa ang pangkat sa biglaang pagbabago."
+      }
+    ],
+    "wretch": [
+      {
+        "pos": "noun",
+        "cefr": "",
+        "meaning": "An unfortunate or miserable person; an insulting term for a person regarded as unpleasant.",
+        "example_en": "The old tale tells of a wretch who lost everything in a storm.",
+        "tagalog": [
+          "kaawa-awang tao",
+          "hamak na tao"
+        ],
+        "example_tl": "Nagkukuwento ang lumang salaysay tungkol sa isang kaawa-awang taong nawala ang lahat sa bagyo."
+      }
     ]
   },
   "synonyms": {
@@ -11906,6 +13867,42 @@
     ],
     "zombies": [
       "zombie"
+    ],
+    "befallen": [
+      "befall"
+    ],
+    "blanched": [
+      "blanch"
+    ],
+    "bolstered": [
+      "bolster"
+    ],
+    "bureaucrats": [
+      "bureaucrat"
+    ],
+    "cascaded": [
+      "cascade"
+    ],
+    "echelons": [
+      "echelon"
+    ],
+    "enraged": [
+      "enrage"
+    ],
+    "infatuated": [
+      "infatuate"
+    ],
+    "lauded": [
+      "laud"
+    ],
+    "secluded": [
+      "seclude"
+    ],
+    "teeming": [
+      "teem"
+    ],
+    "urchins": [
+      "urchin"
     ]
   }
 }
