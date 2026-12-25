@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Oxford English-English-Tagalog Dictionary",
-  "headwords": 16879,
-  "synonyms": 35540,
+  "headwords": 17030,
+  "synonyms": 35552,
   "sametypesequence": "h",
   "source": {
     "repository": "https://github.com/iamkodi77/kindle-my-dictionary-date",
@@ -11,20 +11,1081 @@
   },
   "files": {
     "oxford-en-tl.dict.dz": {
-      "size": 2304444,
-      "sha256": "64a5e6dba8b2555466919961e95f360610a41950493364cb7ab965c8b89d9d36"
+      "size": 2322585,
+      "sha256": "6bb8c597624b5a52ddcdb9cd3571b7adbabc2c146338dfb56ed518377db2eace"
     },
     "oxford-en-tl.idx": {
-      "size": 277425,
-      "sha256": "d6663f551af1eea5426179e4d4d108d3fa9253e82a2c5a9b6f7c2744da0c3a10"
+      "size": 280057,
+      "sha256": "ac202585303fa29ad1fd72185e07ebe0fabeff80a234648722bac7de802dbc73"
     },
     "oxford-en-tl.ifo": {
       "size": 163,
-      "sha256": "c8c16181d800eb79900f49663bb1d1f1a1c5e99eab4fe2ca166dd292444b7bc1"
+      "sha256": "161d97c67e1cb8a574fb6e1fc2fc222829ce8dfa3d0c0ba070387391dc8ec89e"
     },
     "oxford-en-tl.syn": {
-      "size": 498246,
-      "sha256": "7eed32db330e38142bb7e096926862b6349654a4ca969ff14b26e62a087fe348"
+      "size": 498403,
+      "sha256": "d449ac3097faf0497026b0ec613593dcff01d4d1af472a3f0a902400bb726f74"
     }
-  }
+  },
+  "target": "oxford-en-tl",
+  "target_repository": "iamkodi77/kindle-my-dictionary-date",
+  "entries": [
+    {
+      "base_word": "abnormality",
+      "meaning": "A condition or quality that differs from what is usual or normal.",
+      "example": "The scan showed no abnormality.",
+      "tagalog_translation": "pagkakaiba sa karaniwan; abnormalidad",
+      "tagalog_example": "Walang nakitang abnormalidad sa pagsusuri."
+    },
+    {
+      "base_word": "absentmindedly",
+      "meaning": "In a distracted way, without paying attention to what one is doing.",
+      "example": "She absentmindedly put the keys in the refrigerator.",
+      "tagalog_translation": "nang wala sa isip; nang hindi nakapagtutuon ng pansin",
+      "tagalog_example": "Nang wala sa isip, inilagay niya sa refrigerator ang mga susi."
+    },
+    {
+      "base_word": "ascetic",
+      "meaning": "A person who practices strict self-discipline and avoids physical comforts, often for religious reasons; also, relating to such a practice.",
+      "example": "The ascetic lived with few possessions.",
+      "tagalog_translation": "asetiko; taong umiiwas sa luho at nagsasagawa ng mahigpit na disiplina sa sarili",
+      "tagalog_example": "Kaunti lamang ang ari-arian ng asetiko."
+    },
+    {
+      "base_word": "befall",
+      "meaning": "To happen to someone, especially something unpleasant or unexpected.",
+      "example": "No one knew what misfortune might befall the travelers.",
+      "tagalog_translation": "mangyari sa isang tao; sapitin",
+      "tagalog_example": "Walang nakaaalam kung anong kasawian ang maaaring sapitin ng mga manlalakbay."
+    },
+    {
+      "base_word": "befit",
+      "meaning": "To be suitable or appropriate for someone or something.",
+      "example": "A calm response would befit the seriousness of the moment.",
+      "tagalog_translation": "bumagay; maging angkop",
+      "tagalog_example": "Babagay sa bigat ng sandali ang isang mahinahong tugon."
+    },
+    {
+      "base_word": "belligerent",
+      "meaning": "Hostile and ready to argue or fight; relating to a state of war.",
+      "example": "His belligerent tone turned a small disagreement into an argument.",
+      "tagalog_translation": "palaban; mapanlaban; palihim na naghahanap ng away",
+      "tagalog_example": "Dahil sa palaban niyang tono, nauwi sa pagtatalo ang maliit na hindi pagkakasundo."
+    },
+    {
+      "base_word": "bide",
+      "meaning": "To wait patiently, usually in the phrase bide one's time.",
+      "example": "She decided to bide her time before asking for a promotion.",
+      "tagalog_translation": "maghintay nang matiyaga; magpalipas ng panahon",
+      "tagalog_example": "Nagpasya siyang maghintay muna nang matiyaga bago humingi ng promosyon."
+    },
+    {
+      "base_word": "blanch",
+      "meaning": "To become pale, especially from fear or shock; in cooking, to briefly boil food and then cool it quickly.",
+      "example": "The frightening news made him blanch.",
+      "tagalog_translation": "mamuti sa takot o gulat; pakuluan nang bahagya",
+      "tagalog_example": "Namuti siya nang marinig ang nakatatakot na balita."
+    },
+    {
+      "base_word": "bolster",
+      "meaning": "To support, strengthen, or improve something.",
+      "example": "The new evidence helped bolster her argument.",
+      "tagalog_translation": "suportahan; patatagin; palakasin",
+      "tagalog_example": "Nakatulong ang bagong ebidensiya upang patatagin ang kanyang pangangatwiran."
+    },
+    {
+      "base_word": "boorish",
+      "meaning": "Rude, insensitive, or lacking good manners.",
+      "example": "His boorish behavior offended the guests.",
+      "tagalog_translation": "bastos; walang modo; walang pakundangan",
+      "tagalog_example": "Nainsulto ang mga bisita sa bastos niyang asal."
+    },
+    {
+      "base_word": "brutish",
+      "meaning": "Cruel, violent, or lacking ordinary human sensitivity.",
+      "example": "The story describes a brutish ruler who terrorized the village.",
+      "tagalog_translation": "mabangis; malupit; marahas",
+      "tagalog_example": "Inilalarawan ng kuwento ang isang malupit na pinunong nanakot sa nayon."
+    },
+    {
+      "base_word": "bureaucrat",
+      "meaning": "An official who works in an administrative system, especially one governed by many rules and procedures.",
+      "example": "A bureaucrat helped the family complete the application.",
+      "tagalog_translation": "kawani ng burukrasya; opisyal na tagapangasiwa",
+      "tagalog_example": "Tinulungan ng isang kawani ng burukrasya ang pamilya na kumpletuhin ang aplikasyon."
+    },
+    {
+      "base_word": "cascade",
+      "meaning": "To fall or flow down in a series of stages; a large or rapid flow of something.",
+      "example": "Water cascaded over the rocks after the storm.",
+      "tagalog_translation": "bumuhos nang sunod-sunod; talon o agos na pababa",
+      "tagalog_example": "Bumuhos ang tubig sa ibabaw ng mga bato matapos ang bagyo."
+    },
+    {
+      "base_word": "catalyst",
+      "meaning": "A person or thing that causes or speeds up change; in chemistry, a substance that increases a reaction rate without being consumed.",
+      "example": "The conversation became a catalyst for change in the team.",
+      "tagalog_translation": "tagapagpasimula ng pagbabago; katalista",
+      "tagalog_example": "Naging tagapagpasimula ng pagbabago sa pangkat ang pag-uusap."
+    },
+    {
+      "base_word": "circa",
+      "meaning": "Approximately, especially when giving an uncertain date.",
+      "example": "The building was constructed circa 1900.",
+      "tagalog_translation": "humigit-kumulang; bandang",
+      "tagalog_example": "Itinayo ang gusali bandang taong 1900."
+    },
+    {
+      "base_word": "clairvoyance",
+      "meaning": "An alleged ability to know about events or information beyond normal perception.",
+      "example": "The novel's fortune-teller claimed to have clairvoyance.",
+      "tagalog_translation": "di-umano'y kakayahang makaalam ng mga bagay na hindi nakikita o naririnig",
+      "tagalog_example": "Sinabi ng manghuhula sa nobela na taglay niya ang di-umano'y kakayahang makaalam ng mga bagay na lampas sa karaniwang pandama."
+    },
+    {
+      "base_word": "competency",
+      "meaning": "The ability, knowledge, or skill needed to do something successfully.",
+      "example": "Clear writing is an important competency for the role.",
+      "tagalog_translation": "kakayahan; kasanayan; kahusayan",
+      "tagalog_example": "Mahalagang kasanayan sa tungkuling iyon ang malinaw na pagsusulat."
+    },
+    {
+      "base_word": "concoction",
+      "meaning": "A mixture made by combining various ingredients or elements, often in an unusual way.",
+      "example": "He prepared a warm concoction of ginger, honey, and lemon.",
+      "tagalog_translation": "pinaghalong sangkap; timpla",
+      "tagalog_example": "Naghanda siya ng mainit na timplang luya, pulot, at lemon."
+    },
+    {
+      "base_word": "corporeal",
+      "meaning": "Having a physical body; material rather than spiritual or imaginary.",
+      "example": "The story contrasts corporeal needs with spiritual hopes.",
+      "tagalog_translation": "may katawang pisikal; materyal",
+      "tagalog_example": "Ikinukumpara ng kuwento ang mga pangangailangang pisikal sa mga pag-asang espirituwal."
+    },
+    {
+      "base_word": "craven",
+      "meaning": "Extremely cowardly; lacking courage.",
+      "example": "The captain refused to make a craven retreat.",
+      "tagalog_translation": "duwag; walang tapang",
+      "tagalog_example": "Tumanggi ang kapitan na umatras dahil sa kaduwagan."
+    },
+    {
+      "base_word": "culmination",
+      "meaning": "The highest point or final result of a process or series of events.",
+      "example": "The award was the culmination of years of careful work.",
+      "tagalog_translation": "rurok; pinakahuling kinalabasan",
+      "tagalog_example": "Rurok ng mga taon ng maingat na paggawa ang parangal."
+    },
+    {
+      "base_word": "dastardly",
+      "meaning": "Wicked or cowardly, especially in a sneaky or treacherous way.",
+      "example": "The hero uncovered a dastardly plan to steal the medicine.",
+      "tagalog_translation": "kasuklam-suklam; duwag at tuso",
+      "tagalog_example": "Nabisto ng bayani ang kasuklam-suklam na planong nakawin ang gamot."
+    },
+    {
+      "base_word": "daunting",
+      "meaning": "Seeming difficult, worrying, or intimidating to deal with.",
+      "example": "The long reading list looked daunting at first.",
+      "tagalog_translation": "nakapanghihina ng loob; nakatatakot harapin",
+      "tagalog_example": "Sa una, nakapanghihina ng loob tingnan ang mahabang talaan ng babasahin."
+    },
+    {
+      "base_word": "depletion",
+      "meaning": "The reduction or exhaustion of a supply, resource, or substance.",
+      "example": "The drought caused a serious depletion of the reservoir.",
+      "tagalog_translation": "pagkaubos; pagkaunti ng suplay",
+      "tagalog_example": "Nagdulot ang tagtuyot ng matinding pagkaubos ng tubig sa imbakan."
+    },
+    {
+      "base_word": "dichotomy",
+      "meaning": "A division between two things treated as completely different or opposite.",
+      "example": "The speaker questioned the dichotomy between work and creativity.",
+      "tagalog_translation": "paghahating dalawahan; matinding pagkakaiba",
+      "tagalog_example": "Kinuwestiyon ng tagapagsalita ang paghahati sa trabaho at pagkamalikhain na para bang magkasalungat ang mga ito."
+    },
+    {
+      "base_word": "draconian",
+      "meaning": "Extremely harsh or severe, especially about laws, rules, or punishments.",
+      "example": "The school replaced its draconian rules with fairer policies.",
+      "tagalog_translation": "napakahigpit; napakalupit",
+      "tagalog_example": "Pinalitan ng paaralan ng mas makatarungang mga patakaran ang napakahigpit nitong mga tuntunin."
+    },
+    {
+      "base_word": "dumbfounded",
+      "meaning": "So surprised or shocked that one cannot respond immediately.",
+      "example": "I was dumbfounded when the quiet student won the contest.",
+      "tagalog_translation": "natigilan sa gulat; hindi makapaniwala",
+      "tagalog_example": "Natigilan ako sa gulat nang manalo sa paligsahan ang tahimik na mag-aaral."
+    },
+    {
+      "base_word": "echelon",
+      "meaning": "A level or rank in an organization, profession, or system.",
+      "example": "She rose through the lower echelons of the company.",
+      "tagalog_translation": "antas; ranggo; baitang sa isang organisasyon",
+      "tagalog_example": "Umakyat siya mula sa mabababang antas ng kompanya."
+    },
+    {
+      "base_word": "ecstatic",
+      "meaning": "Extremely happy, excited, or delighted.",
+      "example": "The children were ecstatic when the trip was announced.",
+      "tagalog_translation": "tuwang-tuwa; labis na nasisiyahan",
+      "tagalog_example": "Tuwang-tuwa ang mga bata nang ipahayag ang paglalakbay."
+    },
+    {
+      "base_word": "egotistical",
+      "meaning": "Excessively focused on oneself and one's own importance.",
+      "example": "His egotistical remarks made the meeting uncomfortable.",
+      "tagalog_translation": "mayabang; labis na mataas ang tingin sa sarili",
+      "tagalog_example": "Naging hindi komportable ang pulong dahil sa mga mayabang niyang pahayag."
+    },
+    {
+      "base_word": "elated",
+      "meaning": "Very happy and excited, especially because of success or good news.",
+      "example": "She felt elated after completing the difficult course.",
+      "tagalog_translation": "tuwang-tuwa; nag-uumapaw sa galak",
+      "tagalog_example": "Nag-uumapaw sa galak ang damdamin niya matapos matapos ang mahirap na kurso."
+    },
+    {
+      "base_word": "enrage",
+      "meaning": "To make someone extremely angry.",
+      "example": "The unfair accusation enraged the entire team.",
+      "tagalog_translation": "lubhang magalit; magpagalit nang husto",
+      "tagalog_example": "Nagpagalit nang husto sa buong pangkat ang di-makatarungang paratang."
+    },
+    {
+      "base_word": "exertion",
+      "meaning": "The use of physical or mental effort.",
+      "example": "After several hours of exertion, the hikers stopped to rest.",
+      "tagalog_translation": "paggamit ng lakas o pagsisikap; pagpupunyagi",
+      "tagalog_example": "Huminto muna upang magpahinga ang mga naglalakad matapos ang ilang oras ng pagpupunyagi."
+    },
+    {
+      "base_word": "extravagance",
+      "meaning": "The habit or quality of spending or using more than is necessary; something costly or excessive.",
+      "example": "They avoided extravagance while saving for a home.",
+      "tagalog_translation": "pagiging magastos; karangyaan",
+      "tagalog_example": "Iniwasan nila ang pagiging magastos habang nag-iipon para sa bahay."
+    },
+    {
+      "base_word": "feud",
+      "meaning": "A long and bitter disagreement or hostility between people, families, or groups.",
+      "example": "The two families ended their feud after many years.",
+      "tagalog_translation": "matagal at matinding alitan",
+      "tagalog_example": "Tinapos ng dalawang pamilya ang matagal nilang alitan."
+    },
+    {
+      "base_word": "fiendish",
+      "meaning": "Cruel or wicked; extremely difficult or clever in a troublesome way.",
+      "example": "The puzzle had a fiendish twist near the end.",
+      "tagalog_translation": "malupit; napakahirap at tuso",
+      "tagalog_example": "May napakahirap at tusong liko ang palaisipan sa bandang huli."
+    },
+    {
+      "base_word": "finesse",
+      "meaning": "Skill and delicate control in handling a situation or performing a task.",
+      "example": "She handled the disagreement with patience and finesse.",
+      "tagalog_translation": "kahusayan at pino o maingat na paghawak",
+      "tagalog_example": "Hinarap niya nang may tiyaga at kahusayan ang hindi pagkakasundo."
+    },
+    {
+      "base_word": "flabbergasted",
+      "meaning": "Extremely surprised or astonished.",
+      "example": "We were flabbergasted by the unexpected announcement.",
+      "tagalog_translation": "lubhang nagulat; natulala sa pagkabigla",
+      "tagalog_example": "Natulala kami sa pagkabigla sa di-inaasahang anunsiyo."
+    },
+    {
+      "base_word": "flitting",
+      "meaning": "Moving quickly and lightly from one place or thing to another.",
+      "example": "A small bird was flitting between the branches.",
+      "tagalog_translation": "palipat-lipat nang mabilis at magaan",
+      "tagalog_example": "Mabilis at magaan na palipat-lipat ang isang maliit na ibon sa mga sanga."
+    },
+    {
+      "base_word": "fluctuation",
+      "meaning": "A change that repeatedly rises and falls in amount, level, or value.",
+      "example": "Daily fluctuation in energy is normal for many people.",
+      "tagalog_translation": "pagbabago-bago; pagtaas at pagbaba",
+      "tagalog_example": "Karaniwan sa maraming tao ang pagbabago-bago ng sigla sa maghapon."
+    },
+    {
+      "base_word": "forage",
+      "meaning": "To search for food or supplies, especially in the wild; the act of doing so.",
+      "example": "The birds forage for seeds in the field.",
+      "tagalog_translation": "maghanap ng pagkain; paghahanap ng makakain",
+      "tagalog_example": "Naghahanap ng mga buto sa bukid ang mga ibon."
+    },
+    {
+      "base_word": "frugality",
+      "meaning": "The habit of using money and resources carefully and avoiding waste.",
+      "example": "Frugality helped them save enough for an emergency fund.",
+      "tagalog_translation": "matipid na pamumuhay; pagtitipid",
+      "tagalog_example": "Nakatulong ang pagtitipid upang makaipon sila para sa pondong pang-emerhensiya."
+    },
+    {
+      "base_word": "frumpy",
+      "meaning": "Untidy or unattractive in appearance, especially because of old-fashioned or ill-fitting clothes.",
+      "example": "He replaced his frumpy jacket with a simple, well-fitted one.",
+      "tagalog_translation": "gusgusin o makaluma ang itsura",
+      "tagalog_example": "Pinalitan niya ng simple at maayos ang sukat na dyaket ang luma at gusgusin niyang dyaket."
+    },
+    {
+      "base_word": "glower",
+      "meaning": "To stare at someone angrily or resentfully.",
+      "example": "The customer began to glower when the service was delayed.",
+      "tagalog_translation": "sumimangot at tumitig nang galit",
+      "tagalog_example": "Sumimangot at tumitig nang galit ang kostumer nang maantala ang serbisyo."
+    },
+    {
+      "base_word": "havoc",
+      "meaning": "Widespread damage, confusion, or disorder.",
+      "example": "The sudden outage caused havoc across the office.",
+      "tagalog_translation": "matinding pinsala o kaguluhan",
+      "tagalog_example": "Nagdulot ng matinding kaguluhan sa buong opisina ang biglaang pagkawala ng kuryente."
+    },
+    {
+      "base_word": "haze",
+      "meaning": "A thin layer of smoke, dust, or moisture in the air that makes it difficult to see; a state of confusion.",
+      "example": "A light haze covered the hills at sunrise.",
+      "tagalog_translation": "manipis na ulap ng usok o alikabok; kalituhan",
+      "tagalog_example": "Balot ng manipis na ulap ang mga burol pagsikat ng araw."
+    },
+    {
+      "base_word": "holistic",
+      "meaning": "Considering a whole system or person rather than only separate parts.",
+      "example": "The clinic takes a holistic approach to health.",
+      "tagalog_translation": "holistiko; tumitingin sa kabuuan",
+      "tagalog_example": "Holistiko ang paraan ng klinika sa pangangalaga ng kalusugan."
+    },
+    {
+      "base_word": "idyllic",
+      "meaning": "Extremely peaceful, pleasant, and beautiful, often in a simple or rural way.",
+      "example": "They spent an idyllic afternoon beside the lake.",
+      "tagalog_translation": "payapa at napakaganda; parang nasa isang perpektong tanawin",
+      "tagalog_example": "Nagpalipas sila ng payapa at napakagandang hapon sa tabi ng lawa."
+    },
+    {
+      "base_word": "inanimate",
+      "meaning": "Not alive; lacking life or movement of its own.",
+      "example": "The sculpture looked almost human, though it was inanimate.",
+      "tagalog_translation": "walang buhay; di-buhay",
+      "tagalog_example": "Halos mukha itong tao, ngunit walang buhay ang eskultura."
+    },
+    {
+      "base_word": "inbuilt",
+      "meaning": "Existing as a natural or permanent part of something; built in.",
+      "example": "The device has an inbuilt safety feature.",
+      "tagalog_translation": "likas na bahagi; nakapaloob na",
+      "tagalog_example": "May nakapaloob na panseguridad na katangian ang aparato."
+    },
+    {
+      "base_word": "incognito",
+      "meaning": "With one's identity concealed, especially while traveling or appearing in public.",
+      "example": "The actor traveled incognito to avoid attention.",
+      "tagalog_translation": "nang hindi nagpapakilala; lihim ang pagkakakilanlan",
+      "tagalog_example": "Naglakbay ang aktor nang hindi nagpapakilala upang maiwasan ang pansin."
+    },
+    {
+      "base_word": "ineptitude",
+      "meaning": "Lack of skill or ability to do something well.",
+      "example": "The report revealed serious ineptitude in planning.",
+      "tagalog_translation": "kawalan ng kakayahan o kahusayan",
+      "tagalog_example": "Ipinakita ng ulat ang matinding kawalan ng kahusayan sa pagpaplano."
+    },
+    {
+      "base_word": "infamy",
+      "meaning": "The state of being well known for a shameful or evil act.",
+      "example": "The scandal brought the official lasting infamy.",
+      "tagalog_translation": "kasuklam-suklam na katanyagan; kahiya-hiyang reputasyon",
+      "tagalog_example": "Nagdulot ng pangmatagalang kahiya-hiyang reputasyon sa opisyal ang iskandalo."
+    },
+    {
+      "base_word": "infatuate",
+      "meaning": "To cause someone to develop an intense but often short-lived admiration or attraction.",
+      "example": "The glamorous lifestyle seemed to infatuate him.",
+      "tagalog_translation": "paghumalingin; maging sanhi ng matinding pagkabighani",
+      "tagalog_example": "Tila pinaghumaling siya ng marangyang pamumuhay."
+    },
+    {
+      "base_word": "infuriatingly",
+      "meaning": "In a way that causes intense annoyance or anger.",
+      "example": "The instructions were infuriatingly vague.",
+      "tagalog_translation": "nakakagalit na paraan; lubhang nakakainis",
+      "tagalog_example": "Nakakagalit na malabo ang mga tagubilin."
+    },
+    {
+      "base_word": "inherently",
+      "meaning": "As a natural, essential, or inseparable part of something.",
+      "example": "The task is not inherently difficult, but it requires patience.",
+      "tagalog_translation": "likas na; likas na bahagi ng isang bagay",
+      "tagalog_example": "Hindi likas na mahirap ang gawain, ngunit nangangailangan ito ng tiyaga."
+    },
+    {
+      "base_word": "insidious",
+      "meaning": "Developing gradually and subtly in a harmful way, often without being noticed.",
+      "example": "The insidious effects of stress accumulated over time.",
+      "tagalog_translation": "palihim at unti-unting nakapipinsala",
+      "tagalog_example": "Unti-unting naipon sa paglipas ng panahon ang palihim na masamang epekto ng stress."
+    },
+    {
+      "base_word": "invariably",
+      "meaning": "Always or almost always; without exception.",
+      "example": "She invariably checks her notes before a meeting.",
+      "tagalog_translation": "palagi; walang palya",
+      "tagalog_example": "Palagi niyang sinusuri ang kanyang mga tala bago ang pulong."
+    },
+    {
+      "base_word": "irk",
+      "meaning": "To annoy or irritate someone.",
+      "example": "It began to irk him when people interrupted every explanation.",
+      "tagalog_translation": "inis-inisin; mang-inis",
+      "tagalog_example": "Nainis siya nang paulit-ulit na putulin ng mga tao ang bawat paliwanag niya."
+    },
+    {
+      "base_word": "ironic",
+      "meaning": "Involving a contrast between what is expected and what actually happens or is meant.",
+      "example": "It was ironic that the fire station lost power during the storm.",
+      "tagalog_translation": "mapagbalintuna; kabaligtaran ng inaasahan",
+      "tagalog_example": "Mapagbalintuna na nawalan ng kuryente ang istasyon ng bumbero habang may bagyo."
+    },
+    {
+      "base_word": "irreversible",
+      "meaning": "Impossible or very difficult to change back to an earlier condition.",
+      "example": "The chemical reaction is irreversible.",
+      "tagalog_translation": "hindi na maibabalik sa dating kalagayan",
+      "tagalog_example": "Hindi na maibabalik sa dating kalagayan ang reaksiyong kemikal."
+    },
+    {
+      "base_word": "aesthetics",
+      "meaning": "The study or appreciation of beauty, art, and principles of artistic taste.",
+      "example": "The course introduces students to the aesthetics of modern design.",
+      "tagalog_translation": "estetika; pag-aaral at pagpapahalaga sa kagandahan at sining",
+      "tagalog_example": "Ipinakikilala ng kurso sa mga mag-aaral ang estetika ng makabagong disenyo."
+    },
+    {
+      "base_word": "grail",
+      "meaning": "Something eagerly sought as a major goal or achievement, by comparison with the Holy Grail of legend.",
+      "example": "For the researchers, a reliable cure remains the grail of the project.",
+      "tagalog_translation": "pinakahahangad na layunin; pinakamimithing tagumpay",
+      "tagalog_example": "Para sa mga mananaliksik, nananatiling pinakamimithing tagumpay ng proyekto ang maaasahang lunas."
+    },
+    {
+      "base_word": "juxtapose",
+      "meaning": "To place two or more things close together so that their differences or similarities can be compared.",
+      "example": "The photographer juxtaposed old and new buildings in one frame.",
+      "tagalog_translation": "pagtambalin upang maikumpara; ipagtabi",
+      "tagalog_example": "Pinagtabi ng potograpo sa iisang kuha ang luma at bagong mga gusali."
+    },
+    {
+      "base_word": "laud",
+      "meaning": "To praise someone or something highly.",
+      "example": "The community gathered to laud the volunteers.",
+      "tagalog_translation": "purihin nang lubos; luwalhatiin",
+      "tagalog_example": "Nagtipon ang komunidad upang lubos na purihin ang mga boluntaryo."
+    },
+    {
+      "base_word": "lethargic",
+      "meaning": "Lacking energy or enthusiasm; unusually tired or sluggish.",
+      "example": "After the long trip, everyone felt lethargic.",
+      "tagalog_translation": "matamlay; matamlay ang katawan at isip",
+      "tagalog_example": "Matamlay ang lahat matapos ang mahabang biyahe."
+    },
+    {
+      "base_word": "leverage",
+      "meaning": "The use of an advantage or influence to achieve a result; in finance, the use of borrowed money to increase potential returns.",
+      "example": "She used her experience as leverage in the salary discussion.",
+      "tagalog_translation": "pakinabangan bilang bentahe; impluwensiya",
+      "tagalog_example": "Ginamit niya bilang bentahe ang kanyang karanasan sa pag-uusap tungkol sa sahod."
+    },
+    {
+      "base_word": "lilting",
+      "meaning": "Having a light, lively, rhythmic rise and fall in sound or movement.",
+      "example": "A lilting melody drifted from the open window.",
+      "tagalog_translation": "may magaan at indayog na himig",
+      "tagalog_example": "Mula sa bukas na bintana ay umalingawngaw ang himig na magaan at may indayog."
+    },
+    {
+      "base_word": "listless",
+      "meaning": "Lacking energy, interest, or enthusiasm.",
+      "example": "The heat left the team listless by noon.",
+      "tagalog_translation": "matamlay; walang sigla o gana",
+      "tagalog_example": "Naging matamlay ang pangkat pagsapit ng tanghali dahil sa init."
+    },
+    {
+      "base_word": "lucid",
+      "meaning": "Clear and easy to understand; mentally alert and coherent.",
+      "example": "The lecturer gave a lucid explanation of the process.",
+      "tagalog_translation": "malinaw at madaling maunawaan; matino ang pag-iisip",
+      "tagalog_example": "Nagbigay ang tagapagsalita ng malinaw at madaling maunawaang paliwanag sa proseso."
+    },
+    {
+      "base_word": "lucrative",
+      "meaning": "Producing a large amount of money or profit.",
+      "example": "They turned the small workshop into a lucrative business.",
+      "tagalog_translation": "malaki ang kinikita; kapaki-pakinabang",
+      "tagalog_example": "Ginawa nilang negosyong malaki ang kinikita ang maliit na pagawaan."
+    },
+    {
+      "base_word": "magnanimous",
+      "meaning": "Generous and forgiving, especially toward a rival or someone who has acted unfairly.",
+      "example": "The winner was magnanimous toward her defeated opponent.",
+      "tagalog_translation": "mapagbigay at mapagpatawad; marangal ang loob",
+      "tagalog_example": "Mapagbigay ang loob ng nanalo sa kalaban niyang natalo."
+    },
+    {
+      "base_word": "malign",
+      "meaning": "To speak harmful untruths about someone; also, evil or harmful in nature.",
+      "example": "She refused to malign her former colleague.",
+      "tagalog_translation": "siraan; magsalita nang masama tungkol sa isang tao; mapaminsala",
+      "tagalog_example": "Tumanggi siyang siraan ang dati niyang kasamahan."
+    },
+    {
+      "base_word": "mettle",
+      "meaning": "A person's courage, strength, and ability to deal with difficulty.",
+      "example": "The difficult assignment tested the students' mettle.",
+      "tagalog_translation": "tapang at tibay ng loob",
+      "tagalog_example": "Sinubok ng mahirap na takdang-aralin ang tapang at tibay ng loob ng mga mag-aaral."
+    },
+    {
+      "base_word": "misconception",
+      "meaning": "A belief or idea that is incorrect because it is based on misunderstanding.",
+      "example": "The teacher corrected the misconception that all deserts are hot.",
+      "tagalog_translation": "maling akala; maling pagkaunawa",
+      "tagalog_example": "Itinuwid ng guro ang maling akalang mainit ang lahat ng disyerto."
+    },
+    {
+      "base_word": "miscreant",
+      "meaning": "A person who behaves badly or commits wrongdoing; a villain or wrongdoer.",
+      "example": "The guards caught the miscreant trying to break into the store.",
+      "tagalog_translation": "salbaheng tao; salarin",
+      "tagalog_example": "Nahuli ng mga guwardiya ang salaring nagtangkang pumasok sa tindahan."
+    },
+    {
+      "base_word": "munificent",
+      "meaning": "More generous than is usual or expected, especially in giving money or gifts.",
+      "example": "A munificent donor funded the library's new reading room.",
+      "tagalog_translation": "lubhang mapagbigay; napakalaking pagkakaloob",
+      "tagalog_example": "Pinondohan ng isang lubhang mapagbigay na donor ang bagong silid-babasahan ng aklatan."
+    },
+    {
+      "base_word": "naive",
+      "meaning": "Lacking experience or judgment, often showing too much trust or simplicity.",
+      "example": "It was naive to believe that the offer had no conditions.",
+      "tagalog_translation": "walang muwang; kulang sa karanasan",
+      "tagalog_example": "Walang muwang ang maniwalang walang kondisyon ang alok."
+    },
+    {
+      "base_word": "nemesis",
+      "meaning": "A long-standing rival or source of a person's repeated defeat; in mythology, a force that punishes wrongdoing.",
+      "example": "The chess champion finally defeated her longtime nemesis.",
+      "tagalog_translation": "pangmatagalang karibal; paulit-ulit na sanhi ng pagkatalo",
+      "tagalog_example": "Sa wakas ay natalo ng kampeon sa chess ang dati na niyang karibal."
+    },
+    {
+      "base_word": "nocturnal",
+      "meaning": "Active mainly at night.",
+      "example": "Owls are nocturnal birds.",
+      "tagalog_translation": "aktibo sa gabi; panggabi",
+      "tagalog_example": "Mga ibong aktibo sa gabi ang mga kuwago."
+    },
+    {
+      "base_word": "nonsensical",
+      "meaning": "Having no sensible meaning or reason; absurd.",
+      "example": "The claim sounded nonsensical without any supporting evidence.",
+      "tagalog_translation": "walang katuturan; katawa-tawa",
+      "tagalog_example": "Walang katuturan ang pahayag dahil wala itong sumusuportang ebidensiya."
+    },
+    {
+      "base_word": "obedience",
+      "meaning": "The act or quality of following rules, orders, or instructions.",
+      "example": "The dog learned obedience through patient training.",
+      "tagalog_translation": "pagsunod; pagiging masunurin",
+      "tagalog_example": "Natutuhan ng aso ang pagsunod sa pamamagitan ng matiyagang pagsasanay."
+    },
+    {
+      "base_word": "occlude",
+      "meaning": "To block, close, or obstruct an opening or passage.",
+      "example": "A small clot can occlude a blood vessel.",
+      "tagalog_translation": "harangan; barahan",
+      "tagalog_example": "Maaaring humarang sa daluyan ng dugo ang isang maliit na namuong dugo."
+    },
+    {
+      "base_word": "oddball",
+      "meaning": "A person or thing that is unusual or different from what is expected; an eccentric person.",
+      "example": "The oddball invention turned out to be surprisingly useful.",
+      "tagalog_translation": "kakaibang tao o bagay; di-pangkaraniwan",
+      "tagalog_example": "Nakagulat na naging kapaki-pakinabang ang kakaibang imbensiyon."
+    },
+    {
+      "base_word": "omniscient",
+      "meaning": "Knowing everything; having unlimited knowledge.",
+      "example": "The novel uses an omniscient narrator who knows every character's thoughts.",
+      "tagalog_translation": "nakaaalam ng lahat; may ganap na kaalaman",
+      "tagalog_example": "Gumagamit ang nobela ng tagapagsalaysay na nakaaalam ng iniisip ng bawat tauhan."
+    },
+    {
+      "base_word": "optimal",
+      "meaning": "Best or most favorable for a particular purpose or condition.",
+      "example": "The plants grow best under optimal light and temperature.",
+      "tagalog_translation": "pinakamainam; pinakamabuti para sa isang layunin",
+      "tagalog_example": "Pinakamainam ang paglaki ng mga halaman sa angkop na liwanag at temperatura."
+    },
+    {
+      "base_word": "optimum",
+      "meaning": "The most favorable level, amount, or condition for achieving a result.",
+      "example": "The guide recommends the optimum amount of water for each plant.",
+      "tagalog_translation": "pinakamainam na antas o dami",
+      "tagalog_example": "Inirerekomenda ng gabay ang pinakamainam na dami ng tubig para sa bawat halaman."
+    },
+    {
+      "base_word": "ostentatious",
+      "meaning": "Designed to attract attention by being showy, extravagant, or excessive.",
+      "example": "The ostentatious display of wealth made the guests uncomfortable.",
+      "tagalog_translation": "magarbo at mapagpasikat; labis na marangya",
+      "tagalog_example": "Hindi naging komportable ang mga bisita sa magarbo at mapagpasikat na pagpapakita ng yaman."
+    },
+    {
+      "base_word": "outlier",
+      "meaning": "A person or thing that differs greatly from the rest of a group; in statistics, an observation far from other values.",
+      "example": "One unusually high score was an outlier in the data.",
+      "tagalog_translation": "naiibang kasapi o datos; halagang malayo sa karamihan",
+      "tagalog_example": "Isang halagang naiiba sa datos ang pambihirang taas na iskor."
+    },
+    {
+      "base_word": "parsimonious",
+      "meaning": "Unwilling to spend or use resources; extremely stingy or frugal.",
+      "example": "The parsimonious manager refused to replace the broken chairs.",
+      "tagalog_translation": "kuripot; labis na matipid",
+      "tagalog_example": "Tumanggi ang kuripot na tagapamahala na palitan ang mga sirang upuan."
+    },
+    {
+      "base_word": "paucity",
+      "meaning": "A very small amount or number; a lack or shortage.",
+      "example": "The report noted a paucity of reliable data.",
+      "tagalog_translation": "kakulangan; napakakaunting bilang o dami",
+      "tagalog_example": "Binanggit sa ulat ang kakulangan ng mapagkakatiwalaang datos."
+    },
+    {
+      "base_word": "pejorative",
+      "meaning": "Expressing disapproval or contempt; a word or phrase that carries a negative meaning.",
+      "example": "The editor replaced the pejorative label with a neutral description.",
+      "tagalog_translation": "mapanlait; may negatibong kahulugan",
+      "tagalog_example": "Pinalitan ng patnugot ng neutral na paglalarawan ang mapanlait na katawagan."
+    },
+    {
+      "base_word": "penchant",
+      "meaning": "A strong liking or tendency for something.",
+      "example": "He has a penchant for solving complicated puzzles.",
+      "tagalog_translation": "matinding pagkahilig; hilig",
+      "tagalog_example": "May matinding pagkahilig siya sa paglutas ng mahihirap na palaisipan."
+    },
+    {
+      "base_word": "penitent",
+      "meaning": "Feeling or showing regret for having done something wrong.",
+      "example": "The penitent student apologized for damaging the book.",
+      "tagalog_translation": "nagsisisi; nagsisisi sa nagawang kasalanan",
+      "tagalog_example": "Humingi ng tawad ang nagsisising mag-aaral dahil nasira niya ang aklat."
+    },
+    {
+      "base_word": "perseverance",
+      "meaning": "Continued effort and determination despite difficulty or delay.",
+      "example": "Her perseverance helped her finish the demanding course.",
+      "tagalog_translation": "pagtitiyaga; pagpupunyagi",
+      "tagalog_example": "Nakatulong ang kanyang pagtitiyaga upang matapos ang mahirap na kurso."
+    },
+    {
+      "base_word": "philanderer",
+      "meaning": "A man who has many casual romantic or sexual relationships, often without commitment.",
+      "example": "The novel portrays him as a charming philanderer.",
+      "tagalog_translation": "lalaking palikero; lalaking mahilig makipagrelasyon nang walang pangako",
+      "tagalog_example": "Inilalarawan siya ng nobela bilang isang kaakit-akit na lalaking palikero."
+    },
+    {
+      "base_word": "philistine",
+      "meaning": "A person who is indifferent or hostile to culture, art, or intellectual pursuits; also, uncultured or materialistic.",
+      "example": "The critic called the character a philistine for dismissing every work of art.",
+      "tagalog_translation": "taong walang pagpapahalaga sa sining o kultura; makitid ang panlasa",
+      "tagalog_example": "Tinawag ng kritiko na walang pagpapahalaga sa sining ang tauhang nagwalang-halaga sa bawat likhang-sining."
+    },
+    {
+      "base_word": "plausible",
+      "meaning": "Seeming reasonable or likely to be true, though not proven.",
+      "example": "Her explanation sounded plausible, but we checked the facts.",
+      "tagalog_translation": "kapani-paniwala; tila makatwiran",
+      "tagalog_example": "Tila kapani-paniwala ang paliwanag niya, ngunit sinuri pa rin namin ang mga katotohanan."
+    },
+    {
+      "base_word": "plethora",
+      "meaning": "An excessive or very large amount of something.",
+      "example": "The website offers a plethora of resources for new learners.",
+      "tagalog_translation": "napakarami; labis na dami",
+      "tagalog_example": "Nag-aalok ang website ng napakaraming sanggunian para sa mga bagong mag-aaral."
+    },
+    {
+      "base_word": "poignant",
+      "meaning": "Causing strong feelings of sadness, tenderness, or sympathy.",
+      "example": "The film ended with a poignant farewell between the siblings.",
+      "tagalog_translation": "madamdamin at nakaaantig; nakalulungkot",
+      "tagalog_example": "Nagtapos ang pelikula sa madamdamin at nakaaantig na pamamaalam ng magkapatid."
+    },
+    {
+      "base_word": "primordial",
+      "meaning": "Existing from the earliest time; very ancient or fundamental.",
+      "example": "The story describes a primordial forest untouched by people.",
+      "tagalog_translation": "sinauna; umiiral mula pa sa pinakamaagang panahon",
+      "tagalog_example": "Inilalarawan ng kuwento ang sinaunang gubat na hindi pa nagagalaw ng tao."
+    },
+    {
+      "base_word": "pristine",
+      "meaning": "In its original, clean, or undamaged condition; fresh and unspoiled.",
+      "example": "They found a pristine stretch of coastline far from the town.",
+      "tagalog_translation": "malinis at hindi pa nasisira; nasa orihinal na kalagayan",
+      "tagalog_example": "Nakakita sila ng malinis at hindi pa nasisirang bahagi ng baybayin na malayo sa bayan."
+    },
+    {
+      "base_word": "proclivity",
+      "meaning": "A natural tendency or inclination toward a particular activity or behavior.",
+      "example": "She has a proclivity for noticing small details.",
+      "tagalog_translation": "likas na hilig; pagkiling",
+      "tagalog_example": "May likas siyang hilig na mapansin ang maliliit na detalye."
+    },
+    {
+      "base_word": "prophetic",
+      "meaning": "Accurately predicting or seeming to predict what will happen in the future; relating to a prophet.",
+      "example": "His early warning proved prophetic when the storm arrived.",
+      "tagalog_translation": "makahula; tila nagbabadya ng mangyayari",
+      "tagalog_example": "Napatunayang makahula ang maaga niyang babala nang dumating ang bagyo."
+    },
+    {
+      "base_word": "prudence",
+      "meaning": "Careful judgment that helps avoid unnecessary risk or harm.",
+      "example": "Prudence led them to save money before making the purchase.",
+      "tagalog_translation": "pag-iingat; maingat na pagpapasya",
+      "tagalog_example": "Dahil sa maingat na pagpapasya, nag-ipon muna sila bago bumili."
+    },
+    {
+      "base_word": "purge",
+      "meaning": "To remove unwanted or harmful things completely; an act of removal or cleansing.",
+      "example": "The team purged outdated files from the shared folder.",
+      "tagalog_translation": "alisin nang lubos; linisin",
+      "tagalog_example": "Inalis nang lubos ng pangkat ang mga lumang file sa pinagsasaluhang folder."
+    },
+    {
+      "base_word": "quirk",
+      "meaning": "An unusual habit, feature, or way of behaving.",
+      "example": "One quirk of the old clock is that it chimes five minutes early.",
+      "tagalog_translation": "kakaibang gawi o katangian",
+      "tagalog_example": "Isang kakaibang katangian ng lumang orasan ang pagtunog nito nang limang minuto nang maaga."
+    },
+    {
+      "base_word": "recalcitrant",
+      "meaning": "Stubbornly resistant to authority, control, or direction.",
+      "example": "The recalcitrant mule refused to leave the gate.",
+      "tagalog_translation": "matigas ang ulo; ayaw pasunod",
+      "tagalog_example": "Tumangging umalis sa tarangkahan ang matigas-ulong mola."
+    },
+    {
+      "base_word": "remorseful",
+      "meaning": "Feeling deep regret or guilt for something wrong one has done.",
+      "example": "He was remorseful after realizing how much his words had hurt her.",
+      "tagalog_translation": "nagsisisi nang lubos; nakokonsensiya",
+      "tagalog_example": "Lubha siyang nagsisi nang mapagtanto kung gaano nasaktan siya ng kanyang mga salita."
+    },
+    {
+      "base_word": "reprehensible",
+      "meaning": "Deserving strong criticism or blame because of being morally wrong.",
+      "example": "The judge described the deliberate fraud as reprehensible.",
+      "tagalog_translation": "dapat kondenahin; kasuklam-suklam",
+      "tagalog_example": "Inilarawan ng hukom na dapat kondenahin ang sinadyang pandaraya."
+    },
+    {
+      "base_word": "resonate",
+      "meaning": "To produce a deep or continuing sound; to have special meaning or appeal to someone.",
+      "example": "Her message about patience resonated with the audience.",
+      "tagalog_translation": "umalingawngaw; tumimo o umantig sa damdamin",
+      "tagalog_example": "Tumimo sa mga tagapakinig ang mensahe niya tungkol sa pagtitiyaga."
+    },
+    {
+      "base_word": "reticent",
+      "meaning": "Unwilling to speak freely about one's thoughts or feelings; reserved.",
+      "example": "He was reticent about discussing his plans.",
+      "tagalog_translation": "mailap magsalita; tikom ang bibig",
+      "tagalog_example": "Mailap siyang magsalita tungkol sa kanyang mga plano."
+    },
+    {
+      "base_word": "riffraff",
+      "meaning": "People regarded as disreputable, undesirable, or of low social standing; an insulting term.",
+      "example": "The snobbish host dismissed the visitors as riffraff.",
+      "tagalog_translation": "mga taong hinahamak o itinuturing na mababa; mapanlait na katawagan",
+      "tagalog_example": "Mapanlait na itinuring ng mayabang na punong-abala na hamak na tao ang mga bisita."
+    },
+    {
+      "base_word": "rudimentary",
+      "meaning": "Basic and not fully developed; consisting of the simplest parts.",
+      "example": "The course gives students a rudimentary understanding of coding.",
+      "tagalog_translation": "payak; batayan; hindi pa ganap na nadebelop",
+      "tagalog_example": "Nagbibigay ang kurso sa mga mag-aaral ng batayang pag-unawa sa coding."
+    },
+    {
+      "base_word": "sadistic",
+      "meaning": "Taking pleasure in causing pain, suffering, or humiliation to others.",
+      "example": "The story's sadistic villain enjoyed frightening his captives.",
+      "tagalog_translation": "sadistiko; nasisiyahan sa pagpapahirap sa iba",
+      "tagalog_example": "Nasiyahan ang sadistikong kontrabida sa pananakot sa kanyang mga bihag."
+    },
+    {
+      "base_word": "sagacious",
+      "meaning": "Having or showing good judgment and understanding; wise.",
+      "example": "The sagacious mentor asked questions before giving advice.",
+      "tagalog_translation": "matalino at maingat humatol; marunong",
+      "tagalog_example": "Nagtanong muna ang matalinong tagapayo bago magbigay ng payo."
+    },
+    {
+      "base_word": "scrutinize",
+      "meaning": "To examine something very carefully and closely.",
+      "example": "The editor scrutinized every figure in the report.",
+      "tagalog_translation": "suriing mabuti; siyasatin nang masinsinan",
+      "tagalog_example": "Sinuri nang mabuti ng patnugot ang bawat bilang sa ulat."
+    },
+    {
+      "base_word": "seclude",
+      "meaning": "To keep someone or oneself apart from other people or from public view.",
+      "example": "They chose to seclude themselves in a quiet cabin for the weekend.",
+      "tagalog_translation": "ibukod; ilayo sa ibang tao",
+      "tagalog_example": "Pinili nilang ibukod ang kanilang sarili sa isang tahimik na kubo sa katapusan ng linggo."
+    },
+    {
+      "base_word": "sophistication",
+      "meaning": "The quality of being complex, refined, or knowledgeable; worldly experience and good judgment.",
+      "example": "The design combines technical sophistication with simple controls.",
+      "tagalog_translation": "pagiging sopistikado; pagiging masalimuot o pino",
+      "tagalog_example": "Pinagsasama ng disenyo ang sopistikadong teknolohiya at payak na mga kontrol."
+    },
+    {
+      "base_word": "staunch",
+      "meaning": "Firm and loyal in support of a person, belief, or cause; strong and dependable.",
+      "example": "She remained a staunch supporter of the community program.",
+      "tagalog_translation": "matatag at tapat na sumusuporta; matibay",
+      "tagalog_example": "Nanatili siyang matatag at tapat na tagasuporta ng programa ng komunidad."
+    },
+    {
+      "base_word": "stealth",
+      "meaning": "The act or quality of moving, acting, or being done secretly to avoid notice.",
+      "example": "The team approached the building with stealth.",
+      "tagalog_translation": "palihim na pagkilos; paglilihim upang hindi mapansin",
+      "tagalog_example": "Palihim na lumapit sa gusali ang pangkat upang hindi mapansin."
+    },
+    {
+      "base_word": "stigmatize",
+      "meaning": "To treat or describe someone as shameful or unacceptable, often unfairly.",
+      "example": "We should not stigmatize people for asking for help.",
+      "tagalog_translation": "bigyan ng masamang tatak; hiyain o itakwil",
+      "tagalog_example": "Hindi natin dapat bigyan ng masamang tatak ang mga taong humihingi ng tulong."
+    },
+    {
+      "base_word": "stringent",
+      "meaning": "Very strict, exact, or demanding.",
+      "example": "The laboratory follows stringent safety rules.",
+      "tagalog_translation": "mahigpit; masusi at istrikto",
+      "tagalog_example": "Sinusunod ng laboratoryo ang mahigpit na mga tuntunin sa kaligtasan."
+    },
+    {
+      "base_word": "subpar",
+      "meaning": "Below an expected or acceptable standard.",
+      "example": "The first draft was subpar, so she revised it carefully.",
+      "tagalog_translation": "mas mababa sa pamantayan; hindi sapat ang kalidad",
+      "tagalog_example": "Mas mababa sa pamantayan ang unang burador kaya maingat niya itong binago."
+    },
+    {
+      "base_word": "succumb",
+      "meaning": "To fail to resist pressure, temptation, illness, or an attack; to die from an illness or injury.",
+      "example": "He refused to succumb to discouragement after the setback.",
+      "tagalog_translation": "magpadaig; sumuko; mamatay dahil sa sakit o pinsala",
+      "tagalog_example": "Tumanggi siyang magpadaig sa panghihina ng loob matapos ang kabiguan."
+    },
+    {
+      "base_word": "superfluous",
+      "meaning": "More than is needed or useful; unnecessary.",
+      "example": "The final paragraph contained several superfluous details.",
+      "tagalog_translation": "hindi kailangan; labis",
+      "tagalog_example": "May ilang hindi kailangang detalye sa huling talata."
+    },
+    {
+      "base_word": "susceptible",
+      "meaning": "Easily affected, influenced, or harmed by something.",
+      "example": "Young plants are susceptible to frost.",
+      "tagalog_translation": "madaling maapektuhan; madaling tamaan",
+      "tagalog_example": "Madaling tamaan ng yelo ang mga batang halaman."
+    },
+    {
+      "base_word": "swagger",
+      "meaning": "To walk or behave with an exaggeratedly confident or self-important manner; an attitude of bold confidence.",
+      "example": "He entered the room with a swagger that amused his friends.",
+      "tagalog_translation": "maglakad nang may labis na kumpiyansa; pagyayabang",
+      "tagalog_example": "Pumasok siya sa silid nang may mapagpatawang pagyayabang."
+    },
+    {
+      "base_word": "teem",
+      "meaning": "To be full of or crowded with people, animals, or things.",
+      "example": "The garden teems with butterflies in spring.",
+      "tagalog_translation": "punô ng; nag-uumapaw sa dami",
+      "tagalog_example": "Punô ng mga paruparo ang hardin tuwing tagsibol."
+    },
+    {
+      "base_word": "temperament",
+      "meaning": "A person's usual nature or emotional character, especially as shown in reactions.",
+      "example": "Her calm temperament helped during the emergency.",
+      "tagalog_translation": "ugali; likas na disposisyon; asal",
+      "tagalog_example": "Nakatulong sa panahon ng emerhensiya ang mahinahon niyang disposisyon."
+    },
+    {
+      "base_word": "tenacity",
+      "meaning": "The quality of continuing firmly despite difficulty; persistence.",
+      "example": "Her tenacity helped the team finish the project.",
+      "tagalog_translation": "pagpupursigi; tibay ng loob; pagpupunyagi",
+      "tagalog_example": "Nakatulong ang kanyang pagpupursigi upang matapos ng pangkat ang proyekto."
+    },
+    {
+      "base_word": "transmute",
+      "meaning": "To change something into a different form or nature.",
+      "example": "The process can transmute waste into useful material.",
+      "tagalog_translation": "baguhin tungo sa ibang anyo; gawing iba",
+      "tagalog_example": "Kayang baguhin ng prosesong ito ang basura tungo sa kapaki-pakinabang na materyal."
+    },
+    {
+      "base_word": "trepidation",
+      "meaning": "A feeling of fear or anxiety about something that may happen.",
+      "example": "She approached the interview with some trepidation.",
+      "tagalog_translation": "pangamba; pagkabalisa",
+      "tagalog_example": "May pangamba siyang humarap sa panayam."
+    },
+    {
+      "base_word": "truculent",
+      "meaning": "Eager to argue or fight; aggressively defiant.",
+      "example": "The truculent response made a peaceful discussion difficult.",
+      "tagalog_translation": "palaban; agresibo at mapanghamon",
+      "tagalog_example": "Pinahirap ng agresibo at mapanghamong tugon ang mahinahong talakayan."
+    },
+    {
+      "base_word": "unanimous",
+      "meaning": "Fully agreed on by everyone involved.",
+      "example": "The committee reached a unanimous decision.",
+      "tagalog_translation": "nagkakaisa; pinagkaisahan ng lahat",
+      "tagalog_example": "Nagkaisa ang komite sa pasya."
+    },
+    {
+      "base_word": "uncharted",
+      "meaning": "Not mapped, explored, or previously known.",
+      "example": "The expedition moved into uncharted territory.",
+      "tagalog_translation": "hindi pa namamapa; hindi pa nasasaliksik",
+      "tagalog_example": "Pumasok ang ekspedisyon sa teritoryong hindi pa nasasaliksik."
+    },
+    {
+      "base_word": "unflattering",
+      "meaning": "Making someone or something look worse or less attractive than they are.",
+      "example": "The photograph was taken from an unflattering angle.",
+      "tagalog_translation": "hindi nakapapaganda; nagpapakita ng di-kaaya-ayang anyo",
+      "tagalog_example": "Kinuha ang larawan mula sa anggulong hindi nakapapaganda."
+    },
+    {
+      "base_word": "unforeseeable",
+      "meaning": "Impossible or very difficult to predict in advance.",
+      "example": "Unforeseeable delays affected the delivery schedule.",
+      "tagalog_translation": "hindi mahuhulaan; di-inaasahan",
+      "tagalog_example": "Naapektuhan ng mga di-inaasahang pagkaantala ang iskedyul ng paghahatid."
+    },
+    {
+      "base_word": "unhinged",
+      "meaning": "Mentally or emotionally unstable; behaving in an uncontrolled or irrational way.",
+      "example": "The character's unhinged behavior worried his friends.",
+      "tagalog_translation": "wala sa katinuan; hindi mapigilan ang kilos",
+      "tagalog_example": "Ikinabahala ng mga kaibigan ang kilos ng tauhang wala sa katinuan."
+    },
+    {
+      "base_word": "unsung",
+      "meaning": "Not praised or recognized, despite deserving attention or appreciation.",
+      "example": "The volunteers were the unsung heroes of the recovery effort.",
+      "tagalog_translation": "hindi napupuri o nakikilala; di-napapansin",
+      "tagalog_example": "Ang mga boluntaryo ang mga bayaning hindi napupuri sa pagsisikap na makabangon."
+    },
+    {
+      "base_word": "unwieldy",
+      "meaning": "Difficult to carry, move, use, or manage because of size, shape, or complexity.",
+      "example": "The unwieldy box would not fit through the doorway.",
+      "tagalog_translation": "mahirap buhatin o hawakan; mahirap pangasiwaan",
+      "tagalog_example": "Hindi maipasok sa pintuan ang malaking kahong mahirap buhatin."
+    },
+    {
+      "base_word": "urchin",
+      "meaning": "A mischievous or poorly dressed child; also, a small sea animal with a round, spiny shell.",
+      "example": "The little urchin raced barefoot down the lane.",
+      "tagalog_translation": "batang palabiro o gusgusin; sea urchin",
+      "tagalog_example": "Tumakbo nang nakapaa sa makitid na daan ang batang palabiro."
+    },
+    {
+      "base_word": "utmost",
+      "meaning": "The greatest possible degree, amount, or effort.",
+      "example": "Please handle the private documents with the utmost care.",
+      "tagalog_translation": "pinakamataas na antas; sukdulan",
+      "tagalog_example": "Pakiingatan nang sukdulan ang mga pribadong dokumento."
+    },
+    {
+      "base_word": "veracity",
+      "meaning": "The quality of being truthful or accurate.",
+      "example": "The journalist checked the veracity of each claim.",
+      "tagalog_translation": "katotohanan; pagiging tapat o wasto",
+      "tagalog_example": "Sinuri ng mamamahayag ang katotohanan ng bawat pahayag."
+    },
+    {
+      "base_word": "veritable",
+      "meaning": "Used to emphasize that someone or something is truly or almost exactly what is described.",
+      "example": "The small garden became a veritable jungle by summer.",
+      "tagalog_translation": "tunay na; halos maituturing na",
+      "tagalog_example": "Naging tunay na gubat ang maliit na hardin pagsapit ng tag-init."
+    },
+    {
+      "base_word": "virulent",
+      "meaning": "Extremely harmful, poisonous, or infectious; intensely hostile in speech or feeling.",
+      "example": "The clinic took precautions against the virulent infection.",
+      "tagalog_translation": "lubhang mapaminsala o nakahahawa; matinding mapanlait",
+      "tagalog_example": "Nag-ingat ang klinika laban sa lubhang nakahahawang impeksiyon."
+    },
+    {
+      "base_word": "vivacious",
+      "meaning": "Lively, energetic, and full of spirit.",
+      "example": "Her vivacious personality made the gathering more cheerful.",
+      "tagalog_translation": "masigla; buhay na buhay; puno ng sigla",
+      "tagalog_example": "Lalong naging masaya ang pagtitipon dahil sa masigla niyang personalidad."
+    },
+    {
+      "base_word": "voluptuous",
+      "meaning": "Having a full, rounded, attractive body shape; also, richly pleasing to the senses.",
+      "example": "The painting showed a voluptuous figure draped in flowing fabric.",
+      "tagalog_translation": "may malaman at kurbadong pangangatawan; marangya sa pandama",
+      "tagalog_example": "Ipinakita sa pinta ang isang babaeng may malaman at kurbadong pangangatawan na nababalot ng umaagos na tela."
+    },
+    {
+      "base_word": "wistful",
+      "meaning": "Showing gentle sadness or longing for something that is absent or past.",
+      "example": "He gave a wistful smile as he remembered his childhood home.",
+      "tagalog_translation": "nangungulila; malungkot na nag-aasam",
+      "tagalog_example": "Ngumiti siya nang may pangungulila habang inaalala ang bahay noong bata pa siya."
+    },
+    {
+      "base_word": "woefully",
+      "meaning": "In a way that shows great sadness or regret; also, to a very inadequate degree.",
+      "example": "The team was woefully unprepared for the sudden change.",
+      "tagalog_translation": "lubhang; sa paraang nakalulungkot o kapos na kapos",
+      "tagalog_example": "Lubhang hindi handa ang pangkat sa biglaang pagbabago."
+    },
+    {
+      "base_word": "wretch",
+      "meaning": "An unfortunate or miserable person; an insulting term for a person regarded as unpleasant.",
+      "example": "The old tale tells of a wretch who lost everything in a storm.",
+      "tagalog_translation": "kaawa-awang tao; hamak na tao",
+      "tagalog_example": "Nagkukuwento ang lumang salaysay tungkol sa isang kaawa-awang taong nawala ang lahat sa bagyo."
+    }
+  ]
 }
